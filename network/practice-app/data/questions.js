@@ -17656,8 +17656,7 @@ window.COURSE = {
         "Congestion may occur on both the R1-R2 link and the R2-R4 link"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.7节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD47-18.png"
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
     },
     {
       "id": "WD47-19",
@@ -23733,8 +23732,7 @@ window.COURSE = {
         "1"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.5节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD65-06.png"
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
     },
     {
       "id": "WD65-07",
@@ -24259,8 +24257,7 @@ window.COURSE = {
         "60ms"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.5节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD65-18.png"
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
     },
     {
       "id": "WD65-19",
@@ -24305,8 +24302,7 @@ window.COURSE = {
         "16"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.5节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD65-19.png"
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
     },
     {
       "id": "BK-0001",
