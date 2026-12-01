@@ -1,4 +1,4 @@
-/* NETFUN LAB — offline practice app */
+﻿/* NETFUN LAB — offline practice app */
 (function () {
   'use strict';
 
@@ -137,6 +137,8 @@
     return String(expected == null ? '' : expected).split(/[\/|]/).some(part => norm(part) === x);
   }
   const qById = id => QS.find(q => q.id === id);
+  const FIG_V = '20261201f';
+  const figURL = src => src + (src.includes('?') ? '&' : '?') + 'v=' + FIG_V;
   const chapterName = id => (CH[id] && CH[id].cn) || id;
   const chapterEn = id => (CH[id] && CH[id].en) || '';
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
@@ -821,7 +823,7 @@
       <div class="question-card">
         ${questionHead(q)}
         <div class="q-stem">${stemHTML(q)}</div>
-        ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
+        ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
         ${answerInputs(q, ans, session.checked)}
         ${session.checked ? feedbackPanel(q, ans, session.correct) : ''}
         <div class="q-actions">
@@ -1029,7 +1031,7 @@
           <button class="mini-link" data-action="open-knowledge" data-k="${knowledgeIdOf(q)}">📖 知识点讲解</button>
         </div>
         <div class="q-stem">${stemHTML(q)}</div>
-        ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
+        ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
         ${answerInputs(q, ans, false)}
         <div class="q-actions">
           <div style="display:flex;gap:8px">
@@ -1106,7 +1108,7 @@
     return `<div class="review-item">
       <div class="review-top"><span class="q-id">Q${i + 1} · ${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${verdict}</div>
       <div class="review-stem">${stemHTML(q)}</div>
-      ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
+      ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
       <div class="review-answer"><b>你的作答：</b>${esc(q.type === 'big' ? (ans || []).map((v, i) => `${i + 1}. ${v || '—'}`).join(' / ') : answerText(q, ans))}</div>
       <div class="review-answer"><b>参考答案：</b>${correctHTML(q)}</div>
       ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
@@ -1391,3 +1393,4 @@
     stats
   };
 })();
+
