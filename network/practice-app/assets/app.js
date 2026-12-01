@@ -1,4 +1,4 @@
-﻿/* NETFUN LAB — offline practice app */
+/* NETFUN LAB — offline practice app */
 (function () {
   'use strict';
 
@@ -149,9 +149,10 @@
       <div class="fig-meta"><span class="fig-id">${esc(id)}</span><button class="fig-feedback" data-action="open-feedback" data-img="${esc(id)}">反馈此图</button></div>
     </div>`;
   }
-  function openFeedback(imageId) {
+  function openFeedback(imageId, type) {
     const modal = document.getElementById('feedbackModal');
     if (!modal) return;
+    document.getElementById('fbType').value = type || (imageId ? '图片问题' : '功能问题');
     document.getElementById('fbImageId').value = imageId || '';
     document.getElementById('fbReason').value = '';
     modal.classList.add('open');
@@ -167,16 +168,18 @@
   }
 
   function feedbackPayload() {
+    const type = document.getElementById('fbType').value || '其他';
     const id = (document.getElementById('fbImageId').value || '').trim();
     const reason = (document.getElementById('fbReason').value || '').trim();
-    const title = `[图片反馈] ${id || '未填写ID'}`;
-    const body = `图片 ID：${id || '未填写'}\n问题描述：${reason || '未填写'}\n页面：${location.href}`;
-    return { id, reason, title, body };
+    const title = `[${type}] ${id || '项目反馈'}`;
+    const body = `反馈类型：${type}\n图片/题目 ID：${id || '未填写'}\n问题描述：${reason || '未填写'}\n页面：${location.href}`;
+    return { type, id, reason, title, body };
   }
 
   function submitFeedback() {
-    const { id, reason, title, body } = feedbackPayload();
-    if (!id || !reason) { toast('请填写图片 ID 和问题描述'); return; }
+    const { type, id, reason, title, body } = feedbackPayload();
+    if (type === '图片问题' && !id) { toast('图片问题请填写图片 ID'); return; }
+    if (!reason) { toast('请填写问题描述'); return; }
     const url = `https://github.com/${GITHUB_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     window.open(url, '_blank', 'noopener');
     closeFeedback();
@@ -606,7 +609,8 @@
       blocks: renderBlocks,
       knowledge: renderKnowledge,
       wrong: renderWrong,
-      exam: renderExamIntro
+      exam: renderExamIntro,
+      help: renderHelp
     }[stateView()];
     view.innerHTML = fn ? fn() : renderHome();
     updateSidebar();
@@ -626,6 +630,55 @@
     currentView = name;
     setNav(name);
     render();
+  }
+
+  function renderHelp() {
+    return `<div class="page-top"><div><div class="eyebrow">HELP CENTER</div><h1 class="page-title">使用帮助</h1><div class="page-sub">3 分钟了解题库、练习模式、快捷操作与反馈方式。</div></div></div>
+      <div class="help-grid">
+        <div class="card help-card">
+          <div class="q-id">START HERE</div><h3>1. 选择练习方式</h3>
+          <p><b>分块练习</b>：按章节或题型抽题，每块最多 12 题，适合日常刷题。</p>
+          <p><b>知识点</b>：按 TCP、子网、路由、DNS 等标签筛选；点卡片看讲解，点“练习”做专项。</p>
+          <p><b>随机期末</b>：22 题、60 分钟，含连线题与 3 道大题，交卷后自动判分。</p>
+          <p><b>错题本</b>：练习和模考中的错题会自动收集，可重做、看答案、移出。</p>
+        </div>
+        <div class="card help-card">
+          <div class="q-id">LANGUAGE</div><h3>2. 中英文切换</h3>
+          <p>右上角 <b>EN/CN</b> 按钮切换题干、选项、答案和解析；默认英文。</p>
+          <p>语言选择会保存在当前浏览器，下次打开继续保持。</p>
+          <p><b>知识点讲解</b>也会跟随语言切换。</p>
+        </div>
+        <div class="card help-card">
+          <div class="q-id">EXAM</div><h3>3. 随机期末怎么判分</h3>
+          <p>单选、多选、判断、填空、连线由系统自动比对参考答案。</p>
+          <p>大题按空/分问题输入，交卷时逐空比对；建议只填数字、术语或短语。</p>
+          <p>交卷后可在“逐题回顾”里查看正确答案与解析。</p>
+        </div>
+        <div class="card help-card">
+          <div class="q-id">IMAGES</div><h3>4. 图片 ID 与反馈</h3>
+          <p>每张配图下方都有一个 ID，例如 <code>FIG-WD53-56</code>。</p>
+          <p>点“反馈此图”会打开反馈表单，图片 ID 自动填入；填写原因后提交到 GitHub Issue。</p>
+          <p>顶部“反馈”按钮还可以反馈题目错误、功能建议或其他问题。</p>
+        </div>
+        <div class="card help-card">
+          <div class="q-id">RECORDS</div><h3>5. 答题记录</h3>
+          <p>记录保存在当前浏览器的访客档案中，不同访客互不混用。</p>
+          <p>左下角“档案与记录”可改昵称、切换/新建访客、导出或导入 JSON。</p>
+          <p>换设备不会自动同步，请用导出/导入迁移。</p>
+        </div>
+        <div class="card help-card">
+          <div class="q-id">TIPS</div><h3>6. 快捷提示</h3>
+          <p>练习中答错会自动进入错题本；大题答错也会记录。</p>
+          <p>随机期末可以点击题号面板跳题，交卷前可检查未答题。</p>
+          <p>图片显示过小或信息被裁切时，记下图片 ID 并反馈。</p>
+        </div>
+      </div>
+      <div class="card help-card" style="margin-top:14px">
+        <div class="q-id">FAQ</div><h3>常见问题</h3>
+        <p><b>为什么刷新后记录没了？</b>记录只存在当前浏览器，清理浏览器数据会删除，建议先导出 JSON。</p>
+        <p><b>反馈提交后为什么还没出现在仓库？</b>提交按钮会打开预填好的 GitHub Issue，需要登录 GitHub 并点击 Create issue。</p>
+        <p><b>可以离线使用吗？</b>可以，直接打开 index.html 即可；GitHub Pages 只是托管方式。</p>
+      </div>`;
   }
 
   function renderHome() {
@@ -1080,7 +1133,7 @@
         }).join('')}
       </div>
       <div class="question-card">
-        <div class="q-top"><div class="q-left"><span class="q-id">Q${exam.idx + 1}</span>${typeBadge(q)}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
+        <div class="q-top"><div class="q-left"><span class="q-id">Q${exam.idx + 1} · ${q.id}</span>${typeBadge(q)}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
         <div class="q-tags">${tagChips(q.tags)}
           <button class="mini-link" data-action="open-knowledge" data-k="${knowledgeIdOf(q)}">📖 知识点讲解</button>
         </div>
@@ -1407,7 +1460,7 @@
   document.getElementById('openProfile').addEventListener('click', openProfile);
   document.getElementById('langToggle').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
   updateLangButton();
-  document.querySelector('.feedback-btn').addEventListener('click', () => openFeedback(''));
+  document.querySelector('.feedback-btn').addEventListener('click', () => openFeedback('', '功能问题'));
   const feedbackModal = document.getElementById('feedbackModal');
   feedbackModal.addEventListener('click', e => {
     if (e.target === feedbackModal) { closeFeedback(); return; }
@@ -1461,6 +1514,8 @@
     stats
   };
 })();
+
+
 
 
 

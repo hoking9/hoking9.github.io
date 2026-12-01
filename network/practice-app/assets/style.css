@@ -180,10 +180,11 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 }
 .lang-toggle span.active { background: var(--navy); color: #fff; }
 .feedback-btn {
-  margin-right: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink);
-  padding: 7px 12px; border-radius: 9px; font-size: 11px; font-weight: 750; cursor: pointer;
+  margin-right: 10px; border: 2px solid #f59e0b; background: #fffbeb; color: #92400e;
+  padding: 8px 16px; border-radius: 10px; font-size: 13px; font-weight: 850; cursor: pointer;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, .18);
 }
-.feedback-btn:hover { border-color: var(--blue); color: var(--blue); }
+.feedback-btn:hover { border-color: #d97706; color: #78350f; background: #fef3c7; }
 .fig-wrap { display: inline-block; max-width: 100%; margin: 14px 0 4px; }
 .fig-wrap .q-figure { margin: 0; }
 .fig-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 5px; }
@@ -196,12 +197,12 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .feedback-card { max-width: 560px; }
 .feedback-field { margin: 14px 0; }
 .feedback-field label { display: block; font-size: 11px; font-weight: 800; color: var(--muted); margin-bottom: 6px; }
-.feedback-field input, .feedback-field textarea {
+.feedback-field input, .feedback-field textarea, .feedback-field select {
   width: 100%; box-sizing: border-box; border: 1.5px solid var(--line); border-radius: 10px;
   padding: 9px 11px; font: inherit; font-size: 13px; color: var(--ink); background: #fbfdff;
 }
 .feedback-field textarea { resize: vertical; line-height: 1.55; }
-.feedback-field input:focus, .feedback-field textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,.1); }
+.feedback-field input:focus, .feedback-field textarea:focus, .feedback-field select:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,.1); }
 
 .page-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 24px; }
 .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 2.2px; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
@@ -589,3 +590,10 @@ h1.page-title { font-size: 30px; letter-spacing: -.5px; }
   .session-progress { width: 100%; }
 }
 
+
+.help-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.help-card { padding: 20px 22px; }
+.help-card h3 { font-size: 16px; margin: 5px 0 10px; }
+.help-card p { font-size: 12.5px; line-height: 1.75; color: #475569; margin: 6px 0; }
+.help-card code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px; font-size: 11px; }
+@media (max-width: 760px) { .help-grid { grid-template-columns: 1fr; } }
