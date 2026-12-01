@@ -778,10 +778,10 @@ window.COURSE = {
       "stem_zh": "假设主机A和B之间的链路带宽为100Mb/s,主机A的网卡速率为1Gb/s,主机B的网 卡速率为10Mb/s,主机A给主机B发送数据的最高理论速率为( )。",
       "stem_en": "Assume that the link bandwidth between hosts A and B is 100Mb/s, the network card rate of host A is 1Gb/s, and the network card rate of host B is 10Mb/s. The highest theoretical rate at which host A sends data to host B is ( ).",
       "options_zh": [
-        "1Mb/s",
-        "10Mb/s",
-        "100Mb/s",
-        "1Gb/s"
+        "1Mb/秒",
+        "10Mb/秒",
+        "100Mb/秒",
+        "1Gb/秒"
       ],
       "options_en": [
         "1Mb/s",
@@ -820,10 +820,10 @@ window.COURSE = {
       "stem_zh": "某点对点链路的长度为100km,若数据在该链路上的传输速率为10?m/s,链路带宽为 20Mb/s,已知一个已发送的分组的发送时延和传播时延相等，则该分组的大小为()。",
       "stem_en": "The length of a point-to-point link is 100km. If the data transmission rate on the link is 10 m/s and the link bandwidth is 20Mb/s. It is known that the sending delay and propagation delay of a sent packet are equal, then the size of the packet is ().",
       "options_zh": [
-        "20Kb",
-        "30Kb",
-        "40Kb",
-        "50Kb"
+        "20KB",
+        "30KB",
+        "40KB",
+        "50KB"
       ],
       "options_en": [
         "20Kb",
@@ -863,10 +863,10 @@ window.COURSE = {
       "stem_zh": "在下图所示的采用存储转发方式的分组交换网中，主机A向B发送两个长度为1000B的 分组，路由器处理单个分组的时延为10ms(假设路由器同时最多只能处理一个分组，若 在处理某个分组时有新的分组到达，则存入缓存区),忽略链路的传播时延，所有链路的 数据传输速率为1Mb/s,则分组从A发送开始到B接收完为止，需要的时间至少是( )。 A B",
       "stem_en": "In the packet-switched network using store-and-forward mode as shown in the figure below, host A sends two packets with a length of 1000B to B. The router's delay in processing a single packet is 10ms (assuming that the router can only process one packet at most at the same time. If a new packet arrives while processing a packet, it will be stored in the buffer area). Ignoring the propagation delay of the link, the data transmission rate of all links is 1Mb/s. The time required from the time A sends the packet to the time B receives it is at least ( ). A B",
       "options_zh": [
-        "34ms",
-        "36ms",
-        "38ms",
-        "52ms"
+        "34毫秒",
+        "36毫秒",
+        "38毫秒",
+        "52毫秒"
       ],
       "options_en": [
         "34ms",
@@ -950,10 +950,10 @@ window.COURSE = {
       "stem_zh": "【2010统考真题】在下图所示的采用“存储-转发”方式的分组交换网络中，所有链路 的数据传输速率为100Mb/s,分组大小为1000B,其中分组头大小为20B。若主机H1 向主机H2发送一个大小为980000B的文件，则在不考虑分组拆装时间和传播延迟的情 况下，从H1发送开始到H2接收完为止，需要的时间至少是( )。 H1 H2",
       "stem_en": "[2010 Unified Examination Real Questions] In the packet switching network using the \"store-and-forward\" method shown in the figure below, the data transmission rate of all links is 100Mb/s, the packet size is 1000B, and the packet header size is 20B. If host H1 sends a file with a size of 980000B to host H2, without considering the packet disassembly and assembly time and propagation delay, the time required from the beginning of H1 sending to the completion of H2 receiving is at least (). H1 H2",
       "options_zh": [
-        "80ms",
-        "80.08ms",
-        "80.16ms",
-        "80.24ms"
+        "80毫秒",
+        "80.08毫秒",
+        "80.16毫秒",
+        "80.24毫秒"
       ],
       "options_en": [
         "80ms",
@@ -1037,10 +1037,10 @@ window.COURSE = {
       "stem_zh": "【2023统考真题】在下图所示的分组交换网络中，主机H1和H2通过路由器互连，2段 链路的带宽均为100Mb/s,时延带宽积(单向传播时延×带宽)均为1000b。若H1向H2 发送一个大小为1MB的文件，分组长度为1000B,则从H1开始发送的时刻起到H2收 到文件全部数据时刻止，所需的时间至少是( )。(注：1M=10?。) HI 路由器 H2",
       "stem_en": "[2023 Unified Examination Real Questions] In the packet switching network shown in the figure below, hosts H1 and H2 are interconnected through routers. The bandwidth of the two links is both 100Mb/s, and the delay-bandwidth product (one-way propagation delay × bandwidth) is both 1000b. If H1 sends a file of size 1MB to H2 and the packet length is 1000B, the time required from the time H1 starts sending to the time H2 receives all the data of the file is at least ( ). (Note: 1M=10?.) HI router H2",
       "options_zh": [
-        "80.02ms",
-        "80.08ms",
-        "80.09ms",
-        "80.10ms"
+        "80.02毫秒",
+        "80.08毫秒",
+        "80.09毫秒",
+        "80.10毫秒"
       ],
       "options_en": [
         "80.02ms",
@@ -1122,10 +1122,10 @@ window.COURSE = {
       "stem_zh": "【2025统考真题】某网络拓扑及各链路带宽如下图所示。网络按电路交换方式运行时， 主机H1与H2建立一条带宽为10Mb/s的电路，建立电路时间为32μs;按分组交换方式 运行时，分组长度为400B,忽略分组首部开销。现H1向H2发送一个2MB(1M=10?) 的文件，分别采用电路交换、报文交换、分组交换方式时，H2至少需要Tcs、Ts、Tps 时间才能接收到全部文件内容，则Tcs、Tns、Tps满足的关系是()。 10Mb/s 100Mb/s 1000Mb/s R1 R2 HI H2",
       "stem_en": "[2025 Unified Examination Real Questions] A certain network topology and the bandwidth of each link are shown in the figure below. When the network operates in circuit switching mode, hosts H1 and H2 establish a circuit with a bandwidth of 10Mb/s, and the circuit establishment time is 32μs; when operating in packet switching mode, the packet length is 400B, and the packet header overhead is ignored. Now H1 sends a 2MB (1M=10?) file to H2. When circuit switching, message switching, and packet switching are used respectively, H2 needs at least Tcs, Ts, and Tps time to receive the entire file content. Then the relationship satisfied by Tcs, Tns, and Tps is (). 10Mb/s 100Mb/s 1000Mb/s R1 R2 HI H2",
       "options_zh": [
-        "Tcs>TMs>Tps",
-        "TMs>Tps>Tcs",
-        "TMs>Tcs>Tps",
-        "Tps>TMs>Tcs"
+        "Tcs>TM>Tps",
+        "TM>Tps>Tcs",
+        "TM>Tcs>Tps",
+        "Tps>TM>Tcs"
       ],
       "options_en": [
         "Tcs>TMs>Tps",
@@ -3078,10 +3078,10 @@ window.COURSE = {
       "stem_zh": "已知某信道的信息传输速率为64kb/s,一个载波信号码元有4个有效离散值，则该信道 的波特率为( )。",
       "stem_en": "It is known that the information transmission rate of a certain channel is 64kb/s, and a carrier signal symbol has 4 valid discrete values, then the baud rate of the channel is ( ).",
       "options_zh": [
-        "16kBaud",
-        "32kBaud",
-        "64kBaud",
-        "128kBaud"
+        "16k波特率",
+        "32k波特",
+        "64k波特率",
+        "128k波特"
       ],
       "options_en": [
         "16kBaud",
@@ -3121,10 +3121,10 @@ window.COURSE = {
       "stem_zh": "有一个无噪声的8kHz信道，每个信号包含8级，每秒采样24k次，那么可以获得的最 大传输速率是()。",
       "stem_en": "There is a noise-free 8kHz channel, each signal contains 8 levels and is sampled 24k times per second, then the maximum transmission rate that can be obtained is ().",
       "options_zh": [
-        "24kb/s",
-        "32kb/s",
-        "48kb/s",
-        "72kb/s"
+        "24kb/秒",
+        "32kb/秒",
+        "48kb/秒",
+        "72kb/秒"
       ],
       "options_en": [
         "24kb/s",
@@ -3164,10 +3164,10 @@ window.COURSE = {
       "stem_zh": "对于某带宽为4000Hz的低通信道，采用16种不同的物理状态来表示数据。按照奈奎斯 特定理，信道的最大传输速率是( )。",
       "stem_en": "For a low-pass channel with a bandwidth of 4000Hz, 16 different physical states are used to represent data. According to the Nyquist theorem, the maximum transmission rate of the channel is ().",
       "options_zh": [
-        "4kb/s",
-        "8kb/s",
-        "16kb/s",
-        "32kb/s"
+        "4kb/秒",
+        "8kb/秒",
+        "16kb/秒",
+        "32kb/秒"
       ],
       "options_en": [
         "4kb/s",
@@ -3250,10 +3250,10 @@ window.COURSE = {
       "stem_zh": "电话系统的典型参数是信道带宽为3000Hz,信噪比为30dB,该系统的最大数据传输速 率为()。",
       "stem_en": "Typical parameters of the telephone system are that the channel bandwidth is 3000Hz, the signal-to-noise ratio is 30dB, and the maximum data transmission rate of the system is ().",
       "options_zh": [
-        "3kb/s",
-        "6kb/s",
-        "30kb/s",
-        "64kb/s"
+        "3kb/秒",
+        "6kb/秒",
+        "30kb/秒",
+        "64kb/秒"
       ],
       "options_en": [
         "3kb/s",
@@ -3293,10 +3293,10 @@ window.COURSE = {
       "stem_zh": "一个信道的信号功率是0.14W,噪声功率是0.02W,频率范围为3.5～3.9MHz,则该信 道的最高数据传输速率是( ).",
       "stem_en": "The signal power of a channel is 0.14W, the noise power is 0.02W, and the frequency range is 3.5~3.9MHz, then the maximum data transmission rate of the channel is ().",
       "options_zh": [
-        "1.2Mb/s",
-        "2.4Mb/s",
-        "11.7Mb/s",
-        "23.4Mb/s"
+        "1.2Mb/秒",
+        "2.4Mb/秒",
+        "11.7Mb/秒",
+        "23.4Mb/秒"
       ],
       "options_en": [
         "1.2Mb/s",
@@ -3379,10 +3379,10 @@ window.COURSE = {
       "stem_zh": "一个信道每1/8s采样一次，传输信号共有16种变化状态，最大数据传输速率是( )。",
       "stem_en": "A channel is sampled every 1/8s, and the transmission signal has 16 changing states. The maximum data transmission rate is ().",
       "options_zh": [
-        "16b/s",
-        "32b/s",
-        "48b/s",
-        "64b/s"
+        "16位/秒",
+        "32位/秒",
+        "48位/秒",
+        "64位/秒"
       ],
       "options_en": [
         "16b/s",
@@ -3465,10 +3465,10 @@ window.COURSE = {
       "stem_zh": "【2009统考真题】在无噪声的情况下，若某个通信链路的带宽为3kHz,采用4个相位， 每个相位具有4种幅度的QAM调制技术，则该通信链路的最大数据传输速率是( )。",
       "stem_en": "[2009 Unified Examination Real Questions] In the absence of noise, if the bandwidth of a communication link is 3kHz, using QAM modulation technology with 4 phases and 4 amplitudes for each phase, then the maximum data transmission rate of the communication link is ().",
       "options_zh": [
-        "12kb/s",
-        "24kb/s",
-        "48kb/s",
-        "96kb/s"
+        "12kb/秒",
+        "24kb/秒",
+        "48kb/秒",
+        "96kb/秒"
       ],
       "options_en": [
         "12kb/s",
@@ -3508,10 +3508,10 @@ window.COURSE = {
       "stem_zh": "【2011统考真题】若某个通信链路的数据传输速率为2400b/s,采用4个相位调制，则 该链路的波特率是( )。",
       "stem_en": "[2011 Unified Examination Real Questions] If the data transmission rate of a communication link is 2400b/s and 4 phase modulation is used, then the baud rate of the link is ( ).",
       "options_zh": [
-        "600Baud",
-        "1200Baud",
-        "4800Baud",
-        "9600Baud"
+        "600波特率",
+        "1200波特率",
+        "4800波特率",
+        "9600波特率"
       ],
       "options_en": [
         "600Baud",
@@ -3678,10 +3678,10 @@ window.COURSE = {
       "stem_zh": "【2016统考真题】如下图所示，若连接R2和R3链路的频带宽度为8kHz,信噪比为30dB, 该链路实际数据传输速率约为理论最大数据传输速率的50则该链路的实际数据传输 速率约为()。 R2 R3",
       "stem_en": "[2016 Unified Examination Real Questions] As shown in the figure below, if the frequency bandwidth of the link connecting R2 and R3 is 8kHz and the signal-to-noise ratio is 30dB, the actual data transmission rate of the link is approximately 50% of the theoretical maximum data transmission rate. The actual data transmission rate of the link is approximately (). R2 R3",
       "options_zh": [
-        "8kb/s",
-        "20kb/s",
-        "40kb/s",
-        "80kb/s"
+        "8kb/秒",
+        "20kb/秒",
+        "40kb/秒",
+        "80kb/秒"
       ],
       "options_en": [
         "8kb/s",
@@ -3807,10 +3807,10 @@ window.COURSE = {
       "stem_zh": "【2022统考真题】在一条带宽为200kHz的无噪声信道上，若采用4个幅值的ASK 调 制，则该信道的最大数据传输速率是( )。",
       "stem_en": "[2022 Unified Examination Real Questions] On a noise-free channel with a bandwidth of 200kHz, if ASK modulation with 4 amplitudes is used, the maximum data transmission rate of the channel is ().",
       "options_zh": [
-        "200kb/s",
-        "400kb/s",
-        "800kb/s",
-        "1600kb/s"
+        "200kb/秒",
+        "400kb/秒",
+        "800kb/秒",
+        "1600kb/秒"
       ],
       "options_en": [
         "200kb/s",
@@ -3892,9 +3892,9 @@ window.COURSE = {
       "stem_zh": "【2024统考真题】在下列二进制数字调制方法中，需要2个不同频率载波的是( )。",
       "stem_en": "[2024 Unified Examination Real Questions] Among the following binary digital modulation methods, the one that requires two different frequency carriers is ().",
       "options_zh": [
-        "ASK",
-        "PSK",
-        "FSK",
+        "问",
+        "相移键控",
+        "频移键控",
         "DPSK"
       ],
       "options_en": [
@@ -4690,10 +4690,10 @@ window.COURSE = {
       "stem_zh": "若有5台计算机连接到10Mb/s的集线器上，则每台计算机分得的平均带宽至多为( )。",
       "stem_en": "If there are 5 computers connected to a 10Mb/s hub, the average bandwidth allocated to each computer is at most ().",
       "options_zh": [
-        "2Mb/s",
-        "5Mb/s",
-        "10Mb/s",
-        "50Mb/s"
+        "2Mb/秒",
+        "5Mb/秒",
+        "10Mb/秒",
+        "50Mb/秒"
       ],
       "options_en": [
         "2Mb/s",
@@ -6084,7 +6084,7 @@ window.COURSE = {
       "stem_zh": "数据链路层采用选择重传协议(SR)传输数据，若帧序号采用4比特编号，接收窗口大 小为7,则发送窗口最大是()。",
       "stem_en": "The data link layer uses the selective retransmission protocol (SR) to transmit data. If the frame sequence number uses a 4-bit number and the receiving window size is 7, the maximum sending window is ().",
       "options_zh": [
-        "17",
+        "17 号",
         "8",
         "9",
         "10"
@@ -6518,10 +6518,10 @@ window.COURSE = {
       "stem_zh": "【2014统考真题】主机甲与主机乙之间使用后退N帧协议(GBN)传输数据，主机甲 的发送窗口尺寸为1000,数据帧长为1000B,信道带宽为100Mb/s,主机乙每收到一个 数据帧，就立即利用一个短帧(忽略其传输延迟)进行确认，若主机甲和主机乙之间的 单向传播时延是50ms,则主机甲可以达到的最大平均数据传输速率约为()。",
       "stem_en": "[2014 Unified Examination Real Questions] Host A and Host B use the Backoff N frame protocol (GBN) to transmit data. Host A's sending window size is 1000, the data frame length is 1000B, and the channel bandwidth is 100Mb/s. Every time Host B receives a data frame, it immediately uses a short frame (ignoring its transmission delay) for confirmation. If Host A and Host B The one-way propagation delay is 50ms, then the maximum average data transmission rate that host A can achieve is approximately ().",
       "options_zh": [
-        "10Mb/s",
-        "20Mb/s",
-        "80Mb/s",
-        "100Mb/s"
+        "10Mb/秒",
+        "20Mb/秒",
+        "80Mb/秒",
+        "100Mb/秒"
       ],
       "options_en": [
         "10Mb/s",
@@ -6738,10 +6738,10 @@ window.COURSE = {
       "stem_zh": "【2023统考真题】假设通过同一条信道，数据链路层分别采用停止-等待协议、GBN 协 议和SR 协议(发送窗口和接收窗口相等)传输数据，三个协议的数据帧长相同，忽略 确认帧长，帧序号位数为3比特。若对应三个协议的发送方最大信道利用率分别是U?、 U?和U?,则U?、U?和U?满足的关系是()。",
       "stem_en": "[2023 Unified Examination Real Questions] Assume that through the same channel, the data link layer uses the stop-wait protocol, the GBN protocol and the SR protocol (the sending window and the receiving window are equal) to transmit data. The data frame lengths of the three protocols are the same, the acknowledgment frame length is ignored, and the frame sequence number is 3 bits. If the maximum channel utilization of the sender corresponding to the three protocols is U?, U? and U? respectively, then the relationship satisfied by U?, U? and U? is ().",
       "options_zh": [
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?"
+        "U?≤U?≤U？",
+        "U?≤U?≤U？",
+        "U?≤U?≤U？",
+        "U?≤U?≤U？"
       ],
       "options_en": [
         "U?≤U?≤U?",
@@ -6781,10 +6781,10 @@ window.COURSE = {
       "stem_zh": "【2024统考真题】主机甲通过选择重传(SR)滑动窗口协议向主机乙发送帧的部分过 程如下图所示，Fx为数据帧，ACKx为确认帧，x是位数为3比特的序号。主机乙只对 正确接收的数据帧进行独立确认，发送窗口与接收窗口大小相同且均为最大值。主机甲 在t?时刻和t?时刻发送的数据帧分别是()。 甲 乙 Fo FI F2 丢失 F3 ACK0 t? ? ACK2 ACK3 F1超时- 丢失12 ? 时间",
       "stem_en": "[2024 Unified Examination Real Questions] Part of the process of host A sending a frame to host B by selecting the retransmission (SR) sliding window protocol is shown in the figure below. Fx is a data frame, ACKx is an acknowledgment frame, and x is a 3-bit sequence number. Host B only independently confirms the correctly received data frames, and the sending window and receiving window are the same size and both are the maximum value. The data frames sent by host A at time t? and time t? are () respectively. A B Fo FI F2 Lost F3 ACK0 t? ? ACK2 ACK3 F1 Timeout - Lost 12 ? Time",
       "options_zh": [
-        "F1,F3",
-        "F1,F4",
+        "F1、F3",
+        "F1、F4",
         "F3,F1",
-        "F4,F1"
+        "F4、F1"
       ],
       "options_en": [
         "F1,F3",
@@ -7079,8 +7079,8 @@ window.COURSE = {
       "stem_zh": "在下列协议中，不会发生冲突的是( )。",
       "stem_en": "Among the following protocols, the one that does not conflict is ().",
       "options_zh": [
-        "TDM",
-        "ALOHA",
+        "时分复用",
+        "阿罗哈",
         "CSMA",
         "CSMA/CD"
       ],
@@ -7636,10 +7636,10 @@ window.COURSE = {
       "stem_zh": "【2013统考真题】下列介质访问控制方法中，可能发生冲突的是( ),",
       "stem_en": "[2013 Unified Examination Real Questions] Among the following media access control methods, the one that may conflict is (),",
       "options_zh": [
-        "CDMA",
+        "码分多址",
         "CSMA",
-        "TDMA",
-        "FDMA"
+        "时分多址",
+        "频分多址"
       ],
       "options_en": [
         "CDMA",
@@ -7759,7 +7759,7 @@ window.COURSE = {
       "section": "3.6",
       "knowledge": "sec3-6",
       "stem_zh": "10Base-T以太网采用的传输介质是( )。",
-      "stem_en": "10Base-T以太网采用的传输介质是( )。",
+      "stem_en": "The transmission medium used by 10Base-T Ethernet is ().",
       "options_zh": [
         "双绞线",
         "同轴电缆",
@@ -7841,7 +7841,7 @@ window.COURSE = {
       "section": "3.6",
       "knowledge": "sec3-6",
       "stem_zh": "网卡实现的主要功能在()。",
-      "stem_en": "网卡实现的主要功能在()。",
+      "stem_en": "The main functions implemented by the network card are ().",
       "options_zh": [
         "物理层和数据链路层",
         "数据链路层和网络层",
@@ -7934,10 +7934,10 @@ window.COURSE = {
         "以太网地址通常存储在网卡中"
       ],
       "options_en": [
-        "以太网地址就是通常所说的MAC地址",
-        "MAC地址也称局域网硬件地址",
-        "MAC地址是通过域名解析查得的",
-        "以太网地址通常存储在网卡中"
+        "The Ethernet address is commonly known as the MAC address",
+        "MAC address is also called LAN hardware address",
+        "The MAC address is found through domain name resolution",
+        "The Ethernet address is usually stored in the network card"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.6节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
@@ -8269,10 +8269,10 @@ window.COURSE = {
       "stem_zh": "长度为10km、数据传输速率为10Mb/s的CSMA/CD以太网，信号传播速率为200m/μs. 那么该网络的最小帧长为( )。",
       "stem_en": "A CSMA/CD Ethernet with a length of 10km and a data transmission rate of 10Mb/s has a signal propagation rate of 200m/μs. Then the minimum frame length of the network is ().",
       "options_zh": [
-        "20bit",
-        "200bit",
-        "100bit",
-        "1000bit"
+        "20位",
+        "200位",
+        "100位",
+        "1000位"
       ],
       "options_en": [
         "20bit",
@@ -8528,9 +8528,9 @@ window.COURSE = {
       "stem_en": "In a CSMA/CD LAN, a Hub is used to connect all sites, and the maximum distance from the site to the Hub is limited to 100m, and the signal propagation rate is 200000km/s, then the maximum conflict detection time of the site is ().",
       "options_zh": [
         "2μs",
-        "2ms",
-        "lμs",
-        "Ims"
+        "2毫秒",
+        "微秒",
+        "伊姆斯"
       ],
       "options_en": [
         "2μs",
@@ -8993,10 +8993,10 @@ window.COURSE = {
       "stem_zh": "在下图所示的网络中，假定主机A给主机B发送数据，在MAC帧从接入点AP2转发 到目的主机B的这段链路上，MAC帧的地址1、地址2和地址3分别是( )。 AP2API MAC1 MAC2A B 地址MACA 地址BSSIDI 地址BSSID2 地址MACB",
       "stem_en": "In the network shown in the figure below, assume that host A sends data to host B. On the link where the MAC frame is forwarded from access point AP2 to destination host B, the address 1, address 2 and address 3 of the MAC frame are ( ) respectively. AP2API MAC1 MAC2A B address MACA address BSSIDI address BSSID2 address MACB",
       "options_zh": [
-        "BSSID2,BSSID1,MACB",
-        "MACB,BSSID2,BSSID1",
-        "BSSID2,MACB,MACA",
-        "MACB,BSSID2,MAC?"
+        "BSSID2、BSSID1、MACB",
+        "MACB、BSSID2、BSSID1",
+        "BSSID2、MACB、MACA",
+        "MACB、BSSID2、MAC？"
       ],
       "options_en": [
         "BSSID2,BSSID1,MACB",
@@ -9294,7 +9294,7 @@ window.COURSE = {
       "stem_en": "[2011 Unified Examination Real Questions] Among the following options, the MAC protocol that confirms correctly received data frames is ().",
       "options_zh": [
         "CSMA",
-        "CDMA",
+        "码分多址",
         "CSMA/CD",
         "CSMA/CA"
       ],
@@ -9425,7 +9425,7 @@ window.COURSE = {
         "200m",
         "205m",
         "359m",
-        "512m Switch Hub192.168.3.254 H4 R2 E1 192.168.3.252 H3HI H2 192.168.3.251 192.168.3.2 192.168.3.3"
+        "512m 交换机集线器192.168.3.254 H4 R2 E1 192.168.3.252 H3HI H2 192.168.3.251 192.168.3.2 192.168.3.3"
       ],
       "options_en": [
         "200m",
@@ -9464,7 +9464,7 @@ window.COURSE = {
       "stem_en": "[2017 Unified Examination Real Questions] In the network shown in the figure below, if host H sends an IEEE 802.11 frame F that encapsulates an IP packet accessing the Internet, then the address 1, address 2 and address 3 of frame F are ( ) respectively. (1 ((oH F 00-12-34-56-78-9c AP InternetR 00-12-34-56-78-9a 00-12-34-56-78-9b",
       "options_zh": [
         "00-12-34-56-78-9a,00-12-34-56-78-9b,00-12-34-56-78-9c",
-        "00-12-34-56-78-9b,00-12-34-56-78-9a, 00-12-34-56-78-9c",
+        "00-12-34-56-78-9b、00-12-34-56-78-9a、00-12-34-56-78-9c",
         "00-12-34-56-78-9b,00-12-34-56-78-9c,00-12-34-56-78-9a",
         "00-12-34-56-78-9a,00-12-34-56-78-9c,00-12-34-56-78-9b"
       ],
@@ -9766,10 +9766,10 @@ window.COURSE = {
       "stem_zh": "【2025统考真题】在某个10Base-T以太网的冲突域内，若主机甲向主机乙发送数据帧 时发生了连续11次冲突，则甲再次尝试发送该数据帧的最大间隔时间是( )。",
       "stem_en": "[2025 Unified Examination Real Questions] In the collision domain of a certain 10Base-T Ethernet, if 11 consecutive conflicts occur when Host A sends a data frame to Host B, the maximum interval between A's attempts to send the data frame again is ().",
       "options_zh": [
-        "0.512ms",
-        "0.5632ms",
-        "52.3776ms",
-        "104.8064ms"
+        "0.512毫秒",
+        "0.5632毫秒",
+        "52.3776毫秒",
+        "104.8064毫秒"
       ],
       "options_en": [
         "0.512ms",
@@ -10021,9 +10021,9 @@ window.COURSE = {
       "stem_en": "Which of the following protocols does not belong to the TCP/IP family ().",
       "options_zh": [
         "ICMP",
-        "TCP",
-        "FTP",
-        "HDLC"
+        "传输控制协议",
+        "文件传输协议",
+        "高密度脂蛋白层"
       ],
       "options_en": [
         "ICMP",
@@ -10794,10 +10794,10 @@ window.COURSE = {
       "stem_zh": "对于由交换机连接的10Mb/s以太网，若有10个用户，则每个用户能占有的带宽为( )。",
       "stem_en": "For a 10Mb/s Ethernet network connected by a switch, if there are 10 users, the bandwidth that each user can occupy is ().",
       "options_zh": [
-        "1Mb/s",
-        "2Mb/s",
-        "10Mb/s",
-        "100Mb/s"
+        "1Mb/秒",
+        "2Mb/秒",
+        "10Mb/秒",
+        "100Mb/秒"
       ],
       "options_en": [
         "1Mb/s",
@@ -12707,7 +12707,7 @@ window.COURSE = {
       "stem_zh": "IP规定每个C类网络最多可以有()台主机或路由器。",
       "stem_en": "IP stipulates that each Class C network can have up to () hosts or routers.",
       "options_zh": [
-        "254",
+        "第254章",
         "256",
         "32",
         "1024"
@@ -14037,9 +14037,9 @@ window.COURSE = {
       "stem_en": "The protocol that can dynamically configure IP addresses for hosts is ().",
       "options_zh": [
         "ARP",
-        "RARP",
-        "DHCP",
-        "NAT"
+        "远程地址解析协议",
+        "动态主机配置协议",
+        "网络地址转换"
       ],
       "options_en": [
         "ARP",
@@ -14461,10 +14461,10 @@ window.COURSE = {
       "stem_zh": "【2012统考真题】在TCP/IP体系结构中，直接为ICMP提供服务的协议是( )。",
       "stem_en": "[2012 Unified Examination Real Questions] In the TCP/IP architecture, the protocol that directly provides services for ICMP is ().",
       "options_zh": [
-        "PPP",
-        "IP",
-        "UDP",
-        "TCP"
+        "购买力平价",
+        "知识产权",
+        "UDP协议",
+        "传输控制协议"
       ],
       "options_en": [
         "PPP",
@@ -14636,10 +14636,10 @@ window.COURSE = {
       "stem_zh": "【2017统考真题】若将网络21.3.0.0/16划分为128个规模相同的子网，则每个子网可分 配的最大IP地址个数是( )。",
       "stem_en": "[2017 Unified Examination Real Questions] If the network 21.3.0.0/16 is divided into 128 subnets of the same size, the maximum number of IP addresses that can be allocated to each subnet is ().",
       "options_zh": [
-        "254",
+        "第254章",
         "256",
         "510",
-        "512"
+        "第512章"
       ],
       "options_en": [
         "254",
@@ -14810,7 +14810,7 @@ window.COURSE = {
       "stem_en": "[2019 Unified Examination Real Questions] If 101.200.16.0/20 is divided into 5 subnets, the number of assignable IP addresses in the smallest possible subnet is ().",
       "options_zh": [
         "126",
-        "254",
+        "第254章",
         "510",
         "1022"
       ],
@@ -15774,9 +15774,9 @@ window.COURSE = {
       "stem_zh": "用于域间路由的协议是( )。",
       "stem_en": "The protocol used for inter-domain routing is ( ).",
       "options_zh": [
-        "RIP",
-        "BGP",
-        "OSPF",
+        "安息吧",
+        "边界网关协议",
+        "开放式SPF协议",
         "ARP"
       ],
       "options_en": [
@@ -15858,7 +15858,7 @@ window.COURSE = {
       "stem_zh": "在RIP中，假设路由器X和路由器K是两个相邻的路由器，X向K说“我到目的网络 Y的距离为N”,则收到此信息的K就知道“若将到网络Y的下一个路由器选为X,则 我到网络Y的距离为( )”。(假设N小于15)",
       "stem_en": "In RIP, assume that router X and router K are two adjacent routers. (assuming N is less than 15)",
       "options_zh": [
-        "N",
+        "氮",
         "N-1",
         "1",
         "N+1"
@@ -18118,10 +18118,10 @@ window.COURSE = {
       "stem_zh": "下列哪个TCP熟知端口号是错误的?( )",
       "stem_en": "Which of the following TCP well-known port numbers is incorrect? ( )",
       "options_zh": [
-        "TELNET:23",
-        "SMTP:25",
-        "HTTP:80",
-        "FTP:24"
+        "远程登录：23",
+        "邮件发送：25",
+        "HTTP：80",
+        "FTP：24"
       ],
       "options_en": [
         "TELNET:23",
@@ -19275,10 +19275,10 @@ window.COURSE = {
       "stem_zh": "当TCP报文段标志字段中的( )为1时，表示必须释放连接，然后重新建立连接。",
       "stem_en": "When ( ) in the TCP segment flag field is 1, it means that the connection must be released and then re-established.",
       "options_zh": [
-        "URG",
-        "RST",
-        "ACK",
-        "FIN"
+        "乌尔格",
+        "快速恢复时间",
+        "确认",
+        "鳍"
       ],
       "options_en": [
         "URG",
@@ -19571,10 +19571,10 @@ window.COURSE = {
       "stem_zh": "TCP在40Gb/s的线路上传送数据，若TCP充分利用了线路的带宽，则经过( )后， TCP会发生序号绕回(使用了之前用过的字节序号，已知232/5×10?=0.859)。",
       "stem_en": "TCP transmits data on a 40Gb/s line. If TCP fully utilizes the bandwidth of the line, after ( ), TCP will wrap around the sequence number (using the previously used byte sequence number, known as 232/5×10?=0.859).",
       "options_zh": [
-        "859ms",
-        "85.9ms",
-        "8.59ms",
-        "0.859ms"
+        "859毫秒",
+        "85.9毫秒",
+        "8.59毫秒",
+        "0.859毫秒"
       ],
       "options_en": [
         "859ms",
@@ -19782,10 +19782,10 @@ window.COURSE = {
       "stem_zh": "主机A和B之间建立了一个TCP连接，A向B发送的第一个SYN报文段中的序号值 (seq)等于211,数据传输结束在释放连接时，A向B发送的第4次挥手报文段的seq 等于985,则在本次通信过程中，A向B总共发送了( )字节的数据。",
       "stem_en": "A TCP connection is established between hosts A and B. The sequence number value (seq) in the first SYN message segment sent by A to B is equal to 211. When the data transmission is completed and the connection is released, the seq of the fourth wave message segment sent by A to B is equal to 985. During this communication process, A has sent a total of ( ) bytes of data to B.",
       "options_zh": [
-        "771",
-        "772",
-        "773",
-        "774"
+        "第771章",
+        "第772章",
+        "第773章",
+        "第774章"
       ],
       "options_en": [
         "771",
@@ -19824,10 +19824,10 @@ window.COURSE = {
       "stem_zh": "A和B之间建立了TCP连接，A向B发送了一个报文段，其中序号字段seq=200,确 认序号字段ack=201,数据部分有2B,那么在B对该报文的确认报文段中( )。",
       "stem_en": "A TCP connection is established between A and B. A sends a message segment to B, in which the sequence number field seq=200, the confirmation sequence number field ack=201, and the data part contains 2B, then in B's confirmation message segment for the message ( ).",
       "options_zh": [
-        "seq=202,ack=200",
-        "seq=201,ack=201",
-        "seq=201,ack=202",
-        "seq=202,ack=201"
+        "序列=202，确认=200",
+        "序列=201，确认=201",
+        "序列=201，确认=202",
+        "序列=202，确认=201"
       ],
       "options_en": [
         "seq=202,ack=200",
@@ -20038,7 +20038,7 @@ window.COURSE = {
       "stem_en": "A initiates a TCP connection with B. The initial sequence number chosen by A is 200. If the last segment does not carry data during the establishment of the connection between A and B, the sequence number of the data segment sent by A to B after the TCP connection is established is ( ).",
       "options_zh": [
         "203",
-        "202",
+        "第202章",
         "201",
         "200"
       ],
@@ -20079,7 +20079,7 @@ window.COURSE = {
       "stem_zh": "A发起与B的TCP连接，A选择的初始序号为1666,连接建立过程中未发送任何数据， TCP连接建立后，A给B发送了1000B数据，B正确接收后发送给A的确认序号是( )。",
       "stem_en": "A initiates a TCP connection with B. The initial sequence number selected by A is 1666. No data is sent during the connection establishment process. After the TCP connection is established, A sends 1000B data to B. After B receives it correctly, the confirmation sequence number sent to A is ( ).",
       "options_zh": [
-        "1667",
+        "第1667章",
         "2666",
         "2667",
         "2668"
@@ -20334,10 +20334,10 @@ window.COURSE = {
       "stem_zh": "甲和乙刚建立 TCP连接，并约定最大段长为2KB,假设乙总是及时清空缓存，保证接 收窗口始终为20KB, ssthresh为16KB,若双向传输时间为10ms,发送时延忽略不计， 且没有发生拥塞的情况，则经过( ),甲的发送窗口第一次达到20KB。",
       "stem_en": "A and B have just established a TCP connection and agreed that the maximum segment length is 2KB. Assume that B always clears the cache in time to ensure that the receiving window is always 20KB and ssthresh is 16KB. If the two-way transmission time is 10ms, the sending delay is negligible, and there is no congestion, after ( ), A's sending window reaches 20KB for the first time.",
       "options_zh": [
-        "40ms",
-        "50ms",
-        "60ms",
-        "70ms"
+        "40毫秒",
+        "50毫秒",
+        "60毫秒",
+        "70毫秒"
       ],
       "options_en": [
         "40ms",
@@ -20548,10 +20548,10 @@ window.COURSE = {
       "stem_zh": "假设在没有发生拥塞的情况下，在一条往返时延RTT为10ms的线路上采用慢开始控制 策略。若接收窗口的大小为24KB,最大报文段MSS为2KB,则发送方能发送出第一个 完全窗口(也就是发送窗口达到24KB)需要的时间是( )。",
       "stem_en": "Assume that the slow start control strategy is adopted on a line with a round-trip delay RTT of 10ms when no congestion occurs. If the size of the receiving window is 24KB and the maximum message segment MSS is 2KB, then the time required for the sender to send out the first full window (that is, the sending window reaches 24KB) is ( ).",
       "options_zh": [
-        "30ms",
-        "40ms",
-        "50ms",
-        "60ms"
+        "30毫秒",
+        "40毫秒",
+        "50毫秒",
+        "60毫秒"
       ],
       "options_en": [
         "30ms",
@@ -20591,10 +20591,10 @@ window.COURSE = {
       "stem_zh": "甲向乙发起一个TCP连接，最大段长MSS=1KB,RTT=3ms,乙的接收缓存为16KB, 且乙的接收缓存仅有数据存入而无数据取出，则甲从连接建立成功至发送窗口达到 8KB,需经过的最小时间以及此时乙的接收缓存的可用空间分别为()。",
       "stem_en": "A initiates a TCP connection to B. The maximum segment length is MSS=1KB, RTT=3ms, B's receiving buffer is 16KB, and B's receiving buffer only stores data but no data is taken out. Then the minimum time that A needs to elapse from the successful establishment of the connection to the sending window reaching 8KB and the available space of B's ​​receiving buffer at this time are () respectively.",
       "options_zh": [
-        "3ms,15KB",
-        "9ms,9KB",
-        "6ms,13KB",
-        "12ms,8KB"
+        "3毫秒，15KB",
+        "9毫秒，9KB",
+        "6毫秒，13KB",
+        "12毫秒，8KB"
       ],
       "options_en": [
         "3ms,15KB",
@@ -20719,7 +20719,7 @@ window.COURSE = {
       "stem_en": "[2010 Unified Examination Real Questions] A TCP connection has been established between Host A and Host B. The maximum TCP segment length is 1000B. If the current congestion window of Host A is 4000B, after Host A sends two maximum segments to Host B, it successfully receives the confirmation segment of the first segment sent by Host B. The size of the receiving window advertised in the confirmation segment is 2000B, then the maximum number of bytes that Host A can send to Host B at this time is ().",
       "options_zh": [
         "1000",
-        "2000",
+        "2000年",
         "3000",
         "4000"
       ],
@@ -20760,10 +20760,10 @@ window.COURSE = {
       "stem_zh": "【2011统考真题】主机甲向主机乙发送一个(SYN=1,seq=11220)的TCP段，期望 与主机乙建立 TCP连接，若主机乙接受该连接请求，则主机乙向主机甲发送的正确的 TCP段可能是()。",
       "stem_en": "[2011 Unified Examination Real Questions] Host A sends a (SYN=1, seq=11220) TCP segment to Host B, hoping to establish a TCP connection with Host B. If Host B accepts the connection request, the correct TCP segment sent by Host B to Host A may be ().",
       "options_zh": [
-        "(SYN=0,ACK=0, seq=11221,ack=11221)",
-        "(SYN=1,ACK=1,seq=11220,ack=11220)",
-        "(SYN=1,ACK=1,seq=11221,ack=11221)",
-        "(SYN=0,ACK=0,seq=11220,ack=11220)"
+        "（SYN=0，ACK=0，seq=11221，ack=11221）",
+        "（SYN=1，ACK=1，seq=11220，ack=11220）",
+        "（SYN=1，ACK=1，seq=11221，ack=11221）",
+        "（SYN=0，ACK=0，seq=11220，ack=11220）"
       ],
       "options_en": [
         "(SYN=0,ACK=0, seq=11221,ack=11221)",
@@ -20973,10 +20973,10 @@ window.COURSE = {
       "stem_zh": "【2017统考真题】若甲向乙发起一个TCP连接，最大段长MSS=1KB,RTT=5ms,乙 开辟的接收缓存为64KB,则甲从连接建立成功至发送窗口达到32KB,需经过的时间至 少是( )。",
       "stem_en": "[2017 Unified Examination Real Questions] If A initiates a TCP connection to B, the maximum segment length is MSS=1KB, RTT=5ms, and the receiving buffer opened by B is 64KB, then the time that A needs to elapse from the successful establishment of the connection to the sending window reaching 32KB is at least ( ).",
       "options_zh": [
-        "25ms",
-        "30ms",
-        "160ms",
-        "165ms"
+        "25毫秒",
+        "30毫秒",
+        "160毫秒",
+        "165毫秒"
       ],
       "options_en": [
         "25ms",
@@ -21059,8 +21059,8 @@ window.COURSE = {
       "stem_zh": "【2019统考真题】若主机甲主动发起一个与主机乙的TCP连接，甲、乙选择的初始序 号分别为2018和2046,则第三次握手TCP段的确认序号是( ).",
       "stem_en": "[2019 Unified Examination Real Questions] If host A actively initiates a TCP connection with host B, and the initial sequence numbers chosen by A and B are 2018 and 2046 respectively, then the confirmation sequence number of the TCP segment of the third handshake is ( ).",
       "options_zh": [
-        "2018",
-        "2019",
+        "2018年",
+        "2019年",
         "2046",
         "2047"
       ],
@@ -21102,10 +21102,10 @@ window.COURSE = {
       "stem_zh": "【2020统考真题】若主机甲与主机乙已建立一条TCP连接，最大段长(MSS)为1KB, 往返时间(RTT)为2ms,则在不出现拥塞的前提下，拥塞窗口从8KB增长到32KB所 需的最长时间是()。",
       "stem_en": "[2020 Unified Examination Real Questions] If Host A and Host B have established a TCP connection, the maximum segment length (MSS) is 1KB, and the round-trip time (RTT) is 2ms, then the maximum time required for the congestion window to grow from 8KB to 32KB without congestion is ().",
       "options_zh": [
-        "4ms",
-        "8ms",
-        "24ms",
-        "48ms"
+        "4毫秒",
+        "8毫秒",
+        "24毫秒",
+        "48毫秒"
       ],
       "options_en": [
         "4ms",
@@ -21389,10 +21389,10 @@ window.COURSE = {
       "stem_zh": "【2024统考真题】假设主机H通过TCP向服务器发送长度为3000B的报文，往返时间RTT= 10ms,最长报文段寿命MSL=30s,最大报文段长度MSS=1000B,忽略TCP段的传输时延， 报文传输结束后H首先请求断开连接，则从H请求建立TCP连接时刻起，到H进入CLOSED 状态为止，所需的时间至少是( )。",
       "stem_en": "[2024 Unified Examination Real Questions] Assume that host H sends a message with a length of 3000B to the server through TCP. The round-trip time RTT=10ms, the maximum segment life MSL=30s, the maximum segment length MSS=1000B, ignoring the transmission delay of the TCP segment. After the message transmission is completed, H first requests to disconnect, then from the time H requests to establish a TCP connection to the time H enters the CLOSED state, the time required is at least ( ).",
       "options_zh": [
-        "30.03s",
-        "30.04s",
-        "60.03s",
-        "60.04s"
+        "30.03秒",
+        "30.04秒",
+        "60.03秒",
+        "60.04秒"
       ],
       "options_en": [
         "30.03s",
@@ -21476,10 +21476,10 @@ window.COURSE = {
       "stem_zh": "【2025统考真题】Time是一个提供时间查询服务的CIS架构网络应用，支持客户通过UDP 或TCP向Time服务器请求时间服务。若某客户与某Time服务器通信的往返时间RTT=8ms, 则该客户分别通过UDP和TCP向该服务器请求服务，所需的最少时间分别是()。",
       "stem_en": "[2025 Unified Examination Real Questions] Time is a CIS architecture network application that provides time query services. It supports customers to request time services from the Time server through UDP or TCP. If the round-trip time RTT of a client communicating with a Time server is 8ms, then the client requests services from the server through UDP and TCP respectively, and the minimum time required is ().",
       "options_zh": [
-        "8ms,8ms",
-        "8ms,16ms",
-        "16ms,8ms",
-        "16ms, 16ms"
+        "8毫秒,8毫秒",
+        "8毫秒、16毫秒",
+        "16毫秒,8毫秒",
+        "16毫秒，16毫秒"
       ],
       "options_en": [
         "8ms,8ms",
@@ -22295,10 +22295,10 @@ window.COURSE = {
       "stem_zh": "【2018统考真题】下列TCP/IP应用层协议中，可以使用传输层无连接服务的是()。",
       "stem_en": "[2018 Unified Examination Real Questions] Among the following TCP/IP application layer protocols, the one that can use the transport layer connectionless service is ().",
       "options_zh": [
-        "FTP",
-        "DNS",
-        "SMTP",
-        "HTTP"
+        "文件传输协议",
+        "域名系统",
+        "邮件传输协议",
+        "HTTP协议"
       ],
       "options_en": [
         "FTP",
@@ -22340,10 +22340,10 @@ window.COURSE = {
       "stem_zh": "【2020统考真题】假设下图所示网络中的本地域名服务器只提供递归查询服务，其他域 名服务器都只提供迭代查询服务；局域网内主机访问 Intemet 上各服务器的往返时间 (RTT)均为10ms,忽略其他各种时延。若主机H通过超链接http://www.abc.com/index. html请求浏览纯文本Web页 index.html,则从单击超链接开始到浏览器接收到index.html 页面为止，所需的最短时间与最长时间分别是( )。 本地域名 服务器 路由器 根域名Internet 服务器 com顶级 域名服务器 abc.com域名服务器 局域网 wwwabc.com H",
       "stem_en": "[2020 Unified Examination Real Questions] Assume that the local domain name server in the network shown in the figure below only provides recursive query services, and other domain name servers only provide iterative query services; the round-trip time (RTT) of hosts in the LAN accessing each server on Internet is 10ms, ignoring other delays. If host H requests to browse the plain text Web page index.html through the hyperlink http://www.abc.com/index.html, then the minimum and maximum time required from clicking the hyperlink to the browser receiving the index.html page are () respectively. Local domain name server router root domain name Internet server com top-level domain name server abc.com domain name server LAN wwwabc.com H",
       "options_zh": [
-        "10ms,40ms",
-        "10ms,50ms",
-        "20ms,40ms",
-        "20ms,50ms"
+        "10毫秒,40毫秒",
+        "10毫秒,50毫秒",
+        "20毫秒,40毫秒",
+        "20毫秒,50毫秒"
       ],
       "options_en": [
         "10ms,40ms",
@@ -22472,10 +22472,10 @@ window.COURSE = {
       "stem_zh": "控制信息是带外传送的协议是( )。",
       "stem_en": "The protocol in which control information is transmitted out-of-band is ().",
       "options_zh": [
-        "HTTP",
-        "SMTP",
-        "FTP",
-        "POP"
+        "HTTP协议",
+        "邮件传输协议",
+        "文件传输协议",
+        "流行音乐"
       ],
       "options_en": [
         "HTTP",
@@ -22815,10 +22815,10 @@ window.COURSE = {
       "stem_zh": "FTP支持两种方式的传输：ASCII方式和Binary(二进制)方式。通常文本文件的传输 采用()方式，而图像、声音等非文本文件采用( )方式传输。",
       "stem_en": "FTP supports two modes of transmission: ASCII mode and Binary (binary) mode. Usually text files are transmitted using the () method, while non-text files such as images and sounds are transmitted using the () method.",
       "options_zh": [
-        "ASCII, Binary",
-        "Binary,ASCII",
+        "ASCII、二进制",
+        "二进制，ASCII",
         "ASCII,ASCII",
-        "Binary, Binary"
+        "二进制，二进制"
       ],
       "options_en": [
         "ASCII, Binary",
@@ -23035,8 +23035,8 @@ window.COURSE = {
       "stem_zh": "SMTP基于传输层的( )协议，POP3基于传输层的()协议。",
       "stem_en": "SMTP is based on the transport layer ( ) protocol, and POP3 is based on the transport layer ( ) protocol.",
       "options_zh": [
-        "TCP, TCP",
-        "TCP, UDP",
+        "传输控制协议，传输控制协议",
+        "TCP、UDP",
         "UDP,UDP",
         "UDP,UDP"
       ],
@@ -23120,10 +23120,10 @@ window.COURSE = {
       "stem_zh": "用Firefox(浏览器)在Gmail中向邮件服务器发送邮件时，使用的是( )协议。",
       "stem_en": "When using Firefox (browser) to send emails to the mail server in Gmail, the ( ) protocol is used.",
       "options_zh": [
-        "HTTP",
+        "HTTP协议",
         "POP3",
-        "P2P",
-        "SMTP"
+        "对等",
+        "邮件传输协议"
       ],
       "options_en": [
         "HTTP",
@@ -23163,9 +23163,9 @@ window.COURSE = {
       "stem_en": "When the user agent can only send but not receive email, it may be that the ( ) address is wrong.",
       "options_zh": [
         "POP3",
-        "SMTP",
-        "HTTP",
-        "Mail"
+        "邮件传输协议",
+        "HTTP协议",
+        "邮件"
       ],
       "options_en": [
         "POP3",
@@ -23205,9 +23205,9 @@ window.COURSE = {
       "stem_zh": "不能用于用户从邮件服务器接收电子邮件的协议是( )。",
       "stem_en": "The protocol that cannot be used by users to receive email from the mail server is ( ).",
       "options_zh": [
-        "HTTP",
+        "HTTP协议",
         "POP3",
-        "SMTP",
+        "邮件传输协议",
         "IMAP"
       ],
       "options_en": [
@@ -23502,10 +23502,10 @@ window.COURSE = {
       "stem_zh": "下面的( )协议中，客户与服务器之间采用面向无连接的协议进行通信。",
       "stem_en": "In the following ( ) protocol, a connectionless protocol is used to communicate between the client and the server.",
       "options_zh": [
-        "FTP",
-        "SMTP",
-        "DNS",
-        "HTTP"
+        "文件传输协议",
+        "邮件传输协议",
+        "域名系统",
+        "HTTP协议"
       ],
       "options_en": [
         "FTP",
@@ -23765,10 +23765,10 @@ window.COURSE = {
       "stem_zh": "仅需Web服务器对HTTP报文进行响应，但不需要返回请求对象时，HTTP请求报文应 该使用的方法是()。",
       "stem_en": "When the web server only needs to respond to the HTTP message but does not need to return the request object, the method that the HTTP request message should use is ().",
       "options_zh": [
-        "GET",
-        "PUT",
-        "POST",
-        "HEAD"
+        "得到",
+        "放",
+        "邮政",
+        "头"
       ],
       "options_en": [
         "GET",
@@ -24073,10 +24073,10 @@ window.COURSE = {
       "stem_zh": "主机H通过持久的HTIP/1.1协议请求服务器S上的5KB数据，最大段长MSS=1KB,往 返时间RTT=50ms,最长报文段寿命MSL=800ms,假设双方的接收窗口都足够大，当H 收到来自S的第一个携带数据的报文段后，立即向S发送连接释放报文段(注：连接释放 报文段可以携带数据信息或确认信息)。从H请求与S建立TCP连接时刻起，到H进入 CLOSED状态为止，所需的时间至少是()。",
       "stem_en": "Host H requests 5KB data from server S through the persistent HTIP/1.1 protocol. The maximum segment length MSS=1KB, the round-trip time RTT=50ms, and the maximum segment life MSL=800ms. Assuming that the receiving windows of both parties are large enough, when H receives the first segment carrying data from S, it immediately sends a connection release segment to S (note: the connection release segment can carry data information or confirmation information). From the moment H requests to establish a TCP connection with S until H enters the CLOSED state, the time required is at least ().",
       "options_zh": [
-        "1000ms",
-        "1200ms",
-        "1600ms",
-        "1800ms"
+        "1000毫秒",
+        "1200毫秒",
+        "1600毫秒",
+        "1800毫秒"
       ],
       "options_en": [
         "1000ms",
@@ -24160,10 +24160,10 @@ window.COURSE = {
       "stem_zh": "【2014统考真题】使用浏览器访问某大学的Web网站主页时，不可能使用到的协议是( )。",
       "stem_en": "[2014 Unified Examination Real Questions] When using a browser to access the homepage of a university's Web website, the protocol that cannot be used is ().",
       "options_zh": [
-        "PPP",
+        "购买力平价",
         "ARP",
-        "UDP",
-        "SMTP"
+        "UDP协议",
+        "邮件传输协议"
       ],
       "options_en": [
         "PPP",
@@ -24247,10 +24247,10 @@ window.COURSE = {
       "stem_zh": "【2022 统考真题】假设主机H通过HTTP/1.1请求浏览某Web 服务器S上的Web 页 news408.html,news408.html引用了同目录下的1幅图像，news408.html文件大小为IMSS (最大段长),图像文件大小为3MSS,H访问S的往返时间RTT=10 ms,忽略HTTP 响应报文的首部开销和TCP段传输时延。若H已完成域名解析，则从H请求与S建立 TCP连接时刻起，到接收到全部内容止，所需的时间至少是( )。",
       "stem_en": "[2022 Unified Examination Real Questions] Assume that host H requests to browse the Web page news408.html on a certain Web server S through HTTP/1.1. News408.html refers to an image in the same directory. The file size of news408.html is IMSS (maximum segment length), the image file size is 3MSS, and the round-trip time of H accessing S is RTT=10 ms, ignoring the header overhead of the HTTP response message and the TCP segment transmission delay. If H has completed domain name resolution, the time required from the time when H requests to establish a TCP connection with S to when all the content is received is at least ( ).",
       "options_zh": [
-        "30ms",
-        "40ms",
-        "50ms",
-        "60ms"
+        "30毫秒",
+        "40毫秒",
+        "50毫秒",
+        "60毫秒"
       ],
       "options_en": [
         "30ms",
@@ -24330,13 +24330,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Considering \"Why layering in the Internet\", which one is WRONG?",
+      "stem_zh": "考虑“为什么要在互联网中分层”，哪一个是错误的？",
       "stem_en": "Considering \"Why layering in the Internet\", which one is WRONG?",
       "options_zh": [
-        "explicit structure allows identification, relationship of complex system's pieces",
-        "modularization eases maintenance",
-        "being able to joint more countries/regions in the implementation of the Internet",
-        "change of implementation of layer's service is transparent to the rest of the Internet"
+        "显式结构允许识别复杂系统各部分之间的关​​系",
+        "模块化简化了维护",
+        "能够联合更多国家/地区实施互联网",
+        "层服务实现的更改对于互联网的其余部分是透明的"
       ],
       "options_en": [
         "explicit structure allows identification, relationship of complex system's pieces",
@@ -24372,13 +24372,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "dns",
-      "stem_zh": "PINDUODUO wants to keep a purchase record for each customer. What technology is used?",
+      "stem_zh": "拼多多希望为每个顾客保留一份购买记录。使用什么技术？",
       "stem_en": "PINDUODUO wants to keep a purchase record for each customer. What technology is used?",
       "options_zh": [
-        "Cookies",
-        "FTP",
-        "Cache",
-        "DNS"
+        "曲奇饼",
+        "文件传输协议",
+        "缓存",
+        "域名系统"
       ],
       "options_en": [
         "Cookies",
@@ -24411,13 +24411,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "What is the feature of a Virus?",
+      "stem_zh": "病毒有什么特点？",
       "stem_en": "What is the feature of a Virus?",
       "options_zh": [
-        "Requires some form of human interaction to spread",
-        "Shall vanish after a period of time",
-        "No user replication needed",
-        "Can not affect off-line computer"
+        "需要某种形式的人类互动才能传播",
+        "一段时间后会消失",
+        "无需用户复制",
+        "不影响离线电脑"
       ],
       "options_en": [
         "Requires some form of human interaction to spread",
@@ -24450,13 +24450,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which delay depends on link distance?",
+      "stem_zh": "哪个延迟取决于链路距离？",
       "stem_en": "Which delay depends on link distance?",
       "options_zh": [
-        "Processing delay",
-        "Queueing delay",
-        "Transmission delay",
-        "Propagation delay"
+        "处理延迟",
+        "排队延迟",
+        "传输延迟",
+        "传播延迟"
       ],
       "options_en": [
         "Processing delay",
@@ -24489,13 +24489,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Given `traceroute: gaia.cs.umass.edu to www.eurecom.fr`, which one is RIGHT?",
+      "stem_zh": "给定“traceroute：gaia.cs.umass.edu 到 www.eurecom.fr”，哪一个是正确的？",
       "stem_en": "Given `traceroute: gaia.cs.umass.edu to www.eurecom.fr`, which one is RIGHT?",
       "options_zh": [
-        "1 cs-gw (128.119.240.254) 1 ms 1 ms 2 ms denotes 2 measurements",
-        "\"ms\" denotes mile * second",
-        "* * * means no response (probe lost, router not replying)",
-        "The IP of gaia.cs.umass.edu is 193.55.113.142"
+        "1 cs-gw (128.119.240.254) 1 ms 1 ms 2 ms 表示 2 个测量",
+        "“ms”表示英里 * 秒",
+        "* * * 表示无响应（探针丢失，路由器未回复）",
+        "gaia.cs.umass.edu的IP是193.55.113.142"
       ],
       "options_en": [
         "1 cs-gw (128.119.240.254) 1 ms 1 ms 2 ms denotes 2 measurements",
@@ -24529,13 +24529,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "Which one is WRONG about router forwarding?",
+      "stem_zh": "关于路由器转发，哪一项是错误的？",
       "stem_en": "Which one is WRONG about router forwarding?",
       "options_zh": [
-        "if arrival rate exceeds transmission rate for a while, packets can be dropped when buffer fills",
-        "destination address locates in arriving packet's tail",
-        "routing: determines source-destination route taken by packets",
-        "forwarding: move packets from router's input to appropriate output"
+        "如果到达速率超过传输速率一段时间，当缓冲区填满时，数据包可能会被丢弃",
+        "目的地址位于到达数据包的尾部",
+        "路由：确定数据包所采取的源-目的路由",
+        "转发：将数据包从路由器的输入移动到适当的输出"
       ],
       "options_en": [
         "if arrival rate exceeds transmission rate for a while, packets can be dropped when buffer fills",
@@ -24568,13 +24568,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "About the four sources of packet delay, which is WRONG?",
+      "stem_zh": "关于数据包延迟的四个来源，哪一个是错误的？",
       "stem_en": "About the four sources of packet delay, which is WRONG?",
       "options_zh": [
-        "d_nodal=d_trans+d_queue+d_prop+d_proc",
-        "Queueing delay (waiting at input link for transmission)",
-        "Transmission delay: check bit errors and determine output link",
-        "d_trans = L/R (where L: packet length in bits; R: link bandwidth in bps) — marked as wrong per exam key"
+        "d_node=d_trans+d_queue+d_prop+d_proc",
+        "排队延迟（在输入链路等待传输）",
+        "传输延迟：检查误码并确定输出链路",
+        "d_trans = L/R（其中 L：以位为单位的数据包长度；R：以 bps 为单位的链路带宽）— 根据考试密钥标记为错误"
       ],
       "options_en": [
         "d_nodal=d_trans+d_queue+d_prop+d_proc",
@@ -24607,13 +24607,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "About the Internet, which is NOT true?",
+      "stem_zh": "关于互联网，哪一个是不正确的？",
       "stem_en": "About the Internet, which is NOT true?",
       "options_zh": [
-        "Communication links contain fiber, copper, radio, satellite",
-        "Billions of connected computing devices",
-        "ISPs design protocols that control sending/receiving of messages",
-        "Packet switches are routers and switches that forward packets"
+        "通信链路包含光纤、铜线、无线电、卫星",
+        "数十亿连接的计算设备",
+        "ISP 设计控制消息发送/接收的协议",
+        "分组交换机是转发分组的路由器和交换机"
       ],
       "options_en": [
         "Communication links contain fiber, copper, radio, satellite",
@@ -24646,13 +24646,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Over a fixed route, which delay component is variable?",
+      "stem_zh": "在固定路线上，哪个延迟分量是可变的？",
       "stem_en": "Over a fixed route, which delay component is variable?",
       "options_zh": [
-        "Queueing delay",
-        "Transmission delay",
-        "Processing delay",
-        "Propagation delay"
+        "排队延迟",
+        "传输延迟",
+        "处理延迟",
+        "传播延迟"
       ],
       "options_en": [
         "Queueing delay",
@@ -24685,13 +24685,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Packet switching: which is WRONG?",
+      "stem_zh": "数据包交换：哪一个是错误的？",
       "stem_en": "Packet switching: which is WRONG?",
       "options_zh": [
-        "no congestion",
-        "great for bursty data",
-        "resource sharing feature",
-        "simpler, no call setup"
+        "没有拥堵",
+        "非常适合突发数据",
+        "资源共享功能",
+        "更简单，无需呼叫设置"
       ],
       "options_en": [
         "no congestion",
@@ -24727,10 +24727,10 @@ window.COURSE = {
       "stem_zh": "Classify: China Mobile inter-province fibre link",
       "stem_en": "Classify: China Mobile inter-province fiber link",
       "options_zh": [
-        "ISP Core Network",
-        "Local Area Network",
-        "Mobile Network",
-        "Home Network"
+        "ISP核心网络",
+        "局域网",
+        "移动网络",
+        "家庭网络"
       ],
       "options_en": [
         "ISP Core Network",
@@ -24763,13 +24763,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Highest-throughput access technology?",
+      "stem_zh": "最高吞吐量的接入技术？",
       "stem_en": "Highest-throughput access technology?",
       "options_zh": [
-        "HFC",
-        "Satellite",
+        "氢氟碳化合物",
+        "卫星",
         "DSL",
-        "FTTH"
+        "光纤到户"
       ],
       "options_en": [
         "HFC",
@@ -24802,7 +24802,7 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "One packet switch, store-and-forward, L=1500 bytes, R1=1 Mbps, R2=2 Mbps. Total end-to-end delay?",
+      "stem_zh": "一台数据包交换机，存储转发，L=1500 字节，R1=1 Mbps，R2=2 Mbps。端到端总延迟？",
       "stem_en": "One packet switch, store-and-forward, L=1500 bytes, R1=1 Mbps, R2=2 Mbps. Total end-to-end delay?",
       "options_zh": [
         "8 ms",
@@ -24841,13 +24841,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "At t = d_trans = L/R, where is the last bit?",
+      "stem_zh": "当 t = d_trans = L/R 时，最后一位在哪里？",
       "stem_en": "At t = d_trans = L/R, where is the last bit?",
       "options_zh": [
-        "Just arriving at host B",
-        "Just leaving host A",
-        "In the link, not yet reached B",
-        "Unknown"
+        "刚到达主机B",
+        "刚离开主机A",
+        "在链接中，尚未到达B",
+        "未知"
       ],
       "options_en": [
         "Just arriving at host B",
@@ -24882,13 +24882,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "http",
-      "stem_zh": "Circuit-switched network would be more suitable for which application?",
+      "stem_zh": "电路交换网络更适合哪种应用？",
       "stem_en": "Circuit-switched network would be more suitable for which application?",
       "options_zh": [
-        "email",
-        "Voice call",
-        "HTTP",
-        "FTP"
+        "电子邮件",
+        "语音通话",
+        "HTTP协议",
+        "文件传输协议"
       ],
       "options_en": [
         "email",
@@ -24921,13 +24921,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "( ) provides delay measurement from source to each router along end-to-end Internet path.",
+      "stem_zh": "( ) 提供沿端到端 Internet 路径从源到每个路由器的延迟测量。",
       "stem_en": "( ) provides delay measurement from source to each router along end-to-end Internet path.",
       "options_zh": [
-        "ping",
-        "router",
-        "traceroute",
-        "get-end"
+        "平",
+        "路由器",
+        "跟踪路由",
+        "结束"
       ],
       "options_en": [
         "ping",
@@ -24961,13 +24961,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "About the Internet protocol stack, which is WRONG?",
+      "stem_zh": "关于互联网协议栈，哪一个是错误的？",
       "stem_en": "About the Internet protocol stack, which is WRONG?",
       "options_zh": [
-        "Link Layer: frame transfer between neighboring network elements",
-        "Physical Layer: process-process data transfer",
-        "Network Layer: routing of datagrams source to destination",
-        "Application Layer: supporting network applications"
+        "链路层：相邻网络元素之间的帧传输",
+        "物理层：进程间数据传输",
+        "网络层：数据报源到目的地的路由",
+        "应用层：支持网络应用"
       ],
       "options_en": [
         "Link Layer: frame transfer between neighboring network elements",
@@ -25000,13 +25000,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "About Internet structure, which is WRONG?",
+      "stem_zh": "关于互联网的结构，哪一个是错误的？",
       "stem_en": "About Internet structure, which is WRONG?",
       "options_zh": [
-        "Network of networks is very complex",
-        "Evolution was driven by ICT technologies",
-        "Access ISPs must in turn be interconnected",
-        "End systems connect via access ISPs"
+        "网络的网络非常复杂",
+        "ICT 技术推动了发展",
+        "接入 ISP 必须依次互连",
+        "终端系统通过接入 ISP 连接"
       ],
       "options_en": [
         "Network of networks is very complex",
@@ -25039,13 +25039,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Packet length L = 7.5 Mbits, transmission rate R = 1.5 Mbps. Which one is right?",
+      "stem_zh": "数据包长度 L = 7.5 Mbits，传输速率 R = 1.5 Mbps。哪一个是正确的？",
       "stem_en": "Packet length L = 7.5 Mbits, transmission rate R = 1.5 Mbps. Which one is right?",
       "options_zh": [
-        "one-hop transmission delay = 10 sec",
-        "Entire packet must arrive at router before it can be transmitted on next link (store-and-forward)",
-        "takes R/L seconds to transmit L-bit packet into link at R bps",
-        "end-end delay = L/R (only valid for single hop)"
+        "一跳传输延迟 = 10 秒",
+        "整个数据包必须到达路由器才能在下一个链路上传输（存储转发）",
+        "需要 R/L 秒才能以 R bps 将 L 位数据包传输到链路中",
+        "端到端延迟 = L/R（仅对单跳有效）"
       ],
       "options_en": [
         "one-hop transmission delay = 10 sec",
@@ -25078,13 +25078,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The media where signals propagate in copper, fiber, coax is:",
+      "stem_zh": "信号在铜线、光纤、同轴电缆中传播的介质是：",
       "stem_en": "The media where signals propagate in copper, fiber, coax is:",
       "options_zh": [
-        "solid media",
-        "guided media",
-        "unguided media",
-        "twisted media"
+        "固体介质",
+        "引导媒体",
+        "不受引导的媒体",
+        "扭曲的媒体"
       ],
       "options_en": [
         "solid media",
@@ -25118,13 +25118,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "dns",
-      "stem_zh": "Primary function of DNS?",
+      "stem_zh": "DNS的主要功能？",
       "stem_en": "Primary function of DNS?",
       "options_zh": [
-        "Encrypt passwords",
-        "Translate domain names into IP addresses",
-        "Assign dynamic IP addresses",
-        "Route packets between autonomous systems"
+        "加密密码",
+        "将域名翻译成IP地址",
+        "分配动态IP地址",
+        "在自治系统之间路由数据包"
       ],
       "options_en": [
         "Encrypt passwords",
@@ -25157,7 +25157,7 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Two serial links of 100 Mbps and 5 Mbps. Max achievable end-to-end throughput is limited by:",
+      "stem_zh": "两个 100 Mbps 和 5 Mbps 的串行链路。可实现的最大端到端吞吐量受以下因素限制：",
       "stem_en": "Two serial links of 100 Mbps and 5 Mbps. Max achievable end-to-end throughput is limited by:",
       "options_zh": [
         "100 Mbps",
@@ -25196,13 +25196,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "ARP (Address Resolution Protocol) is used to:",
+      "stem_zh": "ARP（地址解析协议）用于：",
       "stem_en": "ARP (Address Resolution Protocol) is used to:",
       "options_zh": [
-        "Map an IP address to a MAC address on the same local network",
-        "Map a MAC address to an IP address globally",
-        "Resolve domain names to IP addresses",
-        "Dynamically assign IP addresses"
+        "将 IP 地址映射到同一本地网络上的 MAC 地址",
+        "全局将 MAC 地址映射到 IP 地址",
+        "将域名解析为IP地址",
+        "动态分配IP地址"
       ],
       "options_en": [
         "Map an IP address to a MAC address on the same local network",
@@ -25236,12 +25236,12 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "http",
-      "stem_zh": "Which provides encrypted IP communication mainly at the network layer?",
+      "stem_zh": "主要在网络层提供加密的IP通信？",
       "stem_en": "Which provides encrypted IP communication mainly at the network layer?",
       "options_zh": [
-        "TLS",
+        "传输层安全协议",
         "HTTPS",
-        "IPsec",
+        "网络安全协议",
         "WPA2"
       ],
       "options_en": [
@@ -25277,13 +25277,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "Main purpose of NAT (Network Address Translation)?",
+      "stem_zh": "NAT（网络地址转换）的主要用途？",
       "stem_en": "Main purpose of NAT (Network Address Translation)?",
       "options_zh": [
-        "Translate port numbers into MAC addresses",
-        "Allow multiple private hosts to share a single (or few) public IP address(es)",
-        "Encrypt packets at the application layer",
-        "Replace DNS servers"
+        "将端口号转换为 MAC 地址",
+        "允许多个私有主机共享一个（或几个）公共 IP 地址",
+        "应用层加密报文",
+        "更换 DNS 服务器"
       ],
       "options_en": [
         "Translate port numbers into MAC addresses",
@@ -25318,13 +25318,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "In HTTP, a persistent connection means:",
+      "stem_zh": "在 HTTP 中，持久连接意味着：",
       "stem_en": "In HTTP, a persistent connection means:",
       "options_zh": [
-        "Each object request uses a new TCP connection",
-        "Multiple objects are sent over the same TCP connection",
-        "The connection is encrypted by default",
-        "Only one request is ever allowed"
+        "每个对象请求使用一个新的 TCP 连接",
+        "通过同一 TCP 连接发送多个对象",
+        "连接默认是加密的",
+        "只允许一个请求"
       ],
       "options_en": [
         "Each object request uses a new TCP connection",
@@ -25358,13 +25358,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "switching",
-      "stem_zh": "An Ethernet switch separates ______ by default (not broadcast domains without VLANs).",
+      "stem_zh": "以太网交换机默认分隔______（不是没有VLAN 的广播域）。",
       "stem_en": "An Ethernet switch separates ______ by default (not broadcast domains without VLANs).",
       "options_zh": [
-        "broadcast domains",
-        "collision domains",
-        "IP subnets automatically",
-        "transport ports"
+        "广播域",
+        "冲突域",
+        "自动IP子网",
+        "运输港口"
       ],
       "options_en": [
         "broadcast domains",
@@ -25399,13 +25399,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "DHCP (Dynamic Host Configuration Protocol) is used to:",
+      "stem_zh": "DHCP（动态主机配置协议）用于：",
       "stem_en": "DHCP (Dynamic Host Configuration Protocol) is used to:",
       "options_zh": [
-        "Statically configure a router's routing table",
-        "Dynamically assign IP address, subnet mask, default gateway, DNS to a host",
-        "Translate names to addresses permanently",
-        "Encrypt DNS queries"
+        "静态配置路由器的路由表",
+        "为主机动态分配IP地址、子网掩码、默认网关、DNS",
+        "将名称永久翻译为地址",
+        "加密 DNS 查询"
       ],
       "options_en": [
         "Statically configure a router's routing table",
@@ -25440,13 +25440,13 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Which transport protocol is connectionless and does not guarantee delivery/ordering?",
+      "stem_zh": "哪种传输协议是无连接的并且不保证交付/订购？",
       "stem_en": "Which transport protocol is connectionless and does not guarantee delivery/ordering?",
       "options_zh": [
-        "TCP",
-        "UDP",
+        "传输控制协议",
+        "UDP协议",
         "SCTP",
-        "TLS"
+        "传输层安全协议"
       ],
       "options_en": [
         "TCP",
@@ -25483,10 +25483,10 @@ window.COURSE = {
       "stem_zh": "单选题 ( ) servers are responsible for managing and providing authoritative DNS information for domains such as .com, .org, .net, .uk or .au.",
       "stem_en": "Multiple choice question ( ) servers are responsible for managing and providing authoritative DNS information for domains such as .com, .org, .net, .uk or .au.",
       "options_zh": [
-        "ULD",
-        "TLD",
-        "Root",
-        "SSD"
+        "集装式",
+        "顶级域名",
+        "根",
+        "固态硬盘"
       ],
       "options_en": [
         "ULD",
@@ -25524,9 +25524,9 @@ window.COURSE = {
       "stem_en": "Multiple choice question When contacting the root DNS server for www.neuq.edu.cn, the root DNS server shall tell you where to find ( ) domains.",
       "options_zh": [
         "www.neuq.edu.cn",
-        "neuq.edu.cn",
+        "南京大学教育网",
         ".cn",
-        "edu.cn"
+        "教育网"
       ],
       "options_en": [
         "www.neuq.edu.cn",
@@ -25563,10 +25563,10 @@ window.COURSE = {
       "stem_zh": "单选题 \"( )\" Maps a hostname to an IPv4 address in DNS.",
       "stem_en": "Multiple choice question \"( )\" Maps a hostname to an IPv4 address in DNS.",
       "options_zh": [
-        "AAAA Record",
-        "MX Record",
-        "CNAME Record",
-        "A Record"
+        "AAAA记录",
+        "MX记录",
+        "CNAME记录",
+        "记录"
       ],
       "options_en": [
         "AAAA Record",
@@ -25603,10 +25603,10 @@ window.COURSE = {
       "stem_zh": "多选题 According to the class, which statements are true about DNS?",
       "stem_en": "Multiple choice question According to the class, which statements are true about DNS?",
       "options_zh": [
-        "DNS is a globally distributed hierarchical naming system.",
-        "The best infrastructure is often invisible.",
-        "DNS functions like a directory service.",
-        "Top-Level Domain Servers are at the top of the DNS hierarchy."
+        "DNS 是一个全球分布的分层命名系统。",
+        "最好的基础设施往往是看不见的。",
+        "DNS 的功能类似于目录服务。",
+        "顶级域名服务器位于 DNS 层次结构的顶部。"
       ],
       "options_en": [
         "DNS is a globally distributed hierarchical naming system.",
@@ -26073,13 +26073,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "udp",
-      "stem_zh": "Which of the following does not included in UDP header.",
+      "stem_zh": "以下哪项不包含在 UDP 报头中。",
       "stem_en": "Which of the following does not included in UDP header.",
       "options_zh": [
-        "Source port number",
-        "Destination port number",
-        "Checksum",
-        "Sequence number"
+        "源端口号",
+        "目的端口号",
+        "校验和",
+        "序号"
       ],
       "options_en": [
         "Source port number",
@@ -26116,13 +26116,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "____ maintains connection-state in the end systems. This connection state includes receive and send buffers, congestion-control parameters, and sequence and acknowledgment number parameters.",
+      "stem_zh": "____ 维护终端系统的连接状态。该连接状态包括接收和发送缓冲区、拥塞控制参数以及序列和确认号参数。",
       "stem_en": "____ maintains connection-state in the end systems. This connection state includes receive and send buffers, congestion-control parameters, and sequence and acknowledgment number parameters.",
       "options_zh": [
-        "UDP",
-        "TCP",
-        "HTTP",
-        "DNS"
+        "UDP协议",
+        "传输控制协议",
+        "HTTP协议",
+        "域名系统"
       ],
       "options_en": [
         "UDP",
@@ -26194,13 +26194,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "PPP's link-control protocols (LCP) accomplish ( ).",
+      "stem_zh": "PPP 的链路控制协议 (LCP) 完成 ( )。",
       "stem_en": "PPP's link-control protocols (LCP) accomplish ( ).",
       "options_zh": [
-        "taking down the PPP link",
-        "initializing the PPP link",
-        "maintaining the PPP link",
-        "all of the above"
+        "断开 PPP 链路",
+        "初始化 PPP 链路",
+        "维护 PPP 链路",
+        "上述所有的"
       ],
       "options_en": [
         "taking down the PPP link",
@@ -26234,7 +26234,7 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "There are two states in TCP congestion control, which are ____.",
+      "stem_zh": "TCP拥塞控制有两种状态，分别是____。",
       "stem_en": "There are two states in TCP congestion control, which are ____.",
       "options_zh": [
         "slow start and congestion abandon",
@@ -26274,13 +26274,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "TCP provides flow control by having the sender maintain a variable called the ____.",
+      "stem_zh": "TCP 通过让发送方维护一个名为 ____ 的变量来提供流量控制。",
       "stem_en": "TCP provides flow control by having the sender maintain a variable called the ____.",
       "options_zh": [
-        "buffer",
-        "Receive window",
-        "Congestion window",
-        "Sliding window"
+        "缓冲",
+        "接收窗口",
+        "拥塞窗口",
+        "推拉窗"
       ],
       "options_en": [
         "buffer",
@@ -26313,13 +26313,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which of the following is correct? ( )",
+      "stem_zh": "以下哪项是正确的？ ( )",
       "stem_en": "Which of the following is correct? ( )",
       "options_zh": [
-        "A portable computer with an Ethernet card always has the same MAC address, no matter where the computer goes.",
-        "All of the above",
-        "No two adapters have the same MAC address.",
-        "MAC broadcast address is FF-FF-FF-FF-FF-FF."
+        "带有以太网卡的便携式计算机始终具有相同的 MAC 地址，无论计算机位于何处。",
+        "上述所有的",
+        "没有两个适配器具有相同的 MAC 地址。",
+        "MAC广播地址是FF-FF-FF-FF-FF-FF。"
       ],
       "options_en": [
         "A portable computer with an Ethernet card always has the same MAC address, no matter where the computer goes.",
@@ -26353,11 +26353,11 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "A File size of 500,000 bytes, MSS equals 1000 bytes. When we want to transmit this file with TCP, the sequence number of the first segment is 0, and the sequence number of the second segment is ____.",
+      "stem_zh": "文件大小为 500,000 字节，MSS 等于 1000 字节。当我们要用TCP传输这个文件时，第一个报文段的序号是0，第二个报文段的序号是____。",
       "stem_en": "A File size of 500,000 bytes, MSS equals 1000 bytes. When we want to transmit this file with TCP, the sequence number of the first segment is 0, and the sequence number of the second segment is ____.",
       "options_zh": [
         "1000",
-        "500000",
+        "50万",
         "999",
         "1001"
       ],
@@ -26393,13 +26393,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "The MSS is the maximum amount of ____ layer data in the segment, not the maximum size of the TCP segment including headers.",
+      "stem_zh": "MSS是报文段中____层数据的最大数量，而不是包括报头在内的TCP报文段的最大大小。",
       "stem_en": "The MSS is the maximum amount of ____ layer data in the segment, not the maximum size of the TCP segment including headers.",
       "options_zh": [
-        "Link",
-        "Application",
-        "Transport",
-        "Networking"
+        "关联",
+        "应用",
+        "运输",
+        "联网"
       ],
       "options_en": [
         "Link",
@@ -26434,13 +26434,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "The maximum amount of data that can be grabbed and placed in a segment is limited by the ____.",
+      "stem_zh": "可以抓取并放入段中的最大数据量受 ____ 限制。",
       "stem_en": "The maximum amount of data that can be grabbed and placed in a segment is limited by the ____.",
       "options_zh": [
-        "Maximum segment size (MSS)",
-        "MTU",
-        "Check sum",
-        "Sequence number"
+        "最大段大小 (MSS)",
+        "最大传输单元",
+        "校验和",
+        "序号"
       ],
       "options_en": [
         "Maximum segment size (MSS)",
@@ -26474,13 +26474,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "How does TCP sender perceive congestion?",
+      "stem_zh": "TCP发送方如何感知拥塞？",
       "stem_en": "How does TCP sender perceive congestion?",
       "options_zh": [
-        "Either [A] and [B]",
-        "[A]: Through a timeout event",
-        "Both [A] and [B]",
-        "[B]: Through a receiving duplicate ACK-s event"
+        "[A] 和 [B] 之一",
+        "[A]：通过超时事件",
+        "[A] 和 [B]",
+        "[B]：通过接收重复的 ACK-s 事件"
       ],
       "options_en": [
         "Either [A] and [B]",
@@ -26514,7 +26514,7 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "dns",
-      "stem_zh": "The port number used by DNS is ____.",
+      "stem_zh": "DNS 使用的端口号是____。",
       "stem_en": "The port number used by DNS is ____.",
       "options_zh": [
         "25",
@@ -26553,13 +26553,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The host that initiates the session in the Internet is labeled as ____.",
+      "stem_zh": "在 Internet 中发起会话的主机标记为 ____。",
       "stem_en": "The host that initiates the session in the Internet is labeled as ____.",
       "options_zh": [
-        "router",
-        "server",
-        "user agent",
-        "client"
+        "路由器",
+        "服务器",
+        "用户代理",
+        "客户"
       ],
       "options_en": [
         "router",
@@ -26593,13 +26593,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "routing",
-      "stem_zh": "In the following descriptions about MAC address, which one is not correct? ( )",
+      "stem_zh": "下列有关 MAC 地址的描述中，哪一项是不正确的？ ( )",
       "stem_en": "In the following descriptions about MAC address, which one is not correct? ( )",
       "options_zh": [
-        "The MAC address is the address of one node's adapter.",
-        "MAC address has a hierarchical structure.",
-        "The MAC address doesn't change no matter where the adapter goes.",
-        "No two adapters have the same MAC address."
+        "MAC 地址是一个节点适配器的地址。",
+        "MAC地址具有层次结构。",
+        "无论适配器去往何处，MAC 地址都不会改变。",
+        "没有两个适配器具有相同的 MAC 地址。"
       ],
       "options_en": [
         "The MAC address is the address of one node's adapter.",
@@ -26634,13 +26634,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "The MSS is typically set by first determining the length of the largest link-layer frame that can be sent by the local sending host (the so-called ____), and then will fit into a single link-layer frame.",
+      "stem_zh": "MSS的设置通常是首先确定本地发送主机可以发送的最大链路层帧的长度（所谓____），然后将其装入单个链路层帧中。",
       "stem_en": "The MSS is typically set by first determining the length of the largest link-layer frame that can be sent by the local sending host (the so-called ____), and then will fit into a single link-layer frame.",
       "options_zh": [
-        "Check sum",
-        "MTU",
-        "Maximum segment size (MSS)",
-        "Sequence number"
+        "校验和",
+        "最大传输单元",
+        "最大段大小 (MSS)",
+        "序号"
       ],
       "options_en": [
         "Check sum",
@@ -26674,13 +26674,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "routing",
-      "stem_zh": "In the following four descriptions about the relationship between the transport layer and the network layer, which one is not correct?",
+      "stem_zh": "下面四种关于传输层和网络层关系的描述，哪一种是不正确的？",
       "stem_en": "In the following four descriptions about the relationship between the transport layer and the network layer, which one is not correct?",
       "options_zh": [
-        "A computer network may make available multiple transport protocols",
-        "The transport-layer protocol provides logical communication between hosts",
-        "The services that a transport-layer protocol can provide are often constrained by the service model of the network-layer protocol",
-        "The transport-layer protocol provides logical communication between processes"
+        "计算机网络可以提供多种传输协议",
+        "传输层协议提供主机之间的逻辑通信",
+        "传输层协议所能提供的服务往往受到网络层协议的服务模型的限制",
+        "传输层协议提供进程之间的逻辑通信"
       ],
       "options_en": [
         "A computer network may make available multiple transport protocols",
@@ -26713,13 +26713,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "MAC address is in ( ) of the computer.",
+      "stem_zh": "MAC 地址位于计算机的 ( ) 中。",
       "stem_en": "MAC address is in ( ) of the computer.",
       "options_zh": [
-        "cache",
-        "hard disk",
-        "RAM",
-        "NIC"
+        "缓存",
+        "硬盘",
+        "内存",
+        "网卡"
       ],
       "options_en": [
         "cache",
@@ -26753,12 +26753,12 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "routing",
-      "stem_zh": "Because there are both network-layer addresses (for example, Internet IP addresses) and link-layer addresses (that is, LAN addresses), there is a need to translate between them. For the Internet, this is the job of ( ).",
+      "stem_zh": "由于同时存在网络层地址（例如Internet IP地址）和链路层地址（即LAN地址），因此需要在它们之间进行转换。对于互联网来说，这是（ ）的工作。",
       "stem_en": "Because there are both network-layer addresses (for example, Internet IP addresses) and link-layer addresses (that is, LAN addresses), there is a need to translate between them. For the Internet, this is the job of ( ).",
       "options_zh": [
-        "RIP",
-        "IP",
-        "OSPF",
+        "安息吧",
+        "知识产权",
+        "开放式SPF协议",
         "ARP"
       ],
       "options_en": [
@@ -26795,13 +26795,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "To implement the multicast services the Internet employs the ____ protocol.",
+      "stem_zh": "为了实现多播服务，互联网采用____协议。",
       "stem_en": "To implement the multicast services the Internet employs the ____ protocol.",
       "options_zh": [
-        "TCP",
-        "UDP",
-        "IGMP",
-        "FTP"
+        "传输控制协议",
+        "UDP协议",
+        "组播组管理协议",
+        "文件传输协议"
       ],
       "options_en": [
         "TCP",
@@ -26834,13 +26834,13 @@ window.COURSE = {
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The receive side of transport layer reassembles segments into messages, passes to ____ layer.",
+      "stem_zh": "传输层的接收端将数据段重新组装成消息，传递到____层。",
       "stem_en": "The receive side of transport layer reassembles segments into messages, passes to ____ layer.",
       "options_zh": [
-        "Application",
-        "Networking",
-        "Physical",
-        "MAC"
+        "应用",
+        "联网",
+        "身体的",
+        "苹果"
       ],
       "options_en": [
         "Application",
@@ -26873,13 +26873,13 @@ window.COURSE = {
       "source": "NETFUN Revision V2（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "According to the class, which institutes contribute to the foundation of the Internet?",
+      "stem_zh": "根据班级的说法，哪些机构为互联网的基础做出了贡献？",
       "stem_en": "According to the class, which institutes contribute to the foundation of the Internet?",
       "options_zh": [
         "IEEE",
-        "Sun microsystems",
-        "Intel",
-        "DARPA"
+        "太阳微系统公司",
+        "英特尔",
+        "美国国防部高级研究计划局"
       ],
       "options_en": [
         "IEEE",
@@ -26912,13 +26912,13 @@ window.COURSE = {
       "source": "NETFUN Revision V2（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In terms of the range, computer network can be classified into:",
+      "stem_zh": "计算机网络从范围上可分为：",
       "stem_en": "In terms of the range, computer network can be classified into:",
       "options_zh": [
-        "LAN",
-        "PAN",
-        "WAN",
-        "MAN"
+        "局域网",
+        "平底锅",
+        "广域网",
+        "男人"
       ],
       "options_en": [
         "LAN",
@@ -26951,7 +26951,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Access networks can be loosely classified into three categories: residential access, company access and ( ) access.",
+      "stem_zh": "接入网络可以大致分为三类：住宅接入、公司接入和（ ）接入。",
       "stem_en": "Access networks can be loosely classified into three categories: residential access, company access and ( ) access.",
       "options_zh": [
         "wireless",
@@ -26990,7 +26990,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the following options, which belongs to the network core? ( )",
+      "stem_zh": "以下选项中，哪个属于网络核心？ ( )",
       "stem_en": "In the following options, which belongs to the network core? ( )",
       "options_zh": [
         "routers",
@@ -27029,7 +27029,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the Internet, end systems are connected together by ( ).",
+      "stem_zh": "在互联网中，终端系统通过（ ）连接在一起。",
       "stem_en": "In the Internet, end systems are connected together by ( ).",
       "options_zh": [
         "fiber optics",
@@ -27068,7 +27068,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "There are two classes of packet-switched networks: ( ) networks and virtual-circuit networks.",
+      "stem_zh": "分组交换网络有两类：( )网络和虚电路网络。",
       "stem_en": "There are two classes of packet-switched networks: ( ) networks and virtual-circuit networks.",
       "options_zh": [
         "television",
@@ -27107,7 +27107,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the following options, which one is not a guided media? ( )",
+      "stem_zh": "下列选项中，哪一项不是引导媒体？ ( )",
       "stem_en": "In the following options, which one is not a guided media? ( )",
       "options_zh": [
         "satellite",
@@ -27147,7 +27147,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "routing",
-      "stem_zh": "In the following four descriptions, which one is correct? ( )",
+      "stem_zh": "下列四种描述中，哪一种是正确的？ ( )",
       "stem_en": "In the following four descriptions, which one is correct? ( )",
       "options_zh": [
         "The traffic intensity must be greater than 1.",
@@ -27186,7 +27186,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The Internet's network layer is responsible for moving network-layer packets known as ( ) from one host to another.",
+      "stem_zh": "Internet 的网络层负责将称为 ( ) 的网络层数据包从一台主机移动到另一台主机。",
       "stem_en": "The Internet's network layer is responsible for moving network-layer packets known as ( ) from one host to another.",
       "options_zh": [
         "segment",
@@ -27225,7 +27225,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The units of data exchanged by a link-layer protocol are called ( )",
+      "stem_zh": "链路层协议交换的数据单元称为（ ）",
       "stem_en": "The units of data exchanged by a link-layer protocol are called ( )",
       "options_zh": [
         "Datagrams",
@@ -27264,7 +27264,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The ( ) is a worldwide computer network, that is, a network that interconnects millions of computing devices throughout the world.",
+      "stem_zh": "( ) 是一个全球计算机网络，即将全世界数百万计算设备互连的网络。",
       "stem_en": "The ( ) is a worldwide computer network, that is, a network that interconnects millions of computing devices throughout the world.",
       "options_zh": [
         "television net",
@@ -27303,7 +27303,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which kind of media is not a guided media? ( )",
+      "stem_zh": "哪种媒体不是引导性媒体？ ( )",
       "stem_en": "Which kind of media is not a guided media? ( )",
       "options_zh": [
         "a coaxial cable",
@@ -27342,7 +27342,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, La/R should no greater than ( ).",
+      "stem_zh": "假设a为数据包到达队列的平均速率，R为传输速率，所有数据包由L位组成，La/R不应大于( )。",
       "stem_en": "Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, La/R should no greater than ( ).",
       "options_zh": [
         "0",
@@ -27381,7 +27381,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "There are many private networks, such as many corporate and government networks, whose hosts cannot exchange messages with hosts outside of the private network. These private networks are often referred to as ( ).",
+      "stem_zh": "有许多专用网络，例如许多公司和政府网络，其主机无法与专用网络之外的主机交换消息。这些专用网络通常称为 ( )。",
       "stem_en": "There are many private networks, such as many corporate and government networks, whose hosts cannot exchange messages with hosts outside of the private network. These private networks are often referred to as ( ).",
       "options_zh": [
         "intranets",
@@ -27420,7 +27420,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which kind of media is a guided media? ( )",
+      "stem_zh": "什么样的媒体是引导性媒体？ ( )",
       "stem_en": "Which kind of media is a guided media? ( )",
       "options_zh": [
         "geostationary satellite",
@@ -27459,7 +27459,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the following options, which does not define in protocol? ( )",
+      "stem_zh": "下列选项中，哪些是协议中没有定义的？ ( )",
       "stem_en": "In the following options, which does not define in protocol? ( )",
       "options_zh": [
         "the format of messages exchanged between two or more communicating entities",
@@ -27498,7 +27498,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the Internet, the equivalent concept to end systems is ( ).",
+      "stem_zh": "在互联网中，与端系统等效的概念是（ ）。",
       "stem_en": "In the Internet, the equivalent concept to end systems is ( ).",
       "options_zh": [
         "hosts",
@@ -27537,7 +27537,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "( ) means that the switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link.",
+      "stem_zh": "( ) 表示交换机必须先接收整个数据包，然后才能开始将数据包的第一位传输到出站链路上。",
       "stem_en": "( ) means that the switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link.",
       "options_zh": [
         "End-to-end connection",
@@ -27576,7 +27576,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the following options, which does not belong to the network edge? ( )",
+      "stem_zh": "下列选项中，哪个不属于网络边缘？ ( )",
       "stem_en": "In the following options, which does not belong to the network edge? ( )",
       "options_zh": [
         "routers",
@@ -27615,7 +27615,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, then the traffic intensity is ( )",
+      "stem_zh": "假设a为数据包到达队列的平均速率，R为传输速率，所有数据包由L位组成，则流量强度为( )",
       "stem_en": "Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, then the traffic intensity is ( )",
       "options_zh": [
         "L/a",
@@ -27656,7 +27656,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "The protocols of various layers are called ( ).",
+      "stem_zh": "各层的协议称为( )。",
       "stem_en": "The protocols of various layers are called ( ).",
       "options_zh": [
         "TCP/IP",
@@ -27695,7 +27695,7 @@ window.COURSE = {
       "source": "Wk2测验整理",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "( ) makes sure that neither side of a connection overwhelms the other side by sending too many packets too fast.",
+      "stem_zh": "( ) 确保连接的任何一方都不会因过快发送过多数据包而压垮另一方。",
       "stem_en": "( ) makes sure that neither side of a connection overwhelms the other side by sending too many packets too fast.",
       "options_zh": [
         "Handshaking procedure",
@@ -27734,13 +27734,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which one below is the network equipment operating at the physical layer?",
+      "stem_zh": "下面哪一个是运行在物理层的网络设备？",
       "stem_en": "Which one below is the network equipment operating at the physical layer?",
       "options_zh": [
-        "Gateway",
-        "Amplifier",
-        "Switch",
-        "Router"
+        "网关",
+        "扩音器",
+        "转变",
+        "路由器"
       ],
       "options_en": [
         "Gateway",
@@ -27773,13 +27773,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "If packet length L = 7.5 Mbits and transmission rate R = 1.5 Mbps, which one below is right?",
+      "stem_zh": "如果数据包长度 L = 7.5 Mbits，传输速率 R = 1.5 Mbps，下面哪一项是正确的？",
       "stem_en": "If packet length L = 7.5 Mbits and transmission rate R = 1.5 Mbps, which one below is right?",
       "options_zh": [
-        "one-hop transmission delay = 10 sec",
-        "takes R/L seconds to transmit (push out) L-bit packet into link at R bps",
-        "end-end delay = L/R",
-        "Entire packet must arrive at router before it can be transmitted on next link"
+        "一跳传输延迟 = 10 秒",
+        "需要 R/L 秒才能以 R bps 的速率将 L 位数据包传输（推出）到链路中",
+        "端到端延迟 = L/R",
+        "整个数据包必须到达路由器才能在下一个链路上传输"
       ],
       "options_en": [
         "one-hop transmission delay = 10 sec",
@@ -27812,13 +27812,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Approach to structuring network applications are C/S and ( ).",
+      "stem_zh": "构建网络应用程序的方法是 C/S 和 ( )。",
       "stem_en": "Approach to structuring network applications are C/S and ( ).",
       "options_zh": [
-        "PPP",
-        "B/S",
-        "A/S",
-        "P2P"
+        "购买力平价",
+        "信息系统",
+        "作为",
+        "对等"
       ],
       "options_en": [
         "PPP",
@@ -27851,13 +27851,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The device shown in the picture is most likely to be?",
+      "stem_zh": "图中所示的设备最有可能是？",
       "stem_en": "The device shown in the picture is most likely to be?",
       "options_zh": [
-        "A router",
-        "A server",
-        "A switch",
-        "A client host"
+        "路由器一个",
+        "一台服务器",
+        "一个开关",
+        "客户端主机"
       ],
       "options_en": [
         "A router",
@@ -27891,7 +27891,7 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In a 2025 smart-city deployment, an IoT team is given the network 10.20.0.0/16. They need at least 120 subnets, each supporting 200 hosts. Which subnet mask can they use?",
+      "stem_zh": "在 2025 年智慧城市部署中，物联网团队分配的网络为 10.20.0.0/16。他们需要至少 120 个子网，每个子网支持 200 台主机。他们可以使用哪个子网掩码？",
       "stem_en": "In a 2025 smart-city deployment, an IoT team is given the network 10.20.0.0/16. They need at least 120 subnets, each supporting 200 hosts. Which subnet mask can they use?",
       "options_zh": [
         "/20",
@@ -27931,13 +27931,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "architecture",
-      "stem_zh": "Which of the following is a function of the Physical Layer in the OSI model?",
+      "stem_zh": "以下哪一项是 OSI 模型中物理层的功能？",
       "stem_en": "Which of the following is a function of the Physical Layer in the OSI model?",
       "options_zh": [
-        "Transmitting bits",
-        "Routing packets",
-        "Error correction",
-        "Process management"
+        "传输位",
+        "路由数据包",
+        "纠错",
+        "流程管理"
       ],
       "options_en": [
         "Transmitting bits",
@@ -27970,7 +27970,7 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "At the current state of technological development, the most suitable communication medium for computer networks is ( ).",
+      "stem_zh": "以目前的技术发展状况，最适合计算机网络的通信介质是（ ）。",
       "stem_en": "At the current state of technological development, the most suitable communication medium for computer networks is ( ).",
       "options_zh": [
         "fibre",
@@ -28010,13 +28010,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "What does TCP stand for in computer networking?",
+      "stem_zh": "TCP在计算机网络中代表什么？",
       "stem_en": "What does TCP stand for in computer networking?",
       "options_zh": [
-        "Transfer Control Protocol",
-        "Transmission Connection Protocol",
-        "Transport Connection Protocol",
-        "Transmission Control Protocol"
+        "传输控制协议",
+        "传输连接协议",
+        "传输连接协议",
+        "传输控制协议"
       ],
       "options_en": [
         "Transfer Control Protocol",
@@ -28049,13 +28049,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which quality of service does the Network Layer guarantee?",
+      "stem_zh": "网络层保证哪种服务质量？",
       "stem_en": "Which quality of service does the Network Layer guarantee?",
       "options_zh": [
-        "Minimum Loss of Packet",
-        "Bandwidth",
-        "Timing and Order",
-        "Best effort"
+        "最小丢包率",
+        "带宽",
+        "时间和顺序",
+        "尽最大努力"
       ],
       "options_en": [
         "Minimum Loss of Packet",
@@ -28088,13 +28088,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "In the internet, generally, an ISP shall get blocks of public IPv4 addresses from ( ).",
+      "stem_zh": "在互联网中，通常 ISP 应从 ( ) 获取公共 IPv4 地址块。",
       "stem_en": "In the internet, generally, an ISP shall get blocks of public IPv4 addresses from ( ).",
       "options_zh": [
-        "ICANN",
+        "互联网名称与数字地址分配机构",
         "IEEE",
-        "ISO",
-        "CERNET"
+        "国际标准化组织",
+        "中国教育部计算机网络"
       ],
       "options_en": [
         "ICANN",
@@ -28127,13 +28127,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which one below belongs to a wireless network technology?",
+      "stem_zh": "以下哪一项属于无线网络技术？",
       "stem_en": "Which one below belongs to a wireless network technology?",
       "options_zh": [
-        "802.11 b/g/n",
+        "802.11b/g/n",
         "DSLAM",
-        "Fiber",
-        "HFC"
+        "纤维",
+        "氢氟碳化合物"
       ],
       "options_en": [
         "802.11 b/g/n",
@@ -28166,13 +28166,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "CNNIC is for",
+      "stem_zh": "CNNIC 是为了",
       "stem_en": "CNNIC is for",
       "options_zh": [
-        "China Internet Network Information City",
-        "Center of the Internet Network Information in China",
-        "China Internet Network Information Center",
-        "China Internet Network IP Center"
+        "中国互联网络信息城",
+        "中国互联网络信息中心",
+        "中国互联网络信息中心",
+        "中国互联网络IP中心"
       ],
       "options_en": [
         "China Internet Network Information City",
@@ -28205,7 +28205,7 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "If Rs < Rc, what is average end-end throughput?",
+      "stem_zh": "如果 Rs < Rc，平均端到端吞吐量是多少？",
       "stem_en": "If Rs < Rc, what is average end-end throughput?",
       "options_zh": [
         "0",
@@ -28245,7 +28245,7 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Hosts A and B are directly connected with a 100 Mbps link. There is one TCP connection between the two hosts, and Host A is sending Host B an enormous file over this connection. Host A can send its application data into its TCP socket at a rate as high as 120 Mbps but Host B can read out of its TCP receive buffer at a maximum rate of 50 Mbps. On average, the long-term rate at which Host A sends data to Host B as part of this connection is about ( ).",
+      "stem_zh": "主机 A 和主机 B 通过 100 Mbps 链路直连。两台主机之间有一个 TCP 连接，主机 A 通过该连接向主机 B 发送一个巨大的文件。主机 A 可以以高达 120 Mbps 的速率将其应用程序数据发送到其 TCP 套接字，但主机 B 可以以最大 50 Mbps 的速率从其 TCP 接收缓冲区中读取数据。平均而言，作为此连接的一部分，主机 A 向主机 B 发送数据的长期速率约为 ( )。",
       "stem_en": "Hosts A and B are directly connected with a 100 Mbps link. There is one TCP connection between the two hosts, and Host A is sending Host B an enormous file over this connection. Host A can send its application data into its TCP socket at a rate as high as 120 Mbps but Host B can read out of its TCP receive buffer at a maximum rate of 50 Mbps. On average, the long-term rate at which Host A sends data to Host B as part of this connection is about ( ).",
       "options_zh": [
         "100Mbps",
@@ -28284,13 +28284,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The architecture of the device marked “Cisco RV016 10/100 VPN Router” contains:",
+      "stem_zh": "标记为“Cisco RV016 10/100 VPN 路由器”的设备架构包含：",
       "stem_en": "The architecture of the device marked “Cisco RV016 10/100 VPN Router” contains:",
       "options_zh": [
-        "Switching fabrics",
-        "Output ports",
-        "Routing processor",
-        "Input ports"
+        "交换结构",
+        "输出端口",
+        "路由处理器",
+        "输入端口"
       ],
       "options_en": [
         "Switching fabrics",
@@ -28324,13 +28324,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Which of the following are characteristics of the TCP protocol?",
+      "stem_zh": "TCP协议有以下哪些特点？",
       "stem_en": "Which of the following are characteristics of the TCP protocol?",
       "options_zh": [
-        "Congestion control",
-        "Connection-oriented",
-        "Traffic control",
-        "Unreliable"
+        "拥塞控制",
+        "面向连接",
+        "交通管制",
+        "不可靠"
       ],
       "options_en": [
         "Congestion control",
@@ -28365,13 +28365,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "The Network Layer in TCP/IP stack is formed with ( ).",
+      "stem_zh": "TCP/IP 堆栈中的网络层由 ( ) 组成。",
       "stem_en": "The Network Layer in TCP/IP stack is formed with ( ).",
       "options_zh": [
-        "Data Plane",
-        "Payload Plane",
-        "Header Plane",
-        "Control Plane"
+        "数据平面",
+        "有效载荷飞机",
+        "标题平面",
+        "控制平面"
       ],
       "options_en": [
         "Data Plane",
@@ -28406,13 +28406,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "How does a host get IP address?",
+      "stem_zh": "主机如何获取IP地址？",
       "stem_en": "How does a host get IP address?",
       "options_zh": [
-        "hard-coded",
-        "through DHCP",
-        "through FTTH",
-        "through CSMA/CA"
+        "硬编码的",
+        "通过 DHCP",
+        "通过光纤到户",
+        "通过CSMA/CA"
       ],
       "options_en": [
         "hard-coded",
@@ -28446,13 +28446,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "udp",
-      "stem_zh": "Which of the fields below are in a UDP segment header?",
+      "stem_zh": "以下哪些字段位于 UDP 段标头中？",
       "stem_en": "Which of the fields below are in a UDP segment header?",
       "options_zh": [
-        "Length",
-        "Source port number",
-        "Payload",
-        "Checksum"
+        "长度",
+        "源端口号",
+        "有效载荷",
+        "校验和"
       ],
       "options_en": [
         "Length",
@@ -28487,13 +28487,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Which protocols below handle the process-process data transfer?",
+      "stem_zh": "以下哪些协议处理进程间数据传输？",
       "stem_en": "Which protocols below handle the process-process data transfer?",
       "options_zh": [
-        "SMTP",
-        "TCP",
+        "邮件传输协议",
+        "传输控制协议",
         "PPPoE",
-        "UDP"
+        "UDP协议"
       ],
       "options_en": [
         "SMTP",
@@ -28526,7 +28526,7 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which one(s) has the same meaning in computer networks with Best-effort?",
+      "stem_zh": "哪个（哪些）在计算机网络中与“尽力而为”具有相同的含义？",
       "stem_en": "Which one(s) has the same meaning in computer networks with Best-effort?",
       "options_zh": [
         "Non-guaranteed",
@@ -28566,13 +28566,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "http",
-      "stem_zh": "Which application(s) is(are) sensitive to packet loss?",
+      "stem_zh": "哪些应用程序对数据包丢失敏感？",
       "stem_en": "Which application(s) is(are) sensitive to packet loss?",
       "options_zh": [
-        "web",
-        "email",
-        "Zoom online lecture",
-        "Wechat Voice Call"
+        "网络",
+        "电子邮件",
+        "Zoom在线讲座",
+        "微信语音通话"
       ],
       "options_en": [
         "web",
@@ -28605,13 +28605,13 @@ window.COURSE = {
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "Which one(s) about MAC address is correct?",
+      "stem_zh": "关于 MAC 地址，哪一项是正确的？",
       "stem_en": "Which one(s) about MAC address is correct?",
       "options_zh": [
-        "MAC address allocation is administered by ICANN",
-        "Generally in hexadecimal (base 16) notation",
-        "It is a six-byte address",
-        "NIC manufacturer buys portion of MAC address space"
+        "MAC 地址分配由 ICANN 管理",
+        "一般采用十六进制（以 16 为基数）表示法",
+        "这是一个六字节地址",
+        "NIC 制造商购买部分 MAC 地址空间"
       ],
       "options_en": [
         "MAC address allocation is administered by ICANN",
@@ -28685,13 +28685,13 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "What is the baud rate of classic 10-Mbps Ethernet?____",
+      "stem_zh": "经典 10 Mbps 以太网的波特率是多少？____",
       "stem_en": "What is the baud rate of classic 10-Mbps Ethernet?____",
       "options_zh": [
-        "50 megabaud",
-        "20 megabaud",
-        "10 megabaud",
-        "40 megabaud"
+        "50兆波特",
+        "20兆波特",
+        "10兆波特",
+        "40兆波特"
       ],
       "options_en": [
         "50 megabaud",
@@ -28968,13 +28968,13 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "What is IETF____",
+      "stem_zh": "什么是 IETF____",
       "stem_en": "What is IETF____",
       "options_zh": [
-        "Internet Router Table Forum",
-        "Internet Emergency Task Force",
-        "Internet Research Task Force",
-        "Internet Engineering Task Force"
+        "互联网路由器表论坛",
+        "互联网应急工作组",
+        "互联网研究工作组",
+        "互联网工程任务组"
       ],
       "options_en": [
         "Internet Router Table Forum",
@@ -29007,13 +29007,13 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "____ joins multiple IP prefixes into a single larger prefix to reduce routing table size",
+      "stem_zh": "____ 将多个 IP 前缀连接成一个较大的前缀以减少路由表大小",
       "stem_en": "____ joins multiple IP prefixes into a single larger prefix to reduce routing table size",
       "options_zh": [
-        "Aggregation",
-        "Tunneling",
-        "Packet Fragmentation",
-        "Subnetting"
+        "聚合",
+        "隧道技术",
+        "数据包碎片",
+        "子网划分"
       ],
       "options_en": [
         "Aggregation",
@@ -29127,12 +29127,12 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "____ can connect devices over the range of a person",
+      "stem_zh": "____ 可以连接一个人范围内的设备",
       "stem_en": "____ can connect devices over the range of a person",
       "options_zh": [
-        "WiMax",
-        "GPS",
-        "Bluetooth",
+        "无线麦克斯",
+        "全球定位系统",
+        "蓝牙",
         "FDDI"
       ],
       "options_en": [
@@ -29166,13 +29166,13 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "MAC addresses are typically stored on your computer's ____",
+      "stem_zh": "MAC 地址通常存储在您计算机的 ____",
       "stem_en": "MAC addresses are typically stored on your computer's ____",
       "options_zh": [
-        "NIC",
-        "HDD",
-        "CPU",
-        "RAM"
+        "网卡",
+        "硬盘",
+        "中央处理器",
+        "内存"
       ],
       "options_en": [
         "NIC",
@@ -29288,7 +29288,7 @@ window.COURSE = {
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "____ lets nodes find target Ethernet addresses from their IP addresses",
+      "stem_zh": "____ 让节点从其 IP 地址中找到目标以太网地址",
       "stem_en": "____ lets nodes find target Ethernet addresses from their IP addresses",
       "options_zh": [
         "NAT",
@@ -29450,13 +29450,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "The byte stream number of the first byte in transmitter's segment's data is called",
+      "stem_zh": "发送端数据段中第一个字节的字节流号称为",
       "stem_en": "The byte stream number of the first byte in transmitter's segment's data is called",
       "options_zh": [
-        "host IP #",
-        "sequence #",
-        "acknowledgement #",
-        "port #"
+        "主机IP#",
+        "顺序 ＃",
+        "致谢#",
+        "港口 ＃"
       ],
       "options_en": [
         "host IP #",
@@ -29492,13 +29492,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "You are accessing http://www.uts.edu.au from your PC. Assuming there is no DNS cache available in your PC for this site, and therefore your PC sent out DNS query to find out ______?",
+      "stem_zh": "您正在从 PC 访问 http://www.uts.edu.au。假设您的 PC 中没有可用于此站点的 DNS 缓存，因此您的 PC 发出 DNS 查询来查找 ______？",
       "stem_en": "You are accessing http://www.uts.edu.au from your PC. Assuming there is no DNS cache available in your PC for this site, and therefore your PC sent out DNS query to find out ______?",
       "options_zh": [
-        "TCP port number",
-        "IP address",
-        "Server name",
-        "Ethernet address"
+        "TCP端口号",
+        "IP地址",
+        "服务器名称",
+        "以太网地址"
       ],
       "options_en": [
         "TCP port number",
@@ -29531,13 +29531,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "“Sender sends one packet, then waits for receiver response” is called:",
+      "stem_zh": "“发送方发送一个数据包，然后等待接收方响应”被称为：",
       "stem_en": "“Sender sends one packet, then waits for receiver response” is called:",
       "options_zh": [
-        "go-back-N",
-        "routing and switching",
-        "stop and wait",
-        "collision avoided"
+        "返回-N",
+        "路由和交换",
+        "停下来等待",
+        "避免碰撞"
       ],
       "options_en": [
         "go-back-N",
@@ -29572,13 +29572,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Which one of the Internet transport-layer protocols is WRONG?",
+      "stem_zh": "哪一项互联网传输层协议是错误的？",
       "stem_en": "Which one of the Internet transport-layer protocols is WRONG?",
       "options_zh": [
-        "provide delay guarantees services",
-        "UDP: unreliable, unordered delivery",
-        "do not provide bandwidth guarantees",
-        "TCP: reliable, in-order delivery"
+        "提供延误保证服务",
+        "UDP：不可靠、无序的传送",
+        "不提供带宽保证",
+        "TCP：可靠、按顺序交付"
       ],
       "options_en": [
         "provide delay guarantees services",
@@ -29613,13 +29613,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "Given W (window size measured in bytes), the avg. throughput of the TCP (ignore slow start, assume always data to send) is (_____) bps?",
+      "stem_zh": "给定 W（以字节为单位测量的窗口大小），平均值。 TCP 的吞吐量（忽略慢启动，假设始终有数据发送）是 (_____) bps？",
       "stem_en": "Given W (window size measured in bytes), the avg. throughput of the TCP (ignore slow start, assume always data to send) is (_____) bps?",
       "options_zh": [
         "3W/4RTT",
         "6W/RTT",
-        "RTT/W",
-        "W/RTT"
+        "实时传输时间/周",
+        "实时传输时间"
       ],
       "options_en": [
         "3W/4RTT",
@@ -29655,13 +29655,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "fragmentation",
-      "stem_zh": "Which one(s) is(are) RIGHT below?",
+      "stem_zh": "下面哪一个是？",
       "stem_en": "Which one(s) is(are) RIGHT below?",
       "options_zh": [
-        "network links have MTU",
-        "different link types, different MTUs",
-        "datagrams “reassembled” at every router",
-        "large IP datagram is divided within net"
+        "网络链路有MTU",
+        "不同的链路类型，不同的MTU",
+        "数据报在每个路由器上“重新组装”",
+        "大型 IP 数据报在网络内划分"
       ],
       "options_en": [
         "network links have MTU",
@@ -29700,10 +29700,10 @@ window.COURSE = {
       "stem_zh": "Generic router architecture contains: 图 1 题配图",
       "stem_en": "Generic router architecture contains: Figure 1 Title picture",
       "options_zh": [
-        "Routing processor",
-        "Output ports",
-        "Switching fabrics",
-        "Input ports"
+        "路由处理器",
+        "输出端口",
+        "交换结构",
+        "输入端口"
       ],
       "options_en": [
         "Routing processor",
@@ -29739,13 +29739,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "NAT is controversial because:",
+      "stem_zh": "NAT 是有争议的，因为：",
       "stem_en": "NAT is controversial because:",
       "options_zh": [
-        "violates end-to-end argument",
-        "routers should only process up to layer 3 address",
-        "reduced the computers that have access to the Internet",
-        "shortage should be solved by IPv6"
+        "违反端到端论证",
+        "路由器最多只能处理第 3 层地址",
+        "减少了可以访问互联网的计算机",
+        "IPv6应解决短缺问题"
       ],
       "options_en": [
         "violates end-to-end argument",
@@ -29780,13 +29780,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "ch1",
-      "stem_zh": "What is (are) true for GBN protocol?",
+      "stem_zh": "GBN 协议的真实情况是什么？",
       "stem_en": "What is (are) true for GBN protocol?",
       "options_zh": [
-        "A typical pipelined protocol",
-        "When timer expires, retransmit only unacked packet(s)",
-        "Receiver only sends cumulative ack",
-        "May receive duplicate ACKs"
+        "典型的流水线协议",
+        "当定时器到期时，仅重传未确认的数据包",
+        "接收方仅发送累积确认",
+        "可能会收到重复的 ACK"
       ],
       "options_en": [
         "A typical pipelined protocol",
@@ -29822,13 +29822,13 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "ip-addressing",
-      "stem_zh": "According to the academic, the messages of DHCP contain:",
+      "stem_zh": "据学者介绍，DHCP的报文包含：",
       "stem_en": "According to the academic, the messages of DHCP contain:",
       "options_zh": [
-        "DHCP offer",
-        "DHCP ack",
-        "DHCP repair",
-        "DHCP discover"
+        "DHCP 报价",
+        "DHCP 确认",
+        "DHCP修复",
+        "DHCP 发现"
       ],
       "options_en": [
         "DHCP offer",
@@ -30982,6 +30982,243 @@ window.COURSE = {
       "explanation_en": "Router works at the network layer; DNS is an application-layer service; TCP is a transport-layer protocol; fiber is a physical-layer medium; switch is a data-link-layer device.",
       "explanation_zh": "路由器工作在网络层；DNS 是应用层服务；TCP 是传输层协议；光纤是物理层传输介质；交换机是数据链路层设备。",
       "source": "期末模拟题 · Q36",
+      "wangdao": false
+    },
+    {
+      "id": "LB02",
+      "type": "big",
+      "chapter": "ch6",
+      "tags": [
+        "application",
+        "http"
+      ],
+      "difficulty": 3,
+      "stem_en": "A client sends the following HTTP GET request. Answer the questions below.\nGET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1\nHost: gaia.cs.umass.edu\nAccept: text/plain, text/html, text/xml, image/jpeg, image/gif, audio/mp4, audio/mpeg, video/mp4, video/mpeg\nAccept-Language: en-us, en-gb;q=0.7, en;q=0.4, fr, fr-ch, zh, de, fi, ar, cs\nIf-Modified-Since: Fri, 20 Oct 2023 18:17:56 -0700\nUser-Agent: Mozilla/5.0 (Windows) Firefox/12.0",
+      "stem_zh": "客户端发送如下 HTTP GET 报文，请回答下列问题。\nGET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1\nHost: gaia.cs.umass.edu\nAccept: text/plain, text/html, text/xml, image/jpeg, image/gif, audio/mp4, audio/mpeg, video/mp4, video/mpeg\nAccept-Language: en-us, en-gb;q=0.7, en;q=0.4, fr, fr-ch, zh, de, fi, ar, cs\nIf-Modified-Since: Fri, 20 Oct 2023 18:17:56 -0700\nUser-Agent: Mozilla/5.0 (Windows) Firefox/12.0",
+      "subs": [
+        {
+          "q_en": "1. The client will accept JPEG images (T/F)",
+          "q_zh": "1. 客户端会接受 JPEG 图片（T/F）",
+          "a": "T"
+        },
+        {
+          "q_en": "2. The client will accept German (T/F)",
+          "q_zh": "2. 客户端会接受德语（T/F）",
+          "a": "T"
+        },
+        {
+          "q_en": "3. The client's web address is gaia.cs.umass.edu (T/F)",
+          "q_zh": "3. 客户端访问的 Web 地址是 gaia.cs.umass.edu（T/F）",
+          "a": "F"
+        },
+        {
+          "q_en": "4. What is the client's operating system (one word)",
+          "q_zh": "4. 客户端的操作系统是什么（一个词）",
+          "a": "Windows"
+        }
+      ],
+      "answer": "1—T；2—T；3—F；4—Windows",
+      "answer_en": "1—T；2—T；3—F；4—Windows",
+      "answer_zh": "1—T；2—T；3—F；4—Windows",
+      "explanation_en": "Accept includes image/jpeg; Accept-Language includes de; Host is the server, not the client's address; User-Agent says Windows.",
+      "explanation_zh": "Accept 中包含 image/jpeg，因此接受 JPEG；Accept-Language 包含 de，因此接受德语；Host 是服务器地址，不是客户端地址；User-Agent 显示 Windows。",
+      "image": null,
+      "source": "Layer4+5 · HTTP GET",
+      "wangdao": false
+    },
+    {
+      "id": "LB05",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "network",
+        "transport"
+      ],
+      "difficulty": 3,
+      "stem_en": "Compute the Internet checksum for a TCP segment with source port 50496 and destination port 42925. Answer in 16-bit binary without spaces.",
+      "stem_zh": "计算 TCP 报文段的 Internet 校验和：源端口 50496，目的端口 42925。答案用 16 位二进制表示，不要空格。",
+      "subs": [
+        {
+          "q_en": "1. Sum of the two ports in 16-bit binary",
+          "q_zh": "1. 两个端口在 16 位下的和（二进制）",
+          "a": "0110110011101110"
+        },
+        {
+          "q_en": "2. The 16-bit checksum",
+          "q_zh": "2. 16 位校验和（二进制）",
+          "a": "1001001100010001"
+        }
+      ],
+      "answer": "1—0110110011101110；2—1001001100010001",
+      "answer_en": "1—0110110011101110；2—1001001100010001",
+      "answer_zh": "1—0110110011101110；2—1001001100010001",
+      "explanation_en": "Convert ports to 16-bit binary, add with end-around carry, then take the one's complement.",
+      "explanation_zh": "将端口写成 16 位二进制，按反码求和并回卷进位，最后取反码得到校验和。",
+      "image": null,
+      "source": "Layer4+5 · Checksum",
+      "wangdao": false
+    },
+    {
+      "id": "LB06",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "network",
+        "transport"
+      ],
+      "difficulty": 3,
+      "stem_en": "Compute the Internet checksum for a TCP segment with source port 55792 and destination port 49744. Answer in 16-bit binary without spaces.",
+      "stem_zh": "计算 TCP 报文段的 Internet 校验和：源端口 55792，目的端口 49744。答案用 16 位二进制表示，不要空格。",
+      "subs": [
+        {
+          "q_en": "1. Sum of the two ports in 16-bit binary",
+          "q_zh": "1. 两个端口在 16 位下的和（二进制）",
+          "a": "1001110001000001"
+        },
+        {
+          "q_en": "2. The 16-bit checksum",
+          "q_zh": "2. 16 位校验和（二进制）",
+          "a": "0110001110111110"
+        }
+      ],
+      "answer": "1—1001110001000001；2—0110001110111110",
+      "answer_en": "1—1001110001000001；2—0110001110111110",
+      "answer_zh": "1—1001110001000001；2—0110001110111110",
+      "explanation_en": "Convert ports to 16-bit binary, add with end-around carry, then take the one's complement.",
+      "explanation_zh": "将端口写成 16 位二进制，按反码求和并回卷进位，最后取反码得到校验和。",
+      "image": null,
+      "source": "Layer4+5 · Checksum",
+      "wangdao": false
+    },
+    {
+      "id": "NB01",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "network",
+        "link",
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "Consider the figure below. The IP and MAC addresses are shown for nodes A, B, C, D and the router interfaces. An IP datagram is sent from node D to node B. Answer the following questions.",
+      "stem_zh": "如图所示，节点 A、B、C、D 及路由器接口的 IP 与 MAC 地址已给出。一个 IP 数据报从节点 D 发往节点 B，回答下列问题。",
+      "subs": [
+        {
+          "q_en": "1. Source MAC address at point 5",
+          "q_zh": "1. 点 5 处的源 MAC 地址",
+          "a": "F1-57-95-F3-FF-1D"
+        },
+        {
+          "q_en": "2. Source IP address at point 5",
+          "q_zh": "2. 点 5 处的源 IP 地址",
+          "a": "128.119.219.129"
+        },
+        {
+          "q_en": "3. Source MAC address at point 3",
+          "q_zh": "3. 点 3 处的源 MAC 地址",
+          "a": "E6-EB-38-EA-E6-8C"
+        },
+        {
+          "q_en": "4. Destination MAC address at point 3",
+          "q_zh": "4. 点 3 处的目的 MAC 地址",
+          "a": "58-46-E0-B6-C2-34"
+        }
+      ],
+      "answer": "1—F1-57-95-F3-FF-1D；2—128.119.219.129；3—E6-EB-38-EA-E6-8C；4—58-46-E0-B6-C2-34",
+      "answer_en": "1—F1-57-95-F3-FF-1D；2—128.119.219.129；3—E6-EB-38-EA-E6-8C；4—58-46-E0-B6-C2-34",
+      "answer_zh": "1—F1-57-95-F3-FF-1D；2—128.119.219.129；3—E6-EB-38-EA-E6-8C；4—58-46-E0-B6-C2-34",
+      "explanation_en": "The source/destination IP addresses stay unchanged end-to-end, but MAC addresses are rewritten at each link. At point 5 the source MAC is D's NIC; at point 3 the router's upper interface is the source MAC and B's NIC is the destination.",
+      "explanation_zh": "端到端过程中源/目的 IP 不变，但每经过一个网段 MAC 会改写。点 5 在 D 的本地网段，源 MAC 为 D 的网卡；点 3 在路由器通往 B 的链路上，源 MAC 为路由器接口，目的 MAC 为 B 的网卡。",
+      "image": "assets/figures/netfun-q1.png",
+      "source": "NETFUN Revision V2 · Q1",
+      "wangdao": false
+    },
+    {
+      "id": "NB02",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "A host in a subnet has IP address 137.191.25.7 and subnet mask 255.255.240.0. Answer the following (mind upper/lower case and punctuation).",
+      "stem_zh": "某子网内主机 IP 为 137.191.25.7，子网掩码为 255.255.240.0。回答下列问题（注意大小写与标点）。",
+      "subs": [
+        {
+          "q_en": "1. Network address class (one letter)",
+          "q_zh": "1. 网络地址类别（一个字母）",
+          "a": "B"
+        },
+        {
+          "q_en": "2. Network address",
+          "q_zh": "2. 网络地址",
+          "a": "137.191.16.0"
+        },
+        {
+          "q_en": "3. Host number",
+          "q_zh": "3. 主机号",
+          "a": "0.0.9.7"
+        },
+        {
+          "q_en": "4. First usable IP in the subnet",
+          "q_zh": "4. 子网内第一个可用 IP",
+          "a": "137.191.16.1"
+        },
+        {
+          "q_en": "5. Last usable IP in the subnet",
+          "q_zh": "5. 子网内最后一个可用 IP",
+          "a": "137.191.31.254"
+        }
+      ],
+      "answer": "1—B；2—137.191.16.0；3—0.0.9.7；4—137.191.16.1；5—137.191.31.254",
+      "answer_en": "1—B；2—137.191.16.0；3—0.0.9.7；4—137.191.16.1；5—137.191.31.254",
+      "answer_zh": "1—B；2—137.191.16.0；3—0.0.9.7；4—137.191.16.1；5—137.191.31.254",
+      "explanation_en": "137 is class B. Mask /20 has block size 16, so 25 & 240 = 16 gives 137.191.16.0. Host number = 25.7−16.0 = 0.0.9.7. Usable range ends at 137.191.31.254.",
+      "explanation_zh": "137 属于 B 类；/20 掩码块大小为 16，25 & 240 = 16，网络地址 137.191.16.0；主机号 0.0.9.7；可用地址范围到 137.191.31.254。",
+      "image": null,
+      "source": "NETFUN Revision V2 · Q2",
+      "wangdao": false
+    },
+    {
+      "id": "NB03",
+      "type": "big",
+      "chapter": "ch5",
+      "tags": [
+        "tcp",
+        "transport"
+      ],
+      "difficulty": 3,
+      "stem_en": "Host A and Server B communicate over a TCP connection for HTTP (B is the server). B has received all bytes through byte 126. A sends two segments back-to-back: 80 bytes and 40 bytes. The first segment has sequence number 127 and source port 302. Answer the questions about the SECOND segment and the acknowledgment.",
+      "stem_zh": "主机 A 与服务器 B 通过 TCP 进行 HTTP 通信（B 为服务器），B 已收到 126 字节及之前的全部数据。A 连续发送两个报文段：80 字节和 40 字节；第一个报文段序号 127、源端口 302。回答关于第二个报文段和确认的问题。",
+      "subs": [
+        {
+          "q_en": "1. Sequence number of the second segment",
+          "q_zh": "1. 第二个报文段的序号",
+          "a": "207"
+        },
+        {
+          "q_en": "2. Source port of the second segment",
+          "q_zh": "2. 第二个报文段的源端口",
+          "a": "302"
+        },
+        {
+          "q_en": "3. Destination port of the second segment",
+          "q_zh": "3. 第二个报文段的目的端口",
+          "a": "80"
+        },
+        {
+          "q_en": "4. Acknowledgment number from B for the first segment",
+          "q_zh": "4. B 对第一个报文段的确认号",
+          "a": "207"
+        }
+      ],
+      "answer": "1—207；2—302；3—80；4—207",
+      "answer_en": "1—207；2—302；3—80；4—207",
+      "answer_zh": "1—207；2—302；3—80；4—207",
+      "explanation_en": "The first segment covers bytes 127–206, so the second starts at 207. TCP ports stay fixed during the connection: source 302, HTTP destination 80. The acknowledgment number is the next expected byte, 207.",
+      "explanation_zh": "第一个报文段覆盖 127–206，故第二个序号为 207；TCP 连接期间端口不变，源端口 302，HTTP 目的端口 80；确认号为期望的下一个字节 207。",
+      "image": null,
+      "source": "NETFUN Revision V2 · Q3",
       "wangdao": false
     }
   ]

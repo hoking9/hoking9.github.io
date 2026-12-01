@@ -126,7 +126,16 @@
   const shuffle = a => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
   const pick = (t, n) => shuffle(QS.filter(q => q.type === t)).slice(0, n);
   const arr = v => Array.isArray(v) ? v : (v == null || v === '' ? [] : [v]);
-  const norm = s => String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '').replace(/[，。；;]/g, '');
+  const norm = s => String(s == null ? '' : s).toLowerCase()
+    .replace(/\s+/g, '')
+    .replace(/[，。；;、,.:：\-–—_()（）]/g, '');
+
+  function answersMatch(input, expected) {
+    const x = norm(input);
+    const y = norm(expected);
+    if (x === y) return true;
+    return String(expected == null ? '' : expected).split(/[\/|]/).some(part => norm(part) === x);
+  }
   const qById = id => QS.find(q => q.id === id);
   const chapterName = id => (CH[id] && CH[id].cn) || id;
   const chapterEn = id => (CH[id] && CH[id].en) || '';
@@ -229,10 +238,13 @@
       return a === b && a !== '';
     }
     if (q.type === 'fill') {
-      return q.answer.every((v, i) => norm(ans[i]) === norm(v));
+      return q.answer.every((v, i) => answersMatch(ans[i], v));
     }
     if (q.type === 'matching') {
       return q.answer.every((v, i) => ans[i] === v);
+    }
+    if (q.type === 'big') {
+      return (q.subs || []).every((s, i) => answersMatch(ans[i], s.a));
     }
     return null;
   }
@@ -505,10 +517,8 @@
         <h3>${esc(k.name)}</h3>
         <div class="en">${esc(TAG_EN[currentKnowledge] || k.id)}</div>
       </div>
-      <div class="k-section-label">中文讲解 · Chinese</div>
-      <div class="k-text">${esc(k.zh || '暂无中文讲解。')}</div>
-      <div class="k-section-label">English Explanation</div>
-      <div class="k-text en">${esc(k.en || 'English explanation is being prepared.')}</div>
+      <div class="k-section-label">${lang === 'en' ? 'English Explanation' : '中文讲解 · Chinese'}</div>
+      <div class="k-text ${lang === 'en' ? 'en' : ''}">${esc(lang === 'en' ? (k.en || 'English explanation is being prepared.') : (k.zh || '暂无中文讲解。'))}</div>
       <div class="k-actions">
         <button class="btn btn-primary btn-sm" data-kaction="practice" data-tag="${currentKnowledge}">开始该知识点练习（${total} 题）</button>
         <button class="btn btn-outline btn-sm" data-kaction="close">关闭</button>
@@ -749,7 +759,7 @@
         <div class="card" style="padding:28px 30px">
           <div class="q-id">PAPER STRUCTURE</div>
           <h2 style="font-size:24px;margin:6px 0 8px">一份缩小版的期末卷</h2>
-          <p class="muted" style="font-size:13px;line-height:1.7">题量约为完整期末卷（44 题）的一半。含 1 道连线题；大题均为 5 个填空或 5 个分问题。</p>
+          <p class="muted" style="font-size:13px;line-height:1.7">题量约为完整期末卷（44 题）的一半。含 1 道连线题；大题按空/分问题输入，交卷后与参考答案自动比对。</p>
           <div class="exam-structure">
             <div>单选题</div><b>8 题</b>
             <div>多选题</div><b>4 题</b>
@@ -814,16 +824,11 @@
         ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
         ${answerInputs(q, ans, session.checked)}
         ${session.checked ? feedbackPanel(q, ans, session.correct) : ''}
-        ${q.type === 'big' && session.showModel && !session.checked ? modelPanel(q) : ''}
         <div class="q-actions">
-          <div class="hint">${q.type === 'big' ? '大题先写要点，再看参考答案自评。' : '选择后点击“提交答案”。'}</div>
+          <div class="hint">${q.type === 'big' ? '按题目要求填写答案，提交后与参考答案比对。' : q.type === 'fill' ? '填写所有空后提交，系统与参考答案比对。' : '选择后点击“提交答案”。'}</div>
           ${session.checked
             ? `<button class="btn btn-primary" data-action="next-question">${session.idx + 1 >= session.list.length ? '查看本次小结' : '下一题 →'}</button>`
-            : q.type === 'big'
-              ? (session.showModel
-                ? `<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-danger btn-sm" data-action="self-grade" data-ok="0">我答错了</button><button class="btn btn-primary btn-sm" data-action="self-grade" data-ok="1">我答对了</button></div>`
-                : `<button class="btn btn-primary" data-action="show-model">查看参考答案</button>`)
-              : `<button class="btn btn-primary" data-action="check-practice">提交答案</button>`}
+            : `<button class="btn btn-primary" data-action="check-practice">提交答案</button>`}
         </div>
       </div>`;
     updateSidebar();
@@ -897,6 +902,7 @@
     const q = session.list[session.idx];
     const ans = session.answers[q.id] || [];
     if (q.type === 'fill' && q.answer.some((_, i) => !norm(ans[i]))) { toast('请先填完所有空'); return; }
+    if (q.type === 'big' && (q.subs || []).some((_, i) => !norm(ans[i]))) { toast('请先填完所有空'); return; }
     if ((q.type === 'single' || q.type === 'multiple' || q.type === 'judge') && !ans.length) { toast('请先选择一个答案'); return; }
     if (q.type === 'matching' && (ans.length < q.left_en.length || ans.some(v => !v))) { toast('请完成所有连线'); return; }
     const ok = isCorrect(q, ans);
@@ -1030,7 +1036,7 @@
             <button class="btn btn-outline btn-sm" data-action="exam-prev" ${exam.idx === 0 ? 'disabled' : ''}>← 上一题</button>
             <button class="btn btn-outline btn-sm" data-action="exam-next" ${exam.idx === exam.list.length - 1 ? 'disabled' : ''}>下一题 →</button>
           </div>
-          <div class="hint">${q.type === 'big' ? '大题先写要点，交卷后自评。' : '答案会暂存，交卷后统一判分。'}</div>
+          <div class="hint">${q.type === 'big' ? '大题按空/分问题填写，交卷后与参考答案自动比对。' : '答案会暂存，交卷后统一判分。'}</div>
         </div>
       </div>`;
   }
@@ -1046,7 +1052,6 @@
     }
     let correct = 0, total = 0;
     exam.list.forEach(q => {
-      if (q.type === 'big') { exam.results[q.id] = null; return; }
       total += 1;
       const ok = isCorrect(q, exam.answers[q.id] || []);
       exam.results[q.id] = ok;
@@ -1058,8 +1063,7 @@
     exam.objectiveTotal = total;
     exam.submitted = true;
     if (exam.timer) clearInterval(exam.timer);
-    const bigCorrect = Object.values(exam.results).filter(v => v === true).length - correct;
-    const score = correct + bigCorrect;
+    const score = correct;
     store.history.push({ date: Date.now(), score, total: exam.list.length, objective: correct + '/' + total });
     persist();
     renderResult();
@@ -1070,9 +1074,8 @@
     const objCorrect = exam.objectiveCorrect || 0;
     const objTotal = exam.objectiveTotal || 0;
     const bigQs = list.filter(q => q.type === 'big');
-    const bigGraded = bigQs.filter(q => exam.results[q.id] !== null).length;
     const bigCorrect = bigQs.filter(q => exam.results[q.id] === true).length;
-    const score = objCorrect + bigCorrect;
+    const score = objCorrect;
     const pctScore = pct(score, list.length);
     view.innerHTML = `
       <div class="result-hero">
@@ -1080,7 +1083,7 @@
         <div>
           <div class="eyebrow" style="color:#67e8f9">EXAM RESULT</div>
           <div class="result-title">${pctScore >= 85 ? '稳了，继续保持。' : pctScore >= 70 ? '基础不错，补漏即可。' : '错题就是下一轮的重点。'}</div>
-          <div class="result-sub">客观题 ${objCorrect} / ${objTotal} · 大题自评 ${bigCorrect} / ${bigQs.length}（已评 ${bigGraded} / ${bigQs.length}）· 用时 ${fmt(Math.floor((Date.now() - exam.started) / 1000))}</div>
+          <div class="result-sub">全卷 ${objCorrect} / ${objTotal} · 其中大题 ${bigCorrect} / ${bigQs.length} · 用时 ${fmt(Math.floor((Date.now() - exam.started) / 1000))}</div>
           <div class="result-actions">
             <button class="btn btn-amber" data-action="retry-exam">再来一套</button>
             <button class="btn btn-ghost" data-action="go" data-view="wrong">打开错题本</button>
@@ -1088,7 +1091,7 @@
           </div>
         </div>
       </div>
-      <div class="section-head"><div><h3>逐题回顾</h3><p>客观题自动判分；大题对照参考答案自评。</p></div></div>
+      <div class="section-head"><div><h3>逐题回顾</h3><p>所有题型均按输入答案与参考答案自动比对。</p></div></div>
       <div class="review-list">
         ${list.map((q, i) => reviewItem(q, i)).join('')}
       </div>`;
@@ -1099,12 +1102,7 @@
   function reviewItem(q, i) {
     const res = exam.results[q.id];
     const ans = exam.answers[q.id] || [];
-    const verdict = q.type === 'big'
-      ? (res === null ? '<span class="verdict pending">待自评</span>' : res ? '<span class="verdict ok">自评正确</span>' : '<span class="verdict bad">自评错误</span>')
-      : (res ? '<span class="verdict ok">正确</span>' : '<span class="verdict bad">错误</span>');
-    const bigBtns = q.type === 'big' && res === null
-      ? `<div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn-danger btn-sm" data-action="exam-self" data-id="${q.id}" data-ok="0">算我错</button><button class="btn btn-primary btn-sm" data-action="exam-self" data-id="${q.id}" data-ok="1">算我对</button></div>`
-      : '';
+    const verdict = res ? '<span class="verdict ok">正确</span>' : '<span class="verdict bad">错误</span>';
     return `<div class="review-item">
       <div class="review-top"><span class="q-id">Q${i + 1} · ${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${verdict}</div>
       <div class="review-stem">${stemHTML(q)}</div>
@@ -1113,7 +1111,6 @@
       <div class="review-answer"><b>参考答案：</b>${correctHTML(q)}</div>
       ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
       <div class="review-answer"><b>解析：</b>${explainHTML(q)}</div>
-      ${bigBtns}
     </div>`;
   }
 
