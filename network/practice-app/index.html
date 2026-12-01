@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NETFUN LAB · 计算机网络刷题台</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">N</div>
+        <div>
+          <div class="brand-name">NETFUN<span>LAB</span></div>
+          <div class="brand-sub">计算机网络刷题台</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-view="home">
+          <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+          <span>首页</span>
+        </button>
+        <button class="nav-item" data-view="blocks">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>分块练习</span>
+        </button>
+        <button class="nav-item" data-view="knowledge">
+          <svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="8" cy="8" r="1.5"/></svg>
+          <span>知识点</span>
+        </button>
+        <button class="nav-item" data-view="exam">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/><path d="m15 17 2 2 4-4"/></svg>
+          <span>随机期末</span>
+        </button>
+        <button class="nav-item" data-view="wrong">
+          <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+          <span>错题本</span>
+          <em id="wrongBadge">0</em>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <button class="profile-card" id="profileBtn" title="访客档案">
+          <span class="profile-avatar" id="profileAvatar">V</span>
+          <span class="profile-meta"><b id="profileName">访客</b><small id="profileId">V-······</small></span>
+          <span class="profile-chevron">›</span>
+        </button>
+        <div class="mini-row"><span>题库总量</span><b id="sideTotal">—</b></div>
+        <div class="mini-row"><span>总正确率</span><b id="sideAcc">—</b></div>
+        <div class="mini-bar"><i id="sideBar" style="width:0%"></i></div>
+        <button class="reset-btn" id="openProfile">档案与记录</button>
+        <p class="offline">PER-VISITOR · localStorage</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div class="modal" id="profileModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-x" data-paction="close" aria-label="关闭">×</button>
+      <div id="profileBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data/questions.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
