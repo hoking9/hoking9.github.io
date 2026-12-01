@@ -31216,6 +31216,269 @@ window.COURSE = {
       "image": null,
       "source": "NETFUN Revision V2 · Q3",
       "wangdao": false
+    },
+    {
+      "id": "WDB21-01",
+      "type": "big",
+      "chapter": "ch2",
+      "tags": [
+        "performance"
+      ],
+      "difficulty": 3,
+      "stem_en": "As shown in the figure, hosts A and B are connected to switch S through 10 Mb/s links. The propagation delay of each link is 20 μs. S starts forwarding 35 μs after it has received a complete packet. Calculate the total time to send 10,000 bits from A to B:",
+      "stem_zh": "如下图所示，主机 A 和 B 都通过 10Mb/s 链路连接到交换机 S；每条链路的传播时延为 20μs，S 在接收完一个分组后 35μs 开始转发。计算将 10000 比特从 A 发送到 B 的总时间：",
+      "subs": [
+        {
+          "q_en": "1. As a single packet (μs)",
+          "q_zh": "1. 作为单个分组（μs）",
+          "a": "2075"
+        },
+        {
+          "q_en": "2. As two 5000-bit packets sent back-to-back (μs)",
+          "q_zh": "2. 作为两个 5000 比特分组一个接一个发送（μs）",
+          "a": "2035"
+        }
+      ],
+      "answer": "1—2075；2—2035",
+      "answer_en": "1—2075；2—2035",
+      "answer_zh": "1—2075；2—2035",
+      "explanation_en": "For one packet: 2×1000 μs transmission + 2×20 μs propagation + 35 μs forwarding = 2075 μs. For two packets the pipeline overlaps, giving 2035 μs.",
+      "explanation_zh": "单个分组：2×1000μs 发送 + 2×20μs 传播 + 35μs 转发 = 2075μs。两个分组可流水线重叠，总时间为 2035μs。",
+      "image": "assets/figures/wdb-WDB21-01.png",
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB42-10",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing",
+        "fragmentation"
+      ],
+      "difficulty": 3,
+      "stem_en": "An IPv4 packet arrives at a node. Its header (hexadecimal) is: 0x45000054000358502006FFF07C4E0302B40E0F02. Refer to the IPv4 header format and answer:",
+      "stem_zh": "一个 IPv4 分组到达节点时，其首部信息（十六进制）为：0x45000054000358502006FFF07C4E0302B40E0F02。参考 IPv4 首部格式回答：",
+      "subs": [
+        {
+          "q_en": "1. Source IP address",
+          "q_zh": "1. 源 IP 地址",
+          "a": "124.78.3.2"
+        },
+        {
+          "q_en": "2. Destination IP address",
+          "q_zh": "2. 目的 IP 地址",
+          "a": "180.14.15.2"
+        },
+        {
+          "q_en": "3. Data length in bytes",
+          "q_zh": "3. 数据部分长度（字节）",
+          "a": "64"
+        },
+        {
+          "q_en": "4. Is the packet fragmented? (Y/N)",
+          "q_zh": "4. 该分组是否已分片？（Y/N）",
+          "a": "N"
+        },
+        {
+          "q_en": "5. Fragment offset",
+          "q_zh": "5. 片偏移",
+          "a": "0"
+        }
+      ],
+      "answer": "1—124.78.3.2；2—180.14.15.2；3—64；4—N；5—0",
+      "answer_en": "1—124.78.3.2；2—180.14.15.2；3—64；4—N；5—0",
+      "answer_zh": "1—124.78.3.2；2—180.14.15.2；3—64；4—N；5—0",
+      "explanation_en": "Total length 0x0054=84 B, header 20 B, so data = 64 B. The flags show DF=1, MF=0, so it is not fragmented; offset = 0.",
+      "explanation_zh": "总长度 0x0054=84B，首部 20B，数据 64B。标志位 DF=1、MF=0，未分片，片偏移为 0。",
+      "image": "assets/figures/wdb-WDB42-10.png",
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB42-11",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "link",
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "Host A has IP 218.207.61.211 and MAC 00:1d:72:98:1d:fc. It receives a frame whose first 64 bytes are shown in the figure. Refer to the Ethernet and IPv4 formats and answer:",
+      "stem_zh": "主机 A 的 IP 为 218.207.61.211，MAC 为 00:1d:72:98:1d:fc。A 收到一个帧，其前 64 字节如下图所示。参考以太网帧和 IPv4 格式回答：",
+      "subs": [
+        {
+          "q_en": "1. MAC address of the router interface on A's link",
+          "q_zh": "1. A 所在链路上路由器接口的 MAC 地址",
+          "a": "00:00:5e:00:01:01"
+        },
+        {
+          "q_en": "2. IP payload length in bytes",
+          "q_zh": "2. IP 分组携带的数据长度（字节）",
+          "a": "380"
+        },
+        {
+          "q_en": "3. Can the router fragment it for a 380 B MTU link? (Y/N)",
+          "q_zh": "3. 路由器转发到 MTU=380B 的链路时能否分片？（Y/N）",
+          "a": "N"
+        }
+      ],
+      "answer": "1—00:00:5e:00:01:01；2—380；3—N",
+      "answer_en": "1—00:00:5e:00:01:01；2—380；3—N",
+      "answer_zh": "1—00:00:5e:00:01:01；2—380；3—N",
+      "explanation_en": "The source MAC in the received frame is the router interface. IP total length 0x0190=400 B, header 20 B, so payload 380 B. DF=1 means fragmentation is forbidden.",
+      "explanation_zh": "接收帧的源 MAC 是路由器接口地址；IP 总长度 0x0190=400B，首部 20B，数据 380B。DF=1，禁止分片。",
+      "image": "assets/figures/wdb-WDB42-11.png",
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB52-04",
+      "type": "big",
+      "chapter": "ch5",
+      "tags": [
+        "udp",
+        "transport"
+      ],
+      "difficulty": 3,
+      "stem_en": "A UDP header (hexadecimal) is 0xF7210045002CE827, as shown in the figure. Answer:",
+      "stem_zh": "一个 UDP 首部信息（十六进制）为 0xF7210045002CE827，格式如下图所示。回答：",
+      "subs": [
+        {
+          "q_en": "1. Source port",
+          "q_zh": "1. 源端口",
+          "a": "63265"
+        },
+        {
+          "q_en": "2. Destination port",
+          "q_zh": "2. 目的端口",
+          "a": "69"
+        },
+        {
+          "q_en": "3. Total datagram length (bytes)",
+          "q_zh": "3. 数据报总长度（字节）",
+          "a": "44"
+        },
+        {
+          "q_en": "4. Data length (bytes)",
+          "q_zh": "4. 数据部分长度（字节）",
+          "a": "36"
+        }
+      ],
+      "answer": "1—63265；2—69；3—44；4—36",
+      "answer_en": "1—63265；2—69；3—44；4—36",
+      "answer_zh": "1—63265；2—69；3—44；4—36",
+      "explanation_en": "Source 0xF721=63265; destination 0x0045=69; UDP length 0x002C=44; data = 44−8 = 36 B.",
+      "explanation_zh": "源端口 0xF721=63265；目的端口 0x0045=69；UDP 长度 0x002C=44；数据部分 44−8=36B。",
+      "image": "assets/figures/wdb-WDB52-04.png",
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB64-03",
+      "type": "big",
+      "chapter": "ch6",
+      "tags": [
+        "application",
+        "tcp"
+      ],
+      "difficulty": 3,
+      "stem_en": "The email user agent on a host has established a connection with the mail server. A TCP segment is captured; its first 126 bytes in hex and ASCII are shown in the figure. The TCP header is 20 B. Answer:",
+      "stem_zh": "用户主机上的电子邮件用户代理与邮件服务器建立了连接，现截获一个 TCP 报文段。图中显示了该报文段前 126 字节的十六进制数及 ASCII 内容，TCP 首部长度为 20B。回答：",
+      "subs": [
+        {
+          "q_en": "1. Application-layer protocol used",
+          "q_zh": "1. 用户代理和服务器之间使用的应用层协议",
+          "a": "SMTP"
+        },
+        {
+          "q_en": "2. Source port used by the user agent",
+          "q_zh": "2. 用户代理使用的端口号",
+          "a": "49382"
+        },
+        {
+          "q_en": "3. Sender email address",
+          "q_zh": "3. 邮件的发件人邮箱",
+          "a": "cskaoyan2012@163.com"
+        }
+      ],
+      "answer": "1—SMTP；2—49382；3—cskaoyan2012@163.com",
+      "answer_en": "1—SMTP；2—49382；3—cskaoyan2012@163.com",
+      "answer_zh": "1—SMTP；2—49382；3—cskaoyan2012@163.com",
+      "explanation_en": "Source port 0xc0e6=49382, destination port 0x0019=25, so the application protocol is SMTP. The destination port 25 is the server; source 49382 belongs to the user agent. The ASCII part contains From: cskaoyan2012@163.com.",
+      "explanation_zh": "源端口 0xc0e6=49382，目的端口 0x0019=25，故应用层协议为 SMTP。目的端口 25 属于服务器，源端口 49382 为用户代理所用。ASCII 部分包含 From: cskaoyan2012@163.com。",
+      "image": "assets/figures/wdb-WDB64-03.png",
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB53-06",
+      "type": "big",
+      "chapter": "ch5",
+      "tags": [
+        "tcp",
+        "transport"
+      ],
+      "difficulty": 3,
+      "stem_en": "Host A sends three TCP segments to B. The sequence numbers are 90, 120, and 150 respectively. Answer:",
+      "stem_zh": "主机 A 向主机 B 发送 3 个 TCP 报文段，序号分别为 90、120、150。回答：",
+      "subs": [
+        {
+          "q_en": "1. Data bytes in the first segment",
+          "q_zh": "1. 第一个报文段的数据长度",
+          "a": "30B"
+        },
+        {
+          "q_en": "2. Data bytes in the second segment",
+          "q_zh": "2. 第二个报文段的数据长度",
+          "a": "30B"
+        },
+        {
+          "q_en": "3. If the second segment is lost, the ACK number from B",
+          "q_zh": "3. 若第二个报文段丢失，B 发出的确认号",
+          "a": "120"
+        }
+      ],
+      "answer": "1—30B；2—30B；3—120",
+      "answer_en": "1—30B；2—30B；3—120",
+      "answer_zh": "1—30B；2—30B；3—120",
+      "explanation_en": "TCP sequence number is the first data byte; 120−90=30 B, 150−120=30 B. With cumulative ACK, B expects byte 120 next, so it sends ACK 120.",
+      "explanation_zh": "TCP 序号是数据首字节编号；120−90=30B，150−120=30B。采用累积确认，第二个丢失后 B 期望 120，故确认号为 120。",
+      "image": null,
+      "source": "王道 · 综合应用题",
+      "wangdao": true
+    },
+    {
+      "id": "WDB65-02",
+      "type": "big",
+      "chapter": "ch6",
+      "tags": [
+        "http",
+        "application"
+      ],
+      "difficulty": 3,
+      "stem_en": "A Web page contains 10 GIF images. RTT is 150 ms, each GIF takes 35 ms to transmit, and the base HTML file plus HTTP messages/TCP segments are small enough to ignore. Calculate the total time using non-persistent and persistent connections:",
+      "stem_zh": "一个 Web 页面包含 10 个 GIF 图片。RTT 为 150ms，每个 GIF 传输时间 35ms，基础 HTML 文件及 HTTP 报文/TCP 报文段大小可忽略。计算非持久连接与持久连接的总时间：",
+      "subs": [
+        {
+          "q_en": "1. Non-persistent connections (ms)",
+          "q_zh": "1. 非持久连接总时间（ms）",
+          "a": "3650"
+        },
+        {
+          "q_en": "2. Persistent connections (ms)",
+          "q_zh": "2. 持久连接总时间（ms）",
+          "a": "2150"
+        }
+      ],
+      "answer": "1—3650；2—2150",
+      "answer_en": "1—3650；2—2150",
+      "answer_zh": "1—3650；2—2150",
+      "explanation_en": "Non-persistent: HTML (150+150) + 10 × (150+150+35) = 3650 ms. Persistent: one TCP handshake (150), HTML (150), then 10 × (150+35) = 2150 ms.",
+      "explanation_zh": "非持久：HTML 300ms + 10×(150+150+35)=3650ms；持久：一次握手 150 + HTML 150 + 10×(150+35)=2150ms。",
+      "image": null,
+      "source": "王道 · 综合应用题",
+      "wangdao": true
     }
   ]
 };
