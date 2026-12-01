@@ -1,4 +1,4 @@
-/* NETFUN LAB — offline practice app */
+﻿/* NETFUN LAB — offline practice app */
 (function () {
   'use strict';
 
@@ -138,7 +138,7 @@
     return String(expected == null ? '' : expected).split(/[\/|]/).some(part => norm(part) === x);
   }
   const qById = id => QS.find(q => q.id === id);
-  const FIG_V = '20261201n';
+  const FIG_V = '20261201o';
   const figURL = src => src + (src.includes('?') ? '&' : '?') + 'v=' + FIG_V;
 
   function figHTML(q) {
@@ -1461,6 +1461,7 @@
     stats
   };
 })();
+
 
 
 
