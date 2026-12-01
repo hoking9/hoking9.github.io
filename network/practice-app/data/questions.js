@@ -31505,6 +31505,38 @@ window.COURSE = {
       "image": "assets/figures/exam-q26.png",
       "source": "期末模拟题 · Q26",
       "wangdao": false
+    },
+    {
+      "id": "BK-C3-18J",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem_en": "The IP address can be expressed as 200.23.16.0/24.",
+      "stem_zh": "该 IP 地址可以表示为 200.23.16.0/24。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation_en": "200.23.16.0/24 has all host bits zero, so it is the network address, not a usable host IP; the statement is false per the source.",
+      "explanation_zh": "200.23.16.0/24 的主机位全为 0，它是网络地址，不是可分配给主机的 IP 地址；按原题答案判为错误。",
+      "image": "assets/figures/c3-116.png",
+      "source": "C3+C4 · Q18",
+      "wangdao": false
     }
   ]
 };
