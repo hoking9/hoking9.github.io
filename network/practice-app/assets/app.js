@@ -9,12 +9,35 @@
   const CH = Object.fromEntries(CHAPTERS.map(c => [c.id, c]));
   const TYPE = { single: '单选题', multiple: '多选题', fill: '填空题', judge: '判断题', big: '大题' };
   const TYPE_SHORT = { single: '单选', multiple: '多选', fill: '填空', judge: '判断', big: '大题' };
+  const TAG_EN = {
+    ch1: 'Architecture', ch2: 'Physical Layer', ch3: 'Data Link Layer',
+    ch4: 'Network Layer', ch5: 'Transport Layer', ch6: 'Application Layer',
+    'sec1-1': '1.1 Overview', 'sec1-2': '1.2 Layering & Models',
+    'sec2-1': '2.1 Communication Basics', 'sec2-2': '2.2 Transmission Media', 'sec2-3': '2.3 PHY Devices',
+    'sec3-1': '3.1 DLL Functions', 'sec3-2': '3.2 Framing', 'sec3-3': '3.3 Error Control',
+    'sec3-4': '3.4 Flow & Reliable Transfer', 'sec3-5': '3.5 Medium Access Control',
+    'sec3-6': '3.6 LAN', 'sec3-7': '3.7 WAN', 'sec3-8': '3.8 Ethernet Switching',
+    'sec4-1': '4.1 Network Layer Functions', 'sec4-2': '4.2 IPv4', 'sec4-3': '4.3 IPv6',
+    'sec4-4': '4.4 Routing', 'sec4-5': '4.5 IP Multicast', 'sec4-6': '4.6 Mobile IP', 'sec4-7': '4.7 Routers',
+    'sec5-1': '5.1 Transport Services', 'sec5-2': '5.2 UDP', 'sec5-3': '5.3 TCP',
+    'sec6-1': '6.1 Application Models', 'sec6-2': '6.2 DNS', 'sec6-3': '6.3 FTP',
+    'sec6-4': '6.4 Email', 'sec6-5': '6.5 WWW & HTTP',
+    architecture: 'Architecture', performance: 'Performance', physical: 'Physical Layer',
+    encoding: 'Encoding & Modulation', link: 'Data Link Layer', mac: 'Medium Access Control',
+    switching: 'Switching & Bridging', network: 'Network Layer', 'ip-addressing': 'IP Addressing & Subnetting',
+    fragmentation: 'IP Fragmentation', routing: 'Routing & Forwarding', transport: 'Transport Layer',
+    tcp: 'TCP', udp: 'UDP', application: 'Application Layer', dns: 'DNS', http: 'HTTP',
+    ftp: 'FTP', comprehensive: 'Comprehensive Problems'
+  };
   const STORE_KEY = 'netfun_practice_v1';
   const PROFILES_KEY = 'netfun_profiles_v2';
   const VISITOR_KEY = 'netfun_visitor_v2';
+  const LANG_KEY = 'netfun_lang_v1';
 
   const view = document.getElementById('view');
   const toastEl = document.getElementById('toast');
+  let lang = localStorage.getItem(LANG_KEY) || 'both';
+  if (!['both', 'zh', 'en'].includes(lang)) lang = 'both';
 
   /* ---------------- visitor profiles / storage ---------------- */
   function emptyData() {
@@ -116,6 +139,43 @@
     }).join('');
   }
 
+  function biBlock(zh, en) {
+    zh = (zh || '').trim();
+    en = (en || '').trim();
+    if (!zh && !en) return '';
+    if (!en || zh === en) return `<div class="bi-zh">${esc(zh || en)}</div>`;
+    if (!zh) return `<div class="bi-en"><span class="bi-label">EN</span>${esc(en)}</div>`;
+    if (lang === 'zh') return `<div class="bi-zh">${esc(zh)}</div>`;
+    if (lang === 'en') return `<div class="bi-en">${esc(en)}</div>`;
+    return `<div class="bi-zh">${esc(zh)}</div><div class="bi-en"><span class="bi-label">EN</span>${esc(en)}</div>`;
+  }
+
+  function stemHTML(q) {
+    return biBlock(q.stem_zh || q.stem || '', q.stem_en || '');
+  }
+
+  function explainHTML(q) {
+    return biBlock(q.explanation_zh || q.explanation || '', q.explanation_en || '');
+  }
+
+  function knowledgeIdOf(q) {
+    if (q.knowledge && TAG[q.knowledge]) return q.knowledge;
+    const sec = (q.tags || []).find(t => t.startsWith('sec') && TAG[t]);
+    if (sec) return sec;
+    return (q.tags || []).find(t => TAG[t]) || 'ch1';
+  }
+
+  function videoOf(q) {
+    return q.video || (TAG[knowledgeIdOf(q)] && TAG[knowledgeIdOf(q)].video) || '';
+  }
+
+  function optionText(q, i, which) {
+    const zh = (q.options_zh && q.options_zh.length) ? q.options_zh : (q.options || []);
+    const en = q.options_en || [];
+    const arr = which === 'zh' ? zh : en;
+    return arr[i] || '';
+  }
+
   function typeBadge(q) {
     return `<span class="type-badge ${q.type}">${TYPE[q.type] || q.type}</span>`;
   }
@@ -180,13 +240,21 @@
     return null;
   }
 
+  function optionLabel(q, i) {
+    const zh = optionText(q, i, 'zh');
+    const en = optionText(q, i, 'en');
+    if (lang === 'zh') return zh || en;
+    if (lang === 'en') return en || zh;
+    return zh + (en && en !== zh ? ' / ' + en : '');
+  }
+
   function answerText(q, answer) {
     const ans = arr(answer);
     if (q.type === 'single' || q.type === 'judge' || q.type === 'multiple') {
       if (!ans.length) return '未作答';
       return ans.map(l => {
         const i = 'ABCD'.indexOf(l);
-        return l + (i >= 0 && q.options && q.options[i] ? '. ' + q.options[i] : '');
+        return l + (i >= 0 ? '. ' + optionLabel(q, i) : '');
       }).join(' / ');
     }
     if (q.type === 'fill') {
@@ -196,12 +264,21 @@
   }
 
   function correctText(q) {
-    if (q.type === 'big') return q.answer;
+    if (q.type === 'big') return q.answer_zh || q.answer || '';
     if (q.type === 'fill') return q.answer.join(' | ');
     return q.answer.map(l => {
       const i = 'ABCD'.indexOf(l);
-      return l + (i >= 0 && q.options && q.options[i] ? '. ' + q.options[i] : '');
+      return l + (i >= 0 ? '. ' + optionLabel(q, i) : '');
     }).join(' / ');
+  }
+
+  function correctHTML(q) {
+    if (q.type === 'big') {
+      return biBlock(q.answer_zh || q.answer || '', q.answer_en || '');
+    }
+    if (q.type === 'fill') return `<div class="bi-zh">${esc(q.answer.join(' | '))}</div>`;
+    return `<div class="bi-zh">${esc(q.answer.map(l => l + '. ' + optionText(q, 'ABCD'.indexOf(l), lang === 'en' ? 'en' : 'zh')).join(' / '))}</div>` +
+      (lang === 'both' ? `<div class="bi-en"><span class="bi-label">EN</span>${esc(q.answer.map(l => l + '. ' + optionText(q, 'ABCD'.indexOf(l), 'en')).join(' / '))}</div>` : '');
   }
 
   function toast(msg) {
@@ -396,6 +473,57 @@
     });
   }
 
+  /* ---------------- knowledge modal / language ---------------- */
+  let currentKnowledge = null;
+
+  function openKnowledge(id) {
+    if (!TAG[id]) { toast('暂无该知识点讲解'); return; }
+    currentKnowledge = id;
+    const modal = document.getElementById('knowledgeModal');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    renderKnowledgeBody();
+  }
+
+  function closeKnowledge() {
+    const modal = document.getElementById('knowledgeModal');
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
+
+  function renderKnowledgeBody() {
+    if (!currentKnowledge) return;
+    const k = TAG[currentKnowledge];
+    const body = document.getElementById('knowledgeBody');
+    const total = tagStats(currentKnowledge).total;
+    body.innerHTML = `
+      <div class="k-head">
+        <h3>${esc(k.name)}</h3>
+        <div class="en">${esc(TAG_EN[currentKnowledge] || k.id)}</div>
+      </div>
+      ${k.video ? `<a class="k-video" href="${k.video}" target="_blank" rel="noopener">▶ 王道 B 站视频讲解</a>` : ''}
+      <div class="k-section-label">中文讲解 · Chinese</div>
+      <div class="k-text">${esc(k.zh || '暂无中文讲解。')}</div>
+      <div class="k-section-label">English Explanation</div>
+      <div class="k-text en">${esc(k.en || 'English explanation is being prepared.')}</div>
+      <div class="k-actions">
+        <button class="btn btn-primary btn-sm" data-kaction="practice" data-tag="${currentKnowledge}">开始该知识点练习（${total} 题）</button>
+        <button class="btn btn-outline btn-sm" data-kaction="close">关闭</button>
+      </div>`;
+  }
+
+  function setLang(next) {
+    if (!['both', 'zh', 'en'].includes(next)) return;
+    lang = next;
+    localStorage.setItem(LANG_KEY, next);
+    document.querySelectorAll('#langSwitch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    if (document.getElementById('knowledgeModal').classList.contains('open')) renderKnowledgeBody();
+    if (session) renderSession();
+    else if (exam) { if (exam.submitted) renderResult(); else renderExam(); }
+    else render();
+  }
+
   /* ---------------- views ---------------- */
   function render() {
     const fn = {
@@ -546,16 +674,17 @@
   function renderKnowledge() {
     return `
       <div class="page-top">
-        <div><div class="eyebrow">KNOWLEDGE MAP</div><h1 class="page-title">知识点</h1><div class="page-sub">每道题都打了标签。点一个知识点，直接进入专项练习。</div></div>
+        <div><div class="eyebrow">KNOWLEDGE MAP</div><h1 class="page-title">知识点</h1><div class="page-sub">53 个知识点，每个都有中英讲解与王道 B 站视频；点卡片看讲解，点“练习”直接刷题。</div></div>
       </div>
       <div class="card-grid">
         ${KS.map(k => {
           const st = tagStats(k.id);
-          return `<div class="card tag-card" data-action="start-tag" data-tag="${k.id}">
+          return `<div class="card tag-card" data-action="open-knowledge" data-k="${k.id}">
             <div class="tag-top"><div class="tag-name">${esc(k.name)}</div><span class="dot" style="background:${k.color}"></span></div>
-            <div class="tag-en">${esc(k.id)}</div>
+            <div class="tag-en">${esc(TAG_EN[k.id] || k.id)}</div>
             <div class="tag-stats"><span>${st.total} 题</span><span>${st.accuracy == null ? '未练' : '正确率 ' + st.accuracy + '%'}</span></div>
             <div class="progress"><i style="width:${pct(st.done, st.total)}%;background:${k.color}"></i></div>
+            <div class="chapter-foot"><span class="pill">📖 讲解</span><button class="btn btn-soft btn-sm" data-action="start-tag" data-tag="${k.id}">练习 ${st.total} 题</button></div>
           </div>`;
         }).join('')}
       </div>`;
@@ -565,12 +694,12 @@
     const w = store.wrong[q.id] || { count: 1 };
     return `<div class="wrong-item">
       <div class="wrong-top"><div class="q-left"><span class="q-id">${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${tagChips(q.tags)}</div><span class="wrong-count">错 ${w.count} 次</span></div>
-      <div class="wrong-stem">${esc(q.stem)}</div>
+      <div class="wrong-stem">${stemHTML(q)}</div>
       <div class="wrong-actions">
         <button class="btn btn-soft btn-sm" data-action="wrong-retry" data-id="${q.id}">重做</button>
         <button class="btn btn-outline btn-sm" data-action="wrong-toggle" data-id="${q.id}">看答案</button>
       </div>
-      <div id="wa-${q.id}" style="display:none" class="answer-panel"><div class="ans-main">答案：${esc(correctText(q))}</div><div class="ans-expl">${esc(q.explanation)}</div></div>
+      <div id="wa-${q.id}" style="display:none" class="answer-panel"><div class="ans-main">答案：${correctHTML(q)}</div><div class="ans-expl">${explainHTML(q)}</div></div>
     </div>`;
   }
 
@@ -589,7 +718,7 @@
     const w = store.wrong[q.id] || { count: 1, lastAnswer: '' };
     return `<div class="wrong-item">
       <div class="wrong-top"><div class="q-left"><span class="q-id">${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${tagChips(q.tags)}</div><span class="wrong-count">错 ${w.count} 次</span></div>
-      <div class="wrong-stem">${esc(q.stem)}</div>
+      <div class="wrong-stem">${stemHTML(q)}</div>
       <div class="wrong-actions">
         <button class="btn btn-soft btn-sm" data-action="wrong-retry" data-id="${q.id}">重做这题</button>
         <button class="btn btn-outline btn-sm" data-action="wrong-toggle" data-id="${q.id}">展开答案</button>
@@ -597,9 +726,9 @@
       </div>
       <div id="wa-${q.id}" style="display:none" class="answer-panel">
         <div class="ans-title">参考答案</div>
-        <div class="ans-main">${esc(correctText(q))}</div>
+        <div class="ans-main">${correctHTML(q)}</div>
         ${w.lastAnswer ? `<div class="ans-expl">上次作答：${esc(w.lastAnswer)}</div>` : ''}
-        <div class="ans-expl">${esc(q.explanation)}</div>
+        <div class="ans-expl">${explainHTML(q)}</div>
       </div>
     </div>`;
   }
@@ -670,7 +799,7 @@
       </div>
       <div class="question-card">
         ${questionHead(q)}
-        <div class="q-stem">${esc(q.stem)}</div>
+        <div class="q-stem">${stemHTML(q)}</div>
         ${answerInputs(q, ans, session.checked)}
         ${session.checked ? feedbackPanel(q, ans, session.correct) : ''}
         ${q.type === 'big' && session.showModel && !session.checked ? modelPanel(q) : ''}
@@ -690,14 +819,19 @@
   }
 
   function questionHead(q) {
+    const kid = knowledgeIdOf(q);
+    const vid = videoOf(q);
     return `<div class="q-top"><div class="q-left"><span class="q-id">${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
-      <div class="q-tags">${tagChips(q.tags)}</div>`;
+      <div class="q-tags">${tagChips(q.tags)}
+        <button class="mini-link" data-action="open-knowledge" data-k="${kid}">📖 知识点讲解</button>
+        ${vid ? `<a class="mini-link" href="${vid}" target="_blank" rel="noopener">▶ B站视频</a>` : ''}
+      </div>`;
   }
 
   function answerInputs(q, ans, checked) {
     if (q.type === 'single' || q.type === 'multiple' || q.type === 'judge') {
       const letters = q.type === 'judge' ? ['A', 'B'] : ['A', 'B', 'C', 'D'];
-      const hasOptions = q.options && q.options.length === (q.type === 'judge' ? 2 : 4);
+      const hasOptions = (q.options && q.options.length === (q.type === 'judge' ? 2 : 4));
       const opts = hasOptions ? q.options : letters.map(l => 'Option ' + l);
       return `${hasOptions ? '' : '<div class="hint" style="margin-top:10px">本题选项已包含在题干原文中（OCR 未能拆分），请按 A–D 选择。</div>'}
         <div class="options">${opts.map((opt, i) => {
@@ -706,7 +840,10 @@
         const ok = checked && q.answer.includes(l);
         const bad = checked && sel && !q.answer.includes(l);
         const cls = ['option', sel ? 'selected' : '', ok ? 'correct' : '', bad ? 'wrong' : '', checked ? 'disabled' : ''].filter(Boolean).join(' ');
-        return `<button class="${cls}" data-action="pick" data-opt="${l}" ${checked ? 'disabled' : ''}><span class="letter">${l}</span><span class="text">${esc(opt)}</span></button>`;
+        const zh = optionText(q, i, 'zh') || opt;
+        const en = optionText(q, i, 'en');
+        const text = en && en !== zh ? biBlock(zh, en) : biBlock(zh, '');
+        return `<button class="${cls}" data-action="pick" data-opt="${l}" ${checked ? 'disabled' : ''}><span class="letter">${l}</span><span class="text">${text}</span></button>`;
       }).join('')}</div>`;
     }
     if (q.type === 'fill') {
@@ -718,17 +855,17 @@
   function feedbackPanel(q, ans, correct) {
     return `<div class="answer-panel ${correct ? 'ok' : 'bad'}">
       <div class="ans-title">${correct ? '✓ Correct' : '✕ Not quite'}</div>
-      <div class="ans-main">正确答案：${esc(correctText(q))}</div>
+      <div class="ans-main">正确答案：${correctHTML(q)}</div>
       ${!correct ? `<div class="ans-expl">你的作答：${esc(answerText(q, ans))}</div>` : ''}
       ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
-      <div class="ans-expl"><b>解析：</b>${esc(q.explanation)}</div>
+      <div class="ans-expl"><b>解析：</b>${explainHTML(q)}</div>
     </div>`;
   }
 
   function modelPanel(q) {
-    return `<div class="answer-panel"><div class="ans-title">参考答案</div><div class="ans-main">${esc(q.answer)}</div>
+    return `<div class="answer-panel"><div class="ans-title">参考答案</div><div class="ans-main">${correctHTML(q)}</div>
       <div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>
-      <div class="ans-expl"><b>解析：</b>${esc(q.explanation)}</div>
+      <div class="ans-expl"><b>解析：</b>${explainHTML(q)}</div>
     </div>`;
   }
 
@@ -856,8 +993,11 @@
       </div>
       <div class="question-card">
         <div class="q-top"><div class="q-left"><span class="q-id">Q${exam.idx + 1}</span>${typeBadge(q)}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
-        <div class="q-tags">${tagChips(q.tags)}</div>
-        <div class="q-stem">${esc(q.stem)}</div>
+        <div class="q-tags">${tagChips(q.tags)}
+          <button class="mini-link" data-action="open-knowledge" data-k="${knowledgeIdOf(q)}">📖 知识点讲解</button>
+          ${videoOf(q) ? `<a class="mini-link" href="${videoOf(q)}" target="_blank" rel="noopener">▶ B站视频</a>` : ''}
+        </div>
+        <div class="q-stem">${stemHTML(q)}</div>
         ${answerInputs(q, ans, false)}
         <div class="q-actions">
           <div style="display:flex;gap:8px">
@@ -941,11 +1081,11 @@
       : '';
     return `<div class="review-item">
       <div class="review-top"><span class="q-id">Q${i + 1} · ${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${verdict}</div>
-      <div class="review-stem">${esc(q.stem)}</div>
+      <div class="review-stem">${stemHTML(q)}</div>
       <div class="review-answer"><b>你的作答：</b>${esc(q.type === 'big' ? (ans[0] || '未作答') : answerText(q, ans))}</div>
-      <div class="review-answer"><b>参考答案：</b>${esc(correctText(q))}</div>
+      <div class="review-answer"><b>参考答案：</b>${correctHTML(q)}</div>
       ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
-      <div class="review-answer"><b>解析：</b>${esc(q.explanation)}</div>
+      <div class="review-answer"><b>解析：</b>${explainHTML(q)}</div>
       ${bigBtns}
     </div>`;
   }
@@ -956,6 +1096,7 @@
     if (!el) return;
     const action = el.dataset.action;
 
+    if (action === 'open-knowledge') { openKnowledge(el.dataset.k); return; }
     if (action === 'go') { go(el.dataset.view); return; }
     if (action === 'start-exam') { startExam(); return; }
     if (action === 'start-block') {
@@ -1132,6 +1273,24 @@
   });
   document.getElementById('profileBtn').addEventListener('click', openProfile);
   document.getElementById('openProfile').addEventListener('click', openProfile);
+  document.getElementById('langSwitch').addEventListener('click', e => {
+    const b = e.target.closest('[data-lang]');
+    if (b) setLang(b.dataset.lang);
+  });
+  const knowledgeModal = document.getElementById('knowledgeModal');
+  knowledgeModal.addEventListener('click', e => {
+    if (e.target === knowledgeModal) { closeKnowledge(); return; }
+    const el = e.target.closest('[data-kaction]');
+    if (!el) return;
+    if (el.dataset.kaction === 'close') { closeKnowledge(); return; }
+    if (el.dataset.kaction === 'practice') {
+      const id = el.dataset.tag;
+      closeKnowledge();
+      const list = QS.filter(q => (q.tags || []).includes(id));
+      startPractice(list, (TAG[id] ? TAG[id].name : id) + ' · 知识点专项', 'tag');
+    }
+  });
+  document.querySelectorAll('#langSwitch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
   const profileModal = document.getElementById('profileModal');
   profileModal.addEventListener('click', e => {
     if (e.target === profileModal) { closeProfile(); return; }

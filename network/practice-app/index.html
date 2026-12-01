@@ -56,6 +56,13 @@
     </aside>
 
     <main class="main">
+      <div class="topbar">
+        <div class="lang-switch" id="langSwitch" title="语言 / Language">
+          <button data-lang="both" class="active">中英</button>
+          <button data-lang="zh">中</button>
+          <button data-lang="en">EN</button>
+        </div>
+      </div>
       <div id="view"></div>
     </main>
   </div>
@@ -64,6 +71,13 @@
     <div class="modal-card">
       <button class="modal-x" data-paction="close" aria-label="关闭">×</button>
       <div id="profileBody"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="knowledgeModal" aria-hidden="true">
+    <div class="modal-card knowledge-card">
+      <button class="modal-x" data-kaction="close" aria-label="关闭">×</button>
+      <div id="knowledgeBody"></div>
     </div>
   </div>
 
