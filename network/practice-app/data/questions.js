@@ -876,7 +876,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD11-11.png"
+      "image": "assets/figures/wd-WD11-11.png",
+      "imageId": "FIG-WD11-11"
     },
     {
       "id": "WD11-12",
@@ -963,7 +964,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD11-13.png"
+      "image": "assets/figures/wd-WD11-13.png",
+      "imageId": "FIG-WD11-13"
     },
     {
       "id": "WD11-14",
@@ -3047,7 +3049,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》2.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD21-08.png"
+      "image": "assets/figures/wd-WD21-08.png",
+      "imageId": "FIG-WD21-08"
     },
     {
       "id": "WD21-09",
@@ -3562,7 +3565,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》2.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD21-20.png"
+      "image": "assets/figures/wd-WD21-20.png",
+      "imageId": "FIG-WD21-20"
     },
     {
       "id": "WD21-21",
@@ -3648,7 +3652,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》2.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD21-22.png"
+      "image": "assets/figures/wd-WD21-22.png",
+      "imageId": "FIG-WD21-22"
     },
     {
       "id": "WD21-23",
@@ -3776,7 +3781,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》2.1节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD21-25.png"
+      "image": "assets/figures/wd-WD21-25.png",
+      "imageId": "FIG-WD21-25"
     },
     {
       "id": "WD21-26",
@@ -9476,7 +9482,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.6节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD36-42.png"
+      "image": "assets/figures/wd-WD36-42.png",
+      "imageId": "FIG-WD36-42"
     },
     {
       "id": "WD36-43",
@@ -11186,7 +11193,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.8节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.8 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD38-21.png"
+      "image": "assets/figures/wd-WD38-21.png",
+      "imageId": "FIG-WD38-21"
     },
     {
       "id": "WD38-22",
@@ -12677,7 +12685,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD42-12.png"
+      "image": "assets/figures/wd-WD42-12.png",
+      "imageId": "FIG-WD42-12"
     },
     {
       "id": "WD42-13",
@@ -14344,7 +14353,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD42-53.png"
+      "image": "assets/figures/wd-WD42-53.png",
+      "imageId": "FIG-WD42-53"
     },
     {
       "id": "WD42-54",
@@ -15021,7 +15031,8 @@ window.COURSE = {
       "options_en": [],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD42-69.png"
+      "image": "assets/figures/wd-WD42-69.png",
+      "imageId": "FIG-WD42-69"
     },
     {
       "id": "WD42-70",
@@ -16415,7 +16426,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD44-23.png"
+      "image": "assets/figures/wd-WD44-23.png",
+      "imageId": "FIG-WD44-23"
     },
     {
       "id": "WD44-24",
@@ -21028,7 +21040,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD53-50.png"
+      "image": "assets/figures/wd-WD53-50.png",
+      "imageId": "FIG-WD53-50"
     },
     {
       "id": "WD53-51",
@@ -21269,7 +21282,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD53-56.png"
+      "image": "assets/figures/wd-WD53-56.png",
+      "imageId": "FIG-WD53-56"
     },
     {
       "id": "WD53-57",
@@ -22352,7 +22366,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.2节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD62-14.png"
+      "image": "assets/figures/wd-WD62-14.png",
+      "imageId": "FIG-WD62-14"
     },
     {
       "id": "WD63-01",
@@ -23300,7 +23315,8 @@ window.COURSE = {
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.4节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
-      "image": "assets/figures/wd-WD64-08.png"
+      "image": "assets/figures/wd-WD64-08.png",
+      "imageId": "FIG-WD64-08"
     },
     {
       "id": "WD64-09",
@@ -24501,7 +24517,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
-      "image": "assets/figures/c1-27.png"
+      "image": "assets/figures/c1-27.png",
+      "imageId": "FIG-BK-0005"
     },
     {
       "id": "BK-0006",
@@ -24581,7 +24598,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
-      "image": "assets/figures/c1-40.png"
+      "image": "assets/figures/c1-40.png",
+      "imageId": "FIG-BK-0007"
     },
     {
       "id": "BK-0008",
@@ -24621,7 +24639,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
-      "image": "assets/figures/c1-47.png"
+      "image": "assets/figures/c1-47.png",
+      "imageId": "FIG-BK-0008"
     },
     {
       "id": "BK-0009",
@@ -25054,7 +25073,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
-      "image": "assets/figures/c1-117.png"
+      "image": "assets/figures/c1-117.png",
+      "imageId": "FIG-BK-0019"
     },
     {
       "id": "BK-0020",
@@ -25774,7 +25794,8 @@ window.COURSE = {
       ],
       "explanation_zh": "网桥是数据链路层设备，用于在局域网段之间转发帧；选项 B 是网桥图标。",
       "explanation_en": "A bridge is a data-link-layer device that forwards frames between LAN segments; B shows the bridge icon.",
-      "image": "assets/figures/c1-bridge.png"
+      "image": "assets/figures/c1-bridge.png",
+      "imageId": "FIG-BK-0037"
     },
     {
       "id": "BK-0038",
@@ -27790,7 +27811,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
-      "image": "assets/figures/exam-q2.png"
+      "image": "assets/figures/exam-q2.png",
+      "imageId": "FIG-BK-0088"
     },
     {
       "id": "BK-0089",
@@ -27869,7 +27891,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
-      "image": "assets/figures/q5.png"
+      "image": "assets/figures/q5.png",
+      "imageId": "FIG-BK-0090"
     },
     {
       "id": "BK-0091",
@@ -28223,7 +28246,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
-      "image": "assets/figures/exam-q14.png"
+      "image": "assets/figures/exam-q14.png",
+      "imageId": "FIG-BK-0099"
     },
     {
       "id": "BK-0100",
@@ -29716,7 +29740,8 @@ window.COURSE = {
       ],
       "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4.",
-      "image": "assets/figures/router-architecture.png"
+      "image": "assets/figures/router-architecture.png",
+      "imageId": "FIG-BK-C3-136"
     },
     {
       "id": "BK-C3-137",
@@ -30745,7 +30770,8 @@ window.COURSE = {
       "answer_zh": "1—25；2—NAT；3—F；4—F；5—22.34.56.88",
       "image": "assets/figures/q40.png",
       "source": "期末模拟题 · Q40",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-FB40"
     },
     {
       "id": "FB41",
@@ -30838,7 +30864,8 @@ window.COURSE = {
       "answer_zh": "1—F；2—F；3—pkt4；4—F；5—T",
       "image": "assets/figures/q42.png",
       "source": "期末模拟题 · Q42",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-FB42"
     },
     {
       "id": "FB43",
@@ -30884,7 +30911,8 @@ window.COURSE = {
       "answer_zh": "1—2；2—1；3—x；4—y；5—T",
       "image": "assets/figures/q43.png",
       "source": "期末模拟题 · Q43",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-FB43"
     },
     {
       "id": "FB44",
@@ -30931,7 +30959,8 @@ window.COURSE = {
       "answer_zh": "1—H1；2—H3；3—H4；4—L5；5—F",
       "image": "assets/figures/q44.png",
       "source": "期末模拟题 · Q44",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-FB44"
     },
     {
       "id": "FM36",
@@ -31134,7 +31163,8 @@ window.COURSE = {
       "explanation_zh": "端到端过程中源/目的 IP 不变，但每经过一个网段 MAC 会改写。点 5 在 D 的本地网段，源 MAC 为 D 的网卡；点 3 在路由器通往 B 的链路上，源 MAC 为路由器接口，目的 MAC 为 B 的网卡。",
       "image": "assets/figures/netfun-q1.png",
       "source": "NETFUN Revision V2 · Q1",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-NB01"
     },
     {
       "id": "NB02",
@@ -31253,7 +31283,8 @@ window.COURSE = {
       "explanation_zh": "单个分组：2×1000μs 发送 + 2×20μs 传播 + 35μs 转发 = 2075μs。两个分组可流水线重叠，总时间为 2035μs。",
       "image": "assets/figures/wdb-WDB21-01.png",
       "source": "王道 · 综合应用题",
-      "wangdao": true
+      "wangdao": true,
+      "imageId": "FIG-WDB21-01"
     },
     {
       "id": "WDB42-10",
@@ -31336,7 +31367,8 @@ window.COURSE = {
       "explanation_zh": "接收帧的源 MAC 是路由器接口地址；IP 总长度 0x0190=400B，首部 20B，数据 380B。DF=1，禁止分片。",
       "image": "assets/figures/wdb-WDB42-11.png",
       "source": "王道 · 综合应用题",
-      "wangdao": true
+      "wangdao": true,
+      "imageId": "FIG-WDB42-11"
     },
     {
       "id": "WDB52-04",
@@ -31378,7 +31410,8 @@ window.COURSE = {
       "explanation_zh": "源端口 0xF721=63265；目的端口 0x0045=69；UDP 长度 0x002C=44；数据部分 44−8=36B。",
       "image": "assets/figures/wdb-WDB52-04.png",
       "source": "王道 · 综合应用题",
-      "wangdao": true
+      "wangdao": true,
+      "imageId": "FIG-WDB52-04"
     },
     {
       "id": "WDB64-03",
@@ -31415,7 +31448,8 @@ window.COURSE = {
       "explanation_zh": "源端口 0xc0e6=49382，目的端口 0x0019=25，故应用层协议为 SMTP。目的端口 25 属于服务器，源端口 49382 为用户代理所用。ASCII 部分包含 From: cskaoyan2012@163.com。",
       "image": "assets/figures/wdb-WDB64-03.png",
       "source": "王道 · 综合应用题",
-      "wangdao": true
+      "wangdao": true,
+      "imageId": "FIG-WDB64-03"
     },
     {
       "id": "WDB53-06",
@@ -31504,7 +31538,8 @@ window.COURSE = {
       "explanation_zh": "/29 前缀留下 3 位主机位，共 2^3 = 8 个地址（包含网络地址和广播地址）。",
       "image": "assets/figures/exam-q26.png",
       "source": "期末模拟题 · Q26",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-BK-EX26"
     },
     {
       "id": "BK-C3-18J",
@@ -31536,7 +31571,8 @@ window.COURSE = {
       "explanation_zh": "200.23.16.0/24 的主机位全为 0，它是网络地址，不是可分配给主机的 IP 地址；按原题答案判为错误。",
       "image": "assets/figures/c3-116.png",
       "source": "C3+C4 · Q18",
-      "wangdao": false
+      "wangdao": false,
+      "imageId": "FIG-BK-C3-18J"
     }
   ]
 };

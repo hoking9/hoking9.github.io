@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NETFUN LAB · 计算机网络刷题台</title>
-  <link rel="stylesheet" href="assets/style.css?v=20261201r">
+  <link rel="stylesheet" href="assets/style.css?v=20261201s">
 </head>
 <body>
   <div class="app">
@@ -57,6 +57,7 @@
 
     <main class="main">
       <div class="topbar">
+        <button class="feedback-btn" data-action="open-feedback">反馈</button>
         <button class="lang-toggle" id="langToggle" title="English / 中文">
           <span class="en">EN</span><span class="cn">CN</span>
         </button>
@@ -79,12 +80,34 @@
     </div>
   </div>
 
+  <div class="modal" id="feedbackModal" aria-hidden="true">
+    <div class="modal-card feedback-card">
+      <button class="modal-x" data-faction="close" aria-label="关闭">×</button>
+      <div class="k-head"><h3>图片反馈</h3><div class="en">Image feedback</div></div>
+      <div class="feedback-field">
+        <label for="fbImageId">图片 ID</label>
+        <input id="fbImageId" placeholder="例如 FIG-WD53-56">
+      </div>
+      <div class="feedback-field">
+        <label for="fbReason">问题描述</label>
+        <textarea id="fbReason" rows="5" placeholder="例如：图片底部被裁切，缺少时间轴；或截图太小，关键字段看不清。"></textarea>
+      </div>
+      <p class="profile-note">提交后会打开 GitHub Issue 页面，内容已自动填好；登录 GitHub 后点击 Create issue 即可同步到仓库。</p>
+      <div class="k-actions">
+        <button class="btn btn-primary btn-sm" data-faction="submit">提交到 GitHub</button>
+        <button class="btn btn-outline btn-sm" data-faction="copy">复制反馈内容</button>
+        <button class="btn btn-outline btn-sm" data-faction="close">取消</button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
-  <script src="data/questions.js?v=20261201r"></script>
-  <script src="assets/app.js?v=20261201r"></script>
+  <script src="data/questions.js?v=20261201s"></script>
+  <script src="assets/app.js?v=20261201s"></script>
 </body>
 </html>
+
 
 
 

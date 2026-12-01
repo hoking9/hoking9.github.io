@@ -1,4 +1,4 @@
-﻿/* NETFUN LAB — offline practice app */
+/* NETFUN LAB — offline practice app */
 (function () {
   'use strict';
 
@@ -33,6 +33,7 @@
   const PROFILES_KEY = 'netfun_profiles_v2';
   const VISITOR_KEY = 'netfun_visitor_v2';
   const LANG_KEY = 'netfun_lang_v1';
+  const GITHUB_REPO = 'hoking9/hoking9.github.io';
 
   const view = document.getElementById('view');
   const toastEl = document.getElementById('toast');
@@ -139,6 +140,59 @@
   const qById = id => QS.find(q => q.id === id);
   const FIG_V = '20261201n';
   const figURL = src => src + (src.includes('?') ? '&' : '?') + 'v=' + FIG_V;
+
+  function figHTML(q) {
+    if (!q.image) return '';
+    const id = q.imageId || ('FIG-' + q.id);
+    return `<div class="fig-wrap">
+      <img class="q-figure" src="${figURL(q.image)}" alt="question figure">
+      <div class="fig-meta"><span class="fig-id">${esc(id)}</span><button class="fig-feedback" data-action="open-feedback" data-img="${esc(id)}">反馈此图</button></div>
+    </div>`;
+  }
+  function openFeedback(imageId) {
+    const modal = document.getElementById('feedbackModal');
+    if (!modal) return;
+    document.getElementById('fbImageId').value = imageId || '';
+    document.getElementById('fbReason').value = '';
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    setTimeout(() => document.getElementById('fbReason').focus(), 50);
+  }
+
+  function closeFeedback() {
+    const m = document.getElementById('feedbackModal');
+    if (!m) return;
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden', 'true');
+  }
+
+  function feedbackPayload() {
+    const id = (document.getElementById('fbImageId').value || '').trim();
+    const reason = (document.getElementById('fbReason').value || '').trim();
+    const title = `[图片反馈] ${id || '未填写ID'}`;
+    const body = `图片 ID：${id || '未填写'}\n问题描述：${reason || '未填写'}\n页面：${location.href}`;
+    return { id, reason, title, body };
+  }
+
+  function submitFeedback() {
+    const { id, reason, title, body } = feedbackPayload();
+    if (!id || !reason) { toast('请填写图片 ID 和问题描述'); return; }
+    const url = `https://github.com/${GITHUB_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+    window.open(url, '_blank', 'noopener');
+    closeFeedback();
+    toast('已打开 GitHub Issue，请登录后点击 Create issue');
+  }
+
+  function copyFeedback() {
+    const { title, body } = feedbackPayload();
+    const text = `${title}\n\n${body}`;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast('反馈内容已复制')).catch(() => toast('复制失败'));
+    } else {
+      toast('当前浏览器不支持剪贴板');
+    }
+  }
+
   const chapterName = id => (CH[id] && CH[id].cn) || id;
   const chapterEn = id => (CH[id] && CH[id].en) || '';
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
@@ -823,7 +877,7 @@
       <div class="question-card">
         ${questionHead(q)}
         <div class="q-stem">${stemHTML(q)}</div>
-        ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
+        ${figHTML(q)}
         ${answerInputs(q, ans, session.checked)}
         ${session.checked ? feedbackPanel(q, ans, session.correct) : ''}
         <div class="q-actions">
@@ -1031,7 +1085,7 @@
           <button class="mini-link" data-action="open-knowledge" data-k="${knowledgeIdOf(q)}">📖 知识点讲解</button>
         </div>
         <div class="q-stem">${stemHTML(q)}</div>
-        ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
+        ${figHTML(q)}
         ${answerInputs(q, ans, false)}
         <div class="q-actions">
           <div style="display:flex;gap:8px">
@@ -1108,7 +1162,7 @@
     return `<div class="review-item">
       <div class="review-top"><span class="q-id">Q${i + 1} · ${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${verdict}</div>
       <div class="review-stem">${stemHTML(q)}</div>
-      ${q.image ? `<img class="q-figure" src="${figURL(q.image)}" alt="question figure">` : ''}
+      ${figHTML(q)}
       <div class="review-answer"><b>你的作答：</b>${esc(q.type === 'big' ? (ans || []).map((v, i) => `${i + 1}. ${v || '—'}`).join(' / ') : answerText(q, ans))}</div>
       <div class="review-answer"><b>参考答案：</b>${correctHTML(q)}</div>
       ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
@@ -1123,6 +1177,7 @@
     const action = el.dataset.action;
 
     if (action === 'open-knowledge') { openKnowledge(el.dataset.k); return; }
+    if (action === 'open-feedback') { openFeedback(el.dataset.img || ''); return; }
     if (action === 'go') { go(el.dataset.view); return; }
     if (action === 'start-exam') { startExam(); return; }
     if (action === 'start-block') {
@@ -1352,6 +1407,19 @@
   document.getElementById('openProfile').addEventListener('click', openProfile);
   document.getElementById('langToggle').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
   updateLangButton();
+  document.querySelector('.feedback-btn').addEventListener('click', () => openFeedback(''));
+  const feedbackModal = document.getElementById('feedbackModal');
+  feedbackModal.addEventListener('click', e => {
+    if (e.target === feedbackModal) { closeFeedback(); return; }
+    const el = e.target.closest('[data-faction]');
+    if (!el) return;
+    if (el.dataset.faction === 'close') closeFeedback();
+    else if (el.dataset.faction === 'submit') submitFeedback();
+    else if (el.dataset.faction === 'copy') copyFeedback();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeFeedback(); closeKnowledge(); }
+  });
   const knowledgeModal = document.getElementById('knowledgeModal');
   knowledgeModal.addEventListener('click', e => {
     if (e.target === knowledgeModal) { closeKnowledge(); return; }
@@ -1393,6 +1461,8 @@
     stats
   };
 })();
+
+
 
 
 
