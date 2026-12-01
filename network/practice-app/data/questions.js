@@ -29861,7 +29861,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "transport",
       "stem_en": "Which of the following are characteristics of TCP?",
-      "stem_zh": "TCP有以下哪些特点？\n<<<九月>>>\nA. 拥塞控制\nB.面向连接\nC、流量控制\nD、不可靠\n<<<九月>>>\nTCP是面向连接的、可靠的，并且它提供流量控制和拥塞控制。不可靠是UDP的一个特点。",
+      "stem_zh": "TCP有以下哪些特点？",
       "options_en": [
         "Congestion control",
         "Connection-oriented",
@@ -29869,10 +29869,10 @@ window.COURSE = {
         "Unreliable"
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "拥塞控制",
+        "面向连接",
+        "流量控制",
+        "不可靠"
       ],
       "explanation_en": "TCP is connection-oriented and reliable, and it provides both flow control and congestion control. Unreliability is a characteristic of UDP.",
       "explanation_zh": "TCP是面向连接的、可靠的，并且它提供流量控制和拥塞控制。不可靠是UDP的一个特点。"
@@ -29903,7 +29903,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "transport",
       "stem_en": "Which fields are present in the UDP header?",
-      "stem_zh": "UDP 报头中有哪些字段？\n<<<九月>>>\nA、长度\nB、源端口号\nC、有效载荷\nD、校验和\n<<<九月>>>\nUDP 标头包含源端口、目标端口、长度和校验和。有效负载是标头之后的数据。",
+      "stem_zh": "UDP 报头中有哪些字段？",
       "options_en": [
         "Length",
         "Source port number",
@@ -29911,10 +29911,10 @@ window.COURSE = {
         "Checksum"
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "长度",
+        "源端口号",
+        "有效载荷",
+        "校验和"
       ],
       "explanation_en": "The UDP header contains source port, destination port, length, and checksum. Payload is the data after the header.",
       "explanation_zh": "UDP 标头包含源端口、目标端口、长度和校验和。有效负载是标头之后的数据。"
@@ -29944,7 +29944,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "Which functions are performed by the network layer?",
-      "stem_zh": "网络层执行哪些功能？\n<<<九月>>>\nA、路由\nB、转发\nC. 可靠的流程交付\nD. 碎片和重组\n<<<九月>>>\n网络层路由和转发数据包并处理分段/重组。可靠的进程到进程交付是传输层的责任。",
+      "stem_zh": "网络层执行哪些功能？",
       "options_en": [
         "Routing",
         "Forwarding",
@@ -29952,10 +29952,10 @@ window.COURSE = {
         "Fragmentation and reassembly"
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "路由",
+        "转发",
+        "可靠的流程交付",
+        "碎片和重组"
       ],
       "explanation_en": "The network layer routes and forwards packets and handles fragmentation/reassembly. Reliable process-to-process delivery is a transport-layer responsibility.",
       "explanation_zh": "网络层路由和转发数据包并处理分段/重组。可靠的进程到进程交付是传输层的责任。"
@@ -29987,7 +29987,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "physical",
       "stem_en": "Which statements about network devices are correct?",
-      "stem_zh": "关于网络设备的哪些说法是正确的？\n<<<九月>>>\nA. 路由器运行在网络层。\nB. 交换机工作在数据链路层。\nC. 集线器在物理层运行。\nD. 中继器工作在传输层。\n<<<九月>>>\n路由器工作在第三层，交换机工作在第二层，集线器和中继器工作在第一层。中继器不工作在传输层。",
+      "stem_zh": "关于网络设备的哪些说法是正确的？",
       "options_en": [
         "A router operates at the network layer.",
         "A switch operates at the data link layer.",
@@ -29995,10 +29995,10 @@ window.COURSE = {
         "A repeater operates at the transport layer."
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "路由器运行在网络层。",
+        "交换机工作在数据链路层。",
+        "集线器在物理层运行。",
+        "中继器工作在传输层。"
       ],
       "explanation_en": "Routers work at Layer 3, switches at Layer 2, and hubs and repeaters at Layer 1. A repeater does not operate at the transport layer.",
       "explanation_zh": "路由器工作在第三层，交换机工作在第二层，集线器和中继器工作在第一层。中继器不工作在传输层。"
@@ -30029,7 +30029,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "link",
       "stem_en": "Which statements about MAC addresses are correct?",
-      "stem_zh": "关于 MAC 地址的哪些说法是正确的？\n<<<九月>>>\n答：它们的长度为 48 位。\nB. 它们通常以十六进制书写。\nC. 前 3 个字节标识制造商。\nD. 它们是由 DNS 分配的。\n<<<九月>>>\nMAC 地址为 48 位（6 字节），通常以十六进制书写。前 24 位是分配给制造商的 OUI。 DNS 分配域名，而不是 MAC 地址。",
+      "stem_zh": "关于 MAC 地址的哪些说法是正确的？",
       "options_en": [
         "They are 48 bits long.",
         "They are usually written in hexadecimal.",
@@ -30037,10 +30037,9 @@ window.COURSE = {
         "They are assigned by DNS."
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "它们通常以十六进制书写。",
+        "前 3 个字节标识制造商。",
+        "它们是由 DNS 分配的。"
       ],
       "explanation_en": "A MAC address is 48 bits (6 bytes), normally written in hexadecimal. The first 24 bits are the OUI assigned to the manufacturer. DNS assigns domain names, not MAC addresses.",
       "explanation_zh": "MAC 地址为 48 位（6 字节），通常以十六进制书写。前 24 位是分配给制造商的 OUI。 DNS 分配域名，而不是 MAC 地址。"
@@ -30070,7 +30069,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "application",
       "stem_en": "Which of the following are application-layer protocols?",
-      "stem_zh": "以下哪些是应用层协议？\n<<<九月>>>\nA、HTTP\nB、域名系统\nC、TCP\nD、SMTP\n<<<九月>>>\nHTTP、DNS 和 SMTP 是应用层协议。 TCP 是传输层协议。",
+      "stem_zh": "以下哪些是应用层协议？",
       "options_en": [
         "HTTP",
         "DNS",
@@ -30078,10 +30077,10 @@ window.COURSE = {
         "SMTP"
       ],
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "HTTP",
+        "域名系统",
+        "TCP",
+        "SMTP"
       ],
       "explanation_en": "HTTP, DNS, and SMTP are application-layer protocols. TCP is a transport-layer protocol.",
       "explanation_zh": "HTTP、DNS 和 SMTP 是应用层协议。 TCP 是传输层协议。"
@@ -30105,7 +30104,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "The two main missions of the network layer are routing and ______.",
-      "stem_zh": "网络层的两个主要任务是路由和______。\n<<<九月>>>\n路由决定路径；转发将数据包从输入端口移动到适当的输出端口。",
+      "stem_zh": "网络层的两个主要任务是路由和______。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "Routing determines the path; forwarding moves a packet from an input port to the appropriate output port.",
@@ -30129,7 +30128,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "link",
       "stem_en": "A MAC address is ______ bits long.",
-      "stem_zh": "MAC 地址的长度为 ______ 位。\n<<<九月>>>\nMAC地址为48位，即6个字节，通常写为12个十六进制数字。",
+      "stem_zh": "MAC 地址的长度为 ______ 位。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "A MAC address is 48 bits, i.e., 6 bytes, usually written as 12 hexadecimal digits.",
@@ -30154,7 +30153,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "application",
       "stem_en": "DNS uses UDP port ______ for ordinary queries.",
-      "stem_zh": "DNS 使用 UDP 端口 ______ 进行普通查询。\n<<<九月>>>\nDNS 使用 UDP 端口 53 进行正常查询，并可能使用 TCP 端口 53 进行大型响应或区域传输。",
+      "stem_zh": "DNS 使用 UDP 端口 ______ 进行普通查询。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "DNS uses UDP port 53 for normal queries and may use TCP port 53 for large responses or zone transfers.",
@@ -30179,7 +30178,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "application",
       "stem_en": "HTTP uses TCP port ______ by default.",
-      "stem_zh": "HTTP 默认使用 TCP 端口 ______。\n<<<九月>>>\nHTTP 使用 TCP 和众所周知的端口 80； HTTPS 使用 TCP 端口 443。",
+      "stem_zh": "HTTP 默认使用 TCP 端口 ______。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "HTTP uses TCP and the well-known port 80; HTTPS uses TCP port 443.",
@@ -30204,7 +30203,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "The dotted-decimal representation of a /26 subnet mask is ______.",
-      "stem_zh": "/26 子网掩码的点分十进制表示形式是 ______。\n<<<九月>>>\n/26有26个网络位：二进制为255.255.255.11000000，即255.255.255.192。",
+      "stem_zh": "/26 子网掩码的点分十进制表示形式是 ______。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "/26 has 26 network bits: 255.255.255.11000000 in binary, which is 255.255.255.192.",
@@ -30228,7 +30227,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "The fixed part of an IPv4 header is ______ bytes long.",
-      "stem_zh": "IPv4 标头的固定部分长度为 ______ 字节。\n<<<九月>>>\nIPv4固定报头为20字节；选项可以将其扩展到最多 60 个字节。",
+      "stem_zh": "IPv4 标头的固定部分长度为 ______ 字节。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "The fixed IPv4 header is 20 bytes; options can extend it to at most 60 bytes.",
@@ -30253,7 +30252,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "transport",
       "stem_en": "A TCP segment starts at sequence number 127 and carries 80 bytes. The next segment's sequence number is ______.",
-      "stem_zh": "TCP 段从序列号 127 开始并携带 80 个字节。下一段的序号是______。\n<<<九月>>>\n第一个段涵盖字节 127-206，因此下一个段从 207 开始。",
+      "stem_zh": "TCP 段从序列号 127 开始并携带 80 个字节。下一段的序号是______。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "The first segment covers bytes 127–206, so the next segment starts at 207.",
@@ -30278,7 +30277,7 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "The default route is commonly written as ______.",
-      "stem_zh": "默认路由通常写为______。\n<<<九月>>>\n0.0.0.0/0 匹配每个目的地，并且仅在没有更具体的路由匹配时使用。",
+      "stem_zh": "默认路由通常写为______。",
       "options_en": [],
       "options_zh": [],
       "explanation_en": "0.0.0.0/0 matches every destination and is used only when no more-specific route matches.",
@@ -30305,14 +30304,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "architecture",
       "stem_en": "ISO/OSI is concise and efficient, and it is a de facto standard.",
-      "stem_zh": "ISO/OSI简洁高效，是事实上的标准。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\nOSI 是一个全面但复杂的参考模型，主要是一个法律上的标准。 TCP/IP 是事实上的标准。",
+      "stem_zh": "ISO/OSI简洁高效，是事实上的标准。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "OSI is a comprehensive but complex reference model and is mainly a de jure standard. TCP/IP is the de facto standard.",
       "explanation_zh": "OSI 是一个全面但复杂的参考模型，主要是一个法律上的标准。 TCP/IP 是事实上的标准。"
@@ -30338,14 +30337,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "application",
       "stem_en": "In a peer-to-peer system there are no fixed clients and servers.",
-      "stem_zh": "在对等系统中，没有固定的客户端和服务器。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\n在P2P中，每个点都可以充当客户端和服务器；角色不固定。",
+      "stem_zh": "在对等系统中，没有固定的客户端和服务器。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "In P2P, each peer can act as both client and server; roles are not fixed.",
       "explanation_zh": "在P2P中，每个点都可以充当客户端和服务器；角色不固定。"
@@ -30372,14 +30371,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "link",
       "stem_en": "A Layer-2 switch isolates broadcast domains.",
-      "stem_zh": "二层交换机隔离广播域。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\n交换机隔离冲突域，但转发广播；只有路由器（或支持 VLAN 的第 3 层设备）才能隔离广播域。",
+      "stem_zh": "二层交换机隔离广播域。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "A switch isolates collision domains but forwards broadcasts; only a router (or VLAN-aware Layer-3 device) isolates broadcast domains.",
       "explanation_zh": "交换机隔离冲突域，但转发广播；只有路由器（或支持 VLAN 的第 3 层设备）才能隔离广播域。"
@@ -30406,14 +30405,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "transport",
       "stem_en": "UDP provides reliable, in-order delivery.",
-      "stem_zh": "UDP 提供可靠、按顺序的传送。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\nUDP 是无连接且尽力而为的；它不保证可靠性或顺序。",
+      "stem_zh": "UDP 提供可靠、按顺序的传送。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "UDP is connectionless and best-effort; it does not guarantee reliability or ordering.",
       "explanation_zh": "UDP 是无连接且尽力而为的；它不保证可靠性或顺序。"
@@ -30440,14 +30439,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "IPv4 fragmentation reassembly is performed at the destination host.",
-      "stem_zh": "IPv4 分片重组在目的主机上进行。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\n路由器可能会将数据报分段，但重组仅在最终目标主机上执行。",
+      "stem_zh": "IPv4 分片重组在目的主机上进行。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "Routers may fragment a datagram, but reassembly is performed only at the final destination host.",
       "explanation_zh": "路由器可能会将数据报分段，但重组仅在最终目标主机上执行。"
@@ -30473,14 +30472,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "network",
       "stem_en": "NAT translates between private and public IP addresses.",
-      "stem_zh": "NAT 在私有和公共 IP 地址之间进行转换。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\nNAT 将私有源地址（通常是端口）重写为公共地址，并反转返回数据包的转换。",
+      "stem_zh": "NAT 在私有和公共 IP 地址之间进行转换。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "NAT rewrites private source addresses (and often ports) to a public address, and reverses the translation for returning packets.",
       "explanation_zh": "NAT 将私有源地址（通常是端口）重写为公共地址，并反转返回数据包的转换。"
@@ -30507,14 +30506,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "link",
       "stem_en": "CSMA/CD is required on a full-duplex switched Ethernet link.",
-      "stem_zh": "全双工交换以太网链路需要 CSMA/CD。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\n全双工链路具有独立的发送和接收路径并且不会发生冲突，因此不需要 CSMA/CD。",
+      "stem_zh": "全双工交换以太网链路需要 CSMA/CD。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "A full-duplex link has separate transmit and receive paths and no collisions, so CSMA/CD is not needed.",
       "explanation_zh": "全双工链路具有独立的发送和接收路径并且不会发生冲突，因此不需要 CSMA/CD。"
@@ -30541,14 +30540,14 @@ window.COURSE = {
       "wangdao": false,
       "knowledge": "application",
       "stem_en": "DNS may use TCP for zone transfers.",
-      "stem_zh": "DNS 可以使用 TCP 进行区域传输。\n<<<九月>>>\nA、正确\nB、错误\n<<<九月>>>\nDNS 使用 UDP 进行普通查询，但使用 TCP 进行区域传输和超出 UDP 大小限制的响应。",
+      "stem_zh": "DNS 可以使用 TCP 进行区域传输。",
       "options_en": [
         "True",
         "False"
       ],
       "options_zh": [
-        "",
-        ""
+        "正确",
+        "错误"
       ],
       "explanation_en": "DNS uses UDP for ordinary queries but TCP for zone transfers and for responses that exceed the UDP size limit.",
       "explanation_zh": "DNS 使用 UDP 进行普通查询，但使用 TCP 进行区域传输和超出 UDP 大小限制的响应。"
