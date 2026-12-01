@@ -7,8 +7,8 @@
   const CHAPTERS = (window.COURSE && window.COURSE.chapters) || [];
   const TAG = Object.fromEntries(KS.map(k => [k.id, k]));
   const CH = Object.fromEntries(CHAPTERS.map(c => [c.id, c]));
-  const TYPE = { single: '单选题', multiple: '多选题', fill: '填空题', judge: '判断题', big: '大题' };
-  const TYPE_SHORT = { single: '单选', multiple: '多选', fill: '填空', judge: '判断', big: '大题' };
+  const TYPE = { single: '单选题', multiple: '多选题', fill: '填空题', judge: '判断题', big: '大题', matching: '连线题' };
+  const TYPE_SHORT = { single: '单选', multiple: '多选', fill: '填空', judge: '判断', big: '大题', matching: '连线' };
   const TAG_EN = {
     ch1: 'Architecture', ch2: 'Physical Layer', ch3: 'Data Link Layer',
     ch4: 'Network Layer', ch5: 'Transport Layer', ch6: 'Application Layer',
@@ -36,8 +36,9 @@
 
   const view = document.getElementById('view');
   const toastEl = document.getElementById('toast');
-  let lang = localStorage.getItem(LANG_KEY) || 'both';
-  if (!['both', 'zh', 'en'].includes(lang)) lang = 'both';
+  let lang = localStorage.getItem(LANG_KEY) || 'en';
+  if (!['zh', 'en'].includes(lang)) lang = 'en';
+  localStorage.setItem(LANG_KEY, lang);
 
   /* ---------------- visitor profiles / storage ---------------- */
   function emptyData() {
@@ -142,12 +143,9 @@
   function biBlock(zh, en) {
     zh = (zh || '').trim();
     en = (en || '').trim();
-    if (!zh && !en) return '';
-    if (!en || zh === en) return `<div class="bi-zh">${esc(zh || en)}</div>`;
-    if (!zh) return `<div class="bi-en"><span class="bi-label">EN</span>${esc(en)}</div>`;
-    if (lang === 'zh') return `<div class="bi-zh">${esc(zh)}</div>`;
-    if (lang === 'en') return `<div class="bi-en">${esc(en)}</div>`;
-    return `<div class="bi-zh">${esc(zh)}</div><div class="bi-en"><span class="bi-label">EN</span>${esc(en)}</div>`;
+    if (!en && !zh) return '';
+    if (lang === 'en') return `<div class="bi-en">${esc(en || zh)}</div>`;
+    return `<div class="bi-zh">${esc(zh || en)}</div>`;
   }
 
   function stemHTML(q) {
@@ -163,10 +161,6 @@
     const sec = (q.tags || []).find(t => t.startsWith('sec') && TAG[t]);
     if (sec) return sec;
     return (q.tags || []).find(t => TAG[t]) || 'ch1';
-  }
-
-  function videoOf(q) {
-    return q.video || (TAG[knowledgeIdOf(q)] && TAG[knowledgeIdOf(q)].video) || '';
   }
 
   function optionText(q, i, which) {
@@ -237,15 +231,16 @@
     if (q.type === 'fill') {
       return q.answer.every((v, i) => norm(ans[i]) === norm(v));
     }
+    if (q.type === 'matching') {
+      return q.answer.every((v, i) => ans[i] === v);
+    }
     return null;
   }
 
   function optionLabel(q, i) {
     const zh = optionText(q, i, 'zh');
     const en = optionText(q, i, 'en');
-    if (lang === 'zh') return zh || en;
-    if (lang === 'en') return en || zh;
-    return zh + (en && en !== zh ? ' / ' + en : '');
+    return lang === 'en' ? (en || zh) : (zh || en);
   }
 
   function answerText(q, answer) {
@@ -260,12 +255,18 @@
     if (q.type === 'fill') {
       return ans.length ? ans.map(x => x || '—').join(' | ') : '未作答';
     }
+    if (q.type === 'matching') {
+      const lefts = lang === 'en' ? q.left_en : q.left_zh;
+      const rights = lang === 'en' ? q.right_en : q.right_zh;
+      return ans.length ? ans.map((l, i) => `${lefts[i]} → ${l || '—'}. ${rights['ABCDE'.indexOf(l)] || ''}`).join(' / ') : '未作答';
+    }
     return answer || '未作答';
   }
 
   function correctText(q) {
     if (q.type === 'big') return q.answer_zh || q.answer || '';
     if (q.type === 'fill') return q.answer.join(' | ');
+    if (q.type === 'matching') return q.answer.map((l, i) => `${i + 1}—${l}`).join('；');
     return q.answer.map(l => {
       const i = 'ABCD'.indexOf(l);
       return l + (i >= 0 ? '. ' + optionLabel(q, i) : '');
@@ -277,8 +278,10 @@
       return biBlock(q.answer_zh || q.answer || '', q.answer_en || '');
     }
     if (q.type === 'fill') return `<div class="bi-zh">${esc(q.answer.join(' | '))}</div>`;
-    return `<div class="bi-zh">${esc(q.answer.map(l => l + '. ' + optionText(q, 'ABCD'.indexOf(l), lang === 'en' ? 'en' : 'zh')).join(' / '))}</div>` +
-      (lang === 'both' ? `<div class="bi-en"><span class="bi-label">EN</span>${esc(q.answer.map(l => l + '. ' + optionText(q, 'ABCD'.indexOf(l), 'en')).join(' / '))}</div>` : '');
+    if (q.type === 'matching') {
+      return `<div class="bi-zh">${q.answer.map((l, i) => `${i + 1}—${l}`).join('；')}</div>`;
+    }
+    return `<div class="bi-zh">${esc(q.answer.map(l => l + '. ' + optionLabel(q, 'ABCD'.indexOf(l))).join(' / '))}</div>`;
   }
 
   function toast(msg) {
@@ -502,7 +505,6 @@
         <h3>${esc(k.name)}</h3>
         <div class="en">${esc(TAG_EN[currentKnowledge] || k.id)}</div>
       </div>
-      ${k.video ? `<a class="k-video" href="${k.video}" target="_blank" rel="noopener">▶ 王道 B 站视频讲解</a>` : ''}
       <div class="k-section-label">中文讲解 · Chinese</div>
       <div class="k-text">${esc(k.zh || '暂无中文讲解。')}</div>
       <div class="k-section-label">English Explanation</div>
@@ -513,11 +515,18 @@
       </div>`;
   }
 
+  function updateLangButton() {
+    const btn = document.getElementById('langToggle');
+    if (!btn) return;
+    btn.querySelector('.en').classList.toggle('active', lang === 'en');
+    btn.querySelector('.cn').classList.toggle('active', lang === 'zh');
+  }
+
   function setLang(next) {
-    if (!['both', 'zh', 'en'].includes(next)) return;
+    if (!['zh', 'en'].includes(next)) return;
     lang = next;
     localStorage.setItem(LANG_KEY, next);
-    document.querySelectorAll('#langSwitch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    updateLangButton();
     if (document.getElementById('knowledgeModal').classList.contains('open')) renderKnowledgeBody();
     if (session) renderSession();
     else if (exam) { if (exam.submitted) renderResult(); else renderExam(); }
@@ -658,6 +667,7 @@
           ['multiple', '多选题', '多知识点组合'],
           ['fill', '填空题', '术语与数值'],
           ['judge', '判断题', '易错概念'],
+          ['matching', '连线题', '概念与层次对应'],
           ['big', '大题', '计算与综合分析']
         ].map(([t, name, desc]) => {
           const list = QS.filter(q => q.type === t);
@@ -734,18 +744,19 @@
   }
 
   function renderExamIntro() {
-    return `<div class="page-top"><div><div class="eyebrow">RANDOM FINAL</div><h1 class="page-title">随机期末练习</h1><div class="page-sub">从题库随机抽 22 题，覆盖选择、填空、判断与大题，限时 60 分钟。</div></div></div>
+    return `<div class="page-top"><div><div class="eyebrow">RANDOM FINAL</div><h1 class="page-title">随机期末练习</h1><div class="page-sub">从题库随机抽 22 题，覆盖选择、填空、判断、连线与大题，限时 60 分钟。</div></div></div>
       <div class="exam-intro">
         <div class="card" style="padding:28px 30px">
           <div class="q-id">PAPER STRUCTURE</div>
           <h2 style="font-size:24px;margin:6px 0 8px">一份缩小版的期末卷</h2>
-          <p class="muted" style="font-size:13px;line-height:1.7">题量约为完整期末卷（44 题）的一半。客观题自动判分，大题提交后对照参考答案自评。</p>
+          <p class="muted" style="font-size:13px;line-height:1.7">题量约为完整期末卷（44 题）的一半。含 1 道连线题；大题均为 5 个填空或 5 个分问题。</p>
           <div class="exam-structure">
             <div>单选题</div><b>8 题</b>
             <div>多选题</div><b>4 题</b>
             <div>填空题</div><b>4 题</b>
             <div>判断题</div><b>2 题</b>
-            <div>大题</div><b>4 题</b>
+            <div>连线题</div><b>1 题</b>
+            <div>大题</div><b>3 题</b>
             <div style="border-top:1px solid #e2e8f0;padding-top:9px">合计</div><b style="border-top:1px solid #e2e8f0;padding-top:9px">22 题 · 60 分钟</b>
           </div>
           <div class="rules">
@@ -800,6 +811,7 @@
       <div class="question-card">
         ${questionHead(q)}
         <div class="q-stem">${stemHTML(q)}</div>
+        ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
         ${answerInputs(q, ans, session.checked)}
         ${session.checked ? feedbackPanel(q, ans, session.correct) : ''}
         ${q.type === 'big' && session.showModel && !session.checked ? modelPanel(q) : ''}
@@ -820,12 +832,14 @@
 
   function questionHead(q) {
     const kid = knowledgeIdOf(q);
-    const vid = videoOf(q);
     return `<div class="q-top"><div class="q-left"><span class="q-id">${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
       <div class="q-tags">${tagChips(q.tags)}
         <button class="mini-link" data-action="open-knowledge" data-k="${kid}">📖 知识点讲解</button>
-        ${vid ? `<a class="mini-link" href="${vid}" target="_blank" rel="noopener">▶ B站视频</a>` : ''}
       </div>`;
+  }
+
+  function subQ(s) {
+    return lang === 'en' ? (s.q_en || s.q || '') : (s.q_zh || s.q || '');
   }
 
   function answerInputs(q, ans, checked) {
@@ -842,12 +856,22 @@
         const cls = ['option', sel ? 'selected' : '', ok ? 'correct' : '', bad ? 'wrong' : '', checked ? 'disabled' : ''].filter(Boolean).join(' ');
         const zh = optionText(q, i, 'zh') || opt;
         const en = optionText(q, i, 'en');
-        const text = en && en !== zh ? biBlock(zh, en) : biBlock(zh, '');
+        const text = lang === 'en' ? biBlock('', en || zh) : biBlock(zh, '');
         return `<button class="${cls}" data-action="pick" data-opt="${l}" ${checked ? 'disabled' : ''}><span class="letter">${l}</span><span class="text">${text}</span></button>`;
       }).join('')}</div>`;
     }
+    if (q.type === 'matching') {
+      const lefts = lang === 'en' ? q.left_en : q.left_zh;
+      const rights = lang === 'en' ? q.right_en : q.right_zh;
+      const legend = rights.map((r, j) => `${'ABCDE'[j]}. ${r}`).join('　');
+      return `<div class="hint" style="margin-top:12px">${esc(legend)}</div>
+        <div class="match-list">${lefts.map((left, i) => `<div class="match-row"><div class="left">${esc(left)}</div><select data-match="${i}" ${checked ? 'disabled' : ''}><option value="">— select —</option>${rights.map((r, j) => { const l = 'ABCDE'[j]; return `<option value="${l}" ${ans[i] === l ? 'selected' : ''}>${l}. ${esc(r)}</option>`; }).join('')}</select></div>`).join('')}</div>`;
+    }
     if (q.type === 'fill') {
       return `<div class="mt-18">${q.answer.map((_, i) => `<div class="fill-row"><label>Blank ${i + 1}</label><input class="fill-input" data-fill="${i}" value="${esc(ans[i] || '')}" placeholder="输入答案" ${checked ? 'disabled' : ''}></div>`).join('')}</div>`;
+    }
+    if (q.subs && q.subs.length) {
+      return `<div class="big-subs">${q.subs.map((s, i) => `<div class="big-sub"><div class="label">${esc(subQ(s))}</div><input data-bigsub="${i}" value="${esc(ans[i] || '')}" placeholder="Answer" ${checked ? 'disabled' : ''}></div>`).join('')}</div>`;
     }
     return `<textarea class="big-input" data-bigtext="1" placeholder="写下你的计算过程或关键步骤……" ${checked ? 'disabled' : ''}>${esc(ans[0] || '')}</textarea>`;
   }
@@ -857,14 +881,14 @@
       <div class="ans-title">${correct ? '✓ Correct' : '✕ Not quite'}</div>
       <div class="ans-main">正确答案：${correctHTML(q)}</div>
       ${!correct ? `<div class="ans-expl">你的作答：${esc(answerText(q, ans))}</div>` : ''}
-      ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
+      ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
       <div class="ans-expl"><b>解析：</b>${explainHTML(q)}</div>
     </div>`;
   }
 
   function modelPanel(q) {
     return `<div class="answer-panel"><div class="ans-title">参考答案</div><div class="ans-main">${correctHTML(q)}</div>
-      <div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>
+      <div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>
       <div class="ans-expl"><b>解析：</b>${explainHTML(q)}</div>
     </div>`;
   }
@@ -874,6 +898,7 @@
     const ans = session.answers[q.id] || [];
     if (q.type === 'fill' && q.answer.some((_, i) => !norm(ans[i]))) { toast('请先填完所有空'); return; }
     if ((q.type === 'single' || q.type === 'multiple' || q.type === 'judge') && !ans.length) { toast('请先选择一个答案'); return; }
+    if (q.type === 'matching' && (ans.length < q.left_en.length || ans.some(v => !v))) { toast('请完成所有连线'); return; }
     const ok = isCorrect(q, ans);
     session.correct = ok;
     session.checked = true;
@@ -933,7 +958,8 @@
       ...pick('multiple', 4),
       ...pick('fill', 4),
       ...pick('judge', 2),
-      ...pick('big', 4)
+      ...pick('matching', 1),
+      ...pick('big', 3)
     ];
     return { list, idx: 0, answers: {}, results: {}, submitted: false, left: 3600, timer: null, started: Date.now() };
   }
@@ -987,7 +1013,7 @@
       <div class="palette">
         ${exam.list.map((x, i) => {
           const a = exam.answers[x.id];
-          const has = x.type === 'big' ? (a && String(a[0] || '').trim()) : (a && a.length);
+          const has = x.type === 'big' ? (a && a.some(v => String(v || '').trim())) : (a && a.length);
           return `<button class="pal ${i === exam.idx ? 'current' : ''} ${has ? 'answered' : ''}" data-action="exam-jump" data-index="${i}">${i + 1}</button>`;
         }).join('')}
       </div>
@@ -995,9 +1021,9 @@
         <div class="q-top"><div class="q-left"><span class="q-id">Q${exam.idx + 1}</span>${typeBadge(q)}<span class="q-source">${esc(q.source || '')}</span></div><span class="q-source">${chapterName(q.chapter)}</span></div>
         <div class="q-tags">${tagChips(q.tags)}
           <button class="mini-link" data-action="open-knowledge" data-k="${knowledgeIdOf(q)}">📖 知识点讲解</button>
-          ${videoOf(q) ? `<a class="mini-link" href="${videoOf(q)}" target="_blank" rel="noopener">▶ B站视频</a>` : ''}
         </div>
         <div class="q-stem">${stemHTML(q)}</div>
+        ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
         ${answerInputs(q, ans, false)}
         <div class="q-actions">
           <div style="display:flex;gap:8px">
@@ -1014,7 +1040,7 @@
     if (!auto) {
       const answered = exam.list.filter(x => {
         const a = exam.answers[x.id];
-        return x.type === 'big' ? (a && String(a[0] || '').trim()) : (a && a.length);
+        return x.type === 'big' ? (a && a.some(v => String(v || '').trim())) : (a && a.length);
       }).length;
       if (!confirm(`确定交卷吗？已作答 ${answered} / ${exam.list.length} 题。`)) return;
     }
@@ -1082,9 +1108,10 @@
     return `<div class="review-item">
       <div class="review-top"><span class="q-id">Q${i + 1} · ${q.id}</span>${typeBadge(q)}${q.wangdao ? '<span class="type-badge wangdao">王道</span>' : ''}${verdict}</div>
       <div class="review-stem">${stemHTML(q)}</div>
-      <div class="review-answer"><b>你的作答：</b>${esc(q.type === 'big' ? (ans[0] || '未作答') : answerText(q, ans))}</div>
+      ${q.image ? `<img class="q-figure" src="${q.image}" alt="question figure">` : ''}
+      <div class="review-answer"><b>你的作答：</b>${esc(q.type === 'big' ? (ans || []).map((v, i) => `${i + 1}. ${v || '—'}`).join(' / ') : answerText(q, ans))}</div>
       <div class="review-answer"><b>参考答案：</b>${correctHTML(q)}</div>
-      ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(s.q)}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
+      ${q.type === 'big' ? `<div class="sub-list">${(q.subs || []).map(s => `<div class="sub-item"><b>${esc(subQ(s))}</b> ${esc(s.a)}</div>`).join('')}</div>` : ''}
       <div class="review-answer"><b>解析：</b>${explainHTML(q)}</div>
       ${bigBtns}
     </div>`;
@@ -1213,6 +1240,30 @@
 
   function handleInput(e) {
     const t = e.target;
+    if (t.matches('[data-bigtext]')) {
+      if (!session) return;
+      const q = session.list[session.idx];
+      session.answers[q.id] = [t.value];
+      return;
+    }
+    if (t.matches('[data-bigsub]')) {
+      if (!session) return;
+      const q = session.list[session.idx];
+      const idx = Number(t.dataset.bigsub);
+      const cur = arr(session.answers[q.id]);
+      cur[idx] = t.value;
+      session.answers[q.id] = cur;
+      return;
+    }
+    if (t.matches('[data-exam-bigsub]')) {
+      if (!exam) return;
+      const q = exam.list[exam.idx];
+      const idx = Number(t.dataset.examBigsub);
+      const cur = arr(exam.answers[q.id]);
+      cur[idx] = t.value;
+      exam.answers[q.id] = cur;
+      return;
+    }
     if (t.matches('[data-fill]')) {
       if (!session) return;
       const q = session.list[session.idx];
@@ -1220,12 +1271,6 @@
       const cur = arr(session.answers[q.id]);
       cur[idx] = t.value;
       session.answers[q.id] = cur;
-      return;
-    }
-    if (t.matches('[data-bigtext]')) {
-      if (!session) return;
-      const q = session.list[session.idx];
-      session.answers[q.id] = [t.value];
       return;
     }
     if (t.matches('[data-exam-fill]')) {
@@ -1244,7 +1289,26 @@
     }
   }
 
-  /* override inputs for exam mode: answerInputs uses session attributes, so patch after render */
+  function handleChange(e) {
+    const t = e.target;
+    if (t.matches('[data-match]')) {
+      if (!session) return;
+      const q = session.list[session.idx];
+      const idx = Number(t.dataset.match);
+      const cur = arr(session.answers[q.id]);
+      cur[idx] = t.value;
+      session.answers[q.id] = cur;
+      return;
+    }
+    if (t.matches('[data-exam-match]')) {
+      if (!exam) return;
+      const q = exam.list[exam.idx];
+      const idx = Number(t.dataset.examMatch);
+      const cur = arr(exam.answers[q.id]);
+      cur[idx] = t.value;
+      exam.answers[q.id] = cur;
+    }
+  }
   const origRenderExam = renderExam;
   renderExam = function () {
     origRenderExam();
@@ -1264,6 +1328,20 @@
         ta.removeAttribute('data-bigtext');
         ta.value = (exam.answers[q.id] || [])[0] || '';
       }
+      view.querySelectorAll('[data-bigsub]').forEach(inp => {
+        const i = Number(inp.dataset.bigsub);
+        inp.setAttribute('data-exam-bigsub', i);
+        inp.removeAttribute('data-bigsub');
+        inp.value = (exam.answers[q.id] || [])[i] || '';
+      });
+    }
+    if (q.type === 'matching') {
+      view.querySelectorAll('[data-match]').forEach(sel => {
+        const i = Number(sel.dataset.match);
+        sel.setAttribute('data-exam-match', i);
+        sel.removeAttribute('data-match');
+        sel.value = (exam.answers[q.id] || [])[i] || '';
+      });
     }
   };
 
@@ -1273,10 +1351,8 @@
   });
   document.getElementById('profileBtn').addEventListener('click', openProfile);
   document.getElementById('openProfile').addEventListener('click', openProfile);
-  document.getElementById('langSwitch').addEventListener('click', e => {
-    const b = e.target.closest('[data-lang]');
-    if (b) setLang(b.dataset.lang);
-  });
+  document.getElementById('langToggle').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
+  updateLangButton();
   const knowledgeModal = document.getElementById('knowledgeModal');
   knowledgeModal.addEventListener('click', e => {
     if (e.target === knowledgeModal) { closeKnowledge(); return; }
@@ -1290,7 +1366,6 @@
       startPractice(list, (TAG[id] ? TAG[id].name : id) + ' · 知识点专项', 'tag');
     }
   });
-  document.querySelectorAll('#langSwitch button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
   const profileModal = document.getElementById('profileModal');
   profileModal.addEventListener('click', e => {
     if (e.target === profileModal) { closeProfile(); return; }
@@ -1307,6 +1382,7 @@
   });
   view.addEventListener('click', handleClick);
   view.addEventListener('input', handleInput);
+  view.addEventListener('change', handleChange);
   updateSidebar();
   render();
 
