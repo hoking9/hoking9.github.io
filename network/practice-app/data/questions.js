@@ -24500,7 +24500,8 @@ window.COURSE = {
         "The IP of gaia.cs.umass.edu is 193.55.113.142"
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
+      "image": "assets/figures/c1-27.png"
     },
     {
       "id": "BK-0006",
@@ -25052,7 +25053,8 @@ window.COURSE = {
         "end-end delay = L/R (only valid for single hop)"
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
+      "image": "assets/figures/c1-117.png"
     },
     {
       "id": "BK-0020",
@@ -27787,7 +27789,8 @@ window.COURSE = {
         "Entire packet must arrive at router before it can be transmitted on next link"
       ],
       "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
+      "image": "assets/figures/exam-q2.png"
     },
     {
       "id": "BK-0089",
@@ -28219,7 +28222,8 @@ window.COURSE = {
         "Rs."
       ],
       "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
+      "image": "assets/figures/exam-q14.png"
     },
     {
       "id": "BK-0100",
@@ -29711,7 +29715,8 @@ window.COURSE = {
         "Input ports"
       ],
       "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
+      "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4.",
+      "image": "assets/figures/router-architecture.png"
     },
     {
       "id": "BK-C3-137",
@@ -31480,6 +31485,26 @@ window.COURSE = {
       "image": null,
       "source": "王道 · 综合应用题",
       "wangdao": true
+    },
+    {
+      "id": "BK-EX26",
+      "type": "fill",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem_en": "Consider the three subnets in the diagram below. What is the maximum number of hosts/IPs in the 223.1.3/29 network?",
+      "stem_zh": "如下图所示，有三个子网。223.1.3/29 网络中最多有多少个 IP 地址？",
+      "answer": [
+        "8"
+      ],
+      "explanation_en": "A /29 prefix leaves 3 host bits, giving 2^3 = 8 addresses (including network and broadcast).",
+      "explanation_zh": "/29 前缀留下 3 位主机位，共 2^3 = 8 个地址（包含网络地址和广播地址）。",
+      "image": "assets/figures/exam-q26.png",
+      "source": "期末模拟题 · Q26",
+      "wangdao": false
     }
   ]
 };
