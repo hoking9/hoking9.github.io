@@ -24579,7 +24579,8 @@ window.COURSE = {
         "d_trans = L/R (where L: packet length in bits; R: link bandwidth in bps) — marked as wrong per exam key"
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
+      "image": "assets/figures/c1-40.png"
     },
     {
       "id": "BK-0008",
@@ -24618,7 +24619,8 @@ window.COURSE = {
         "Packet switches are routers and switches that forward packets"
       ],
       "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
+      "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
+      "image": "assets/figures/c1-47.png"
     },
     {
       "id": "BK-0009",
@@ -25742,34 +25744,35 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "网桥（Bridge） Which one is a Bridge in computer networks?（哪一个图标/设备是网桥）",
       "options": [
-        "",
-        "",
-        "",
-        ""
+        "Router",
+        "Bridge",
+        "Switch",
+        "Internet"
       ],
       "answer": [
-        "A"
+        "B"
       ],
       "explanation": "答案与解析见题库原始文档：Layer4+5。",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "switching",
       "stem_zh": "网桥（Bridge） Which one is a Bridge in computer networks?（哪一个图标/设备是网桥）",
-      "stem_en": "Bridge Which one is a Bridge in computer networks? (Which icon/device is a bridge)",
+      "stem_en": "Which one is a bridge in computer networks?",
       "options_zh": [
-        "",
-        "",
-        "",
-        ""
+        "路由器",
+        "网桥",
+        "交换机",
+        "Internet"
       ],
       "options_en": [
-        "",
-        "",
-        "",
-        ""
+        "Router",
+        "Bridge",
+        "Switch",
+        "Internet"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "网桥是数据链路层设备，用于在局域网段之间转发帧；选项 B 是网桥图标。",
+      "explanation_en": "A bridge is a data-link-layer device that forwards frames between LAN segments; B shows the bridge icon.",
+      "image": "assets/figures/c1-bridge.png"
     },
     {
       "id": "BK-0038",
