@@ -597,3 +597,7 @@ h1.page-title { font-size: 30px; letter-spacing: -.5px; }
 .help-card p { font-size: 12.5px; line-height: 1.75; color: #475569; margin: 6px 0; }
 .help-card code { background: #f1f5f9; border-radius: 4px; padding: 1px 5px; font-size: 11px; }
 @media (max-width: 760px) { .help-grid { grid-template-columns: 1fr; } }
+.sealed-note { text-align: center; padding: 26px 18px 10px; }
+.sealed-icon { font-size: 36px; margin-bottom: 6px; }
+.sealed-note h3 { font-size: 21px; margin-bottom: 8px; }
+.sealed-note p { font-size: 13px; line-height: 1.7; color: #64748b; margin: 0 0 18px; }

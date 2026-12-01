@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NETFUN LAB · 计算机网络刷题台</title>
-  <link rel="stylesheet" href="assets/style.css?v=20261201v">
+  <link rel="stylesheet" href="assets/style.css?v=20261201w">
 </head>
 <body>
   <div class="app">
@@ -87,6 +87,13 @@
   <div class="modal" id="feedbackModal" aria-hidden="true">
     <div class="modal-card feedback-card">
       <button class="modal-x" data-faction="close" aria-label="关闭">×</button>
+      <div id="fbSealed" class="sealed-note">
+        <div class="sealed-icon">🚧</div>
+        <h3>敬请期待</h3>
+        <p>本模块还在开发中，请直接联系作者。</p>
+        <button class="btn btn-primary btn-sm" data-faction="close">知道了</button>
+      </div>
+      <div id="fbForm" hidden>
       <div class="k-head"><h3>反馈</h3><div class="en">Feedback · GitHub Issue</div></div>
       <div class="feedback-field">
         <label for="fbType">反馈类型</label>
@@ -111,15 +118,17 @@
         <button class="btn btn-outline btn-sm" data-faction="copy">复制反馈内容</button>
         <button class="btn btn-outline btn-sm" data-faction="close">取消</button>
       </div>
+      </div>
     </div>
   </div>
 
   <div class="toast" id="toast"></div>
 
-  <script src="data/questions.js?v=20261201v"></script>
-  <script src="assets/app.js?v=20261201v"></script>
+  <script src="data/questions.js?v=20261201w"></script>
+  <script src="assets/app.js?v=20261201w"></script>
 </body>
 </html>
+
 
 
 

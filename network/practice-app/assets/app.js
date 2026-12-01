@@ -152,12 +152,12 @@
   function openFeedback(imageId, type) {
     const modal = document.getElementById('feedbackModal');
     if (!modal) return;
-    document.getElementById('fbType').value = type || (imageId ? '图片问题' : '功能问题');
-    document.getElementById('fbImageId').value = imageId || '';
-    document.getElementById('fbReason').value = '';
+    const sealed = document.getElementById('fbSealed');
+    const form = document.getElementById('fbForm');
+    if (sealed) sealed.hidden = false;
+    if (form) form.hidden = true;
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
-    setTimeout(() => document.getElementById('fbReason').focus(), 50);
   }
 
   function closeFeedback() {
@@ -657,8 +657,8 @@
         <div class="card help-card">
           <div class="q-id">IMAGES</div><h3>4. 图片 ID 与反馈</h3>
           <p>每张配图下方都有一个 ID，例如 <code>FIG-WD53-56</code>。</p>
-          <p>点“反馈此图”会打开反馈表单，图片 ID 自动填入；填写原因后提交到 GitHub Issue。</p>
-          <p>顶部“反馈”按钮还可以反馈题目错误、功能建议或其他问题。</p>
+          <p>反馈功能目前暂停开发，点击“反馈”或“反馈此图”会显示提示；如需反馈请直接联系作者。</p>
+          <p>保留图片 ID 是为了后续反馈功能开放后能准确定位。</p>
         </div>
         <div class="card help-card">
           <div class="q-id">RECORDS</div><h3>5. 答题记录</h3>
@@ -676,7 +676,7 @@
       <div class="card help-card" style="margin-top:14px">
         <div class="q-id">FAQ</div><h3>常见问题</h3>
         <p><b>为什么刷新后记录没了？</b>记录只存在当前浏览器，清理浏览器数据会删除，建议先导出 JSON。</p>
-        <p><b>反馈提交后为什么还没出现在仓库？</b>提交按钮会打开预填好的 GitHub Issue，需要登录 GitHub 并点击 Create issue。</p>
+        <p><b>反馈功能什么时候开放？</b>目前暂停开发；点击反馈按钮会显示“敬请期待”，请直接联系作者。</p>
         <p><b>可以离线使用吗？</b>可以，直接打开 index.html 即可；GitHub Pages 只是托管方式。</p>
       </div>`;
   }
