@@ -31291,7 +31291,6 @@ window.COURSE = {
       "answer_zh": "1—124.78.3.2；2—180.14.15.2；3—64；4—N；5—0",
       "explanation_en": "Total length 0x0054=84 B, header 20 B, so data = 64 B. The flags show DF=1, MF=0, so it is not fragmented; offset = 0.",
       "explanation_zh": "总长度 0x0054=84B，首部 20B，数据 64B。标志位 DF=1、MF=0，未分片，片偏移为 0。",
-      "image": "assets/figures/wdb-WDB42-10.png",
       "source": "王道 · 综合应用题",
       "wangdao": true
     },
