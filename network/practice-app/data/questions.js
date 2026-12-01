@@ -31573,6 +31573,531 @@ window.COURSE = {
       "source": "C3+C4 · Q18",
       "wangdao": false,
       "imageId": "FIG-BK-C3-18J"
+    },
+    {
+      "id": "QZ2-F1",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "performance"
+      ],
+      "difficulty": 2,
+      "stem_en": "____ is a technique where several users share the medium simultaneously with little or no interference. (OWO)",
+      "stem_zh": "（ ）是一种让多个用户同时使用同一介质而互不干扰或干扰很小的技术。（OWO）",
+      "answer": [
+        "Multiplexing"
+      ],
+      "explanation_en": "Sharing a medium among multiple users is multiplexing.",
+      "explanation_zh": "多用户共享同一介质的技术是多路复用。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "QZ2-F2",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "architecture"
+      ],
+      "difficulty": 2,
+      "stem_en": "In April ____, a 64 K international leased line connected the CAS Computer Network Information Center to the Internet, making China the 77th member. (ONO)",
+      "stem_zh": "（ ）年4月20日，一条64K国际专线从中国科学院计算机网络信息中心接入互联网，中国成为国际互联网的第77个成员。（ONO）",
+      "answer": [
+        "1994"
+      ],
+      "explanation_en": "China's first full Internet connection was in 1994.",
+      "explanation_zh": "中国首次全功能接入互联网是在 1994 年。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "QZ2-F3",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "performance"
+      ],
+      "difficulty": 2,
+      "stem_en": "5 connections fairly share a backbone bottleneck link R. The per-connection end-to-end throughput is min(Rs, Rc, ____).",
+      "stem_zh": "5 条连接公平共享骨干瓶颈链路 R，每条连接的端到端吞吐量为 min(Rs, Rc, ____)。",
+      "answer": [
+        "R/5"
+      ],
+      "explanation_en": "The shared bottleneck R is divided equally among 5 connections.",
+      "explanation_zh": "共享瓶颈链路 R 被 5 条连接均分。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "QZ2-F4",
+      "type": "fill",
+      "chapter": "ch6",
+      "tags": [
+        "dns",
+        "application"
+      ],
+      "difficulty": 2,
+      "stem_en": "In China, the organization performing the function of the national Internet information center is ____. (OWO)",
+      "stem_zh": "在中国，行使国家互联网络信息中心职能的机构是（ ）。（OWO）",
+      "answer": [
+        "CNNIC"
+      ],
+      "explanation_en": "CNNIC is China Internet Network Information Center.",
+      "explanation_zh": "CNNIC 是中国互联网络信息中心。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "QZ2-T5",
+      "type": "judge",
+      "chapter": "ch6",
+      "tags": [
+        "http",
+        "application"
+      ],
+      "difficulty": 2,
+      "stem_en": "The web page consists of the base HTML file which includes several referenced objects.",
+      "stem_zh": "网页由基础 HTML 文件以及若干被引用对象组成。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation_en": "A page can reference images, scripts, and other objects.",
+      "explanation_zh": "网页可以引用图片、脚本等对象。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "QZ2-T6",
+      "type": "judge",
+      "chapter": "ch6",
+      "tags": [
+        "http",
+        "application"
+      ],
+      "difficulty": 2,
+      "stem_en": "In non-persistent HTTP, response time is RTT + Tx(html) + RTT + Tx(object1) + RTT + Tx(object2) + ...",
+      "stem_zh": "在非持久 HTTP 中，响应时间为 RTT+Tx(HTML)+RTT+Tx(对象1)+RTT+Tx(对象2)+…",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation_en": "Non-persistent HTTP needs a new TCP handshake for each object, so each object costs an extra RTT.",
+      "explanation_zh": "非持久 HTTP 每个对象都要新建 TCP 连接，因此每个对象还要多一个 RTT。",
+      "source": "QZ2 测验",
+      "wangdao": false
+    },
+    {
+      "id": "DCP-01",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "routing",
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "A router has the forwarding table shown in the figure. Give the output interface for each destination address.",
+      "stem_zh": "路由器转发表如下图所示。写出每个目的地址对应的转发接口。",
+      "subs": [
+        {
+          "q_en": "1. 130.125.31.115 → interface",
+          "q_zh": "1. 130.125.31.115 → 接口",
+          "a": "1"
+        },
+        {
+          "q_en": "2. 201.23.24.1 → interface",
+          "q_zh": "2. 201.23.24.1 → 接口",
+          "a": "4"
+        },
+        {
+          "q_en": "3. 100.23.24.29 → interface",
+          "q_zh": "3. 100.23.24.29 → 接口",
+          "a": "0"
+        },
+        {
+          "q_en": "4. 130.125.34.125 → interface",
+          "q_zh": "4. 130.125.34.125 → 接口",
+          "a": "2"
+        }
+      ],
+      "answer": "1—1；2—4；3—0；4—2",
+      "answer_en": "1—1；2—4；3—0；4—2",
+      "answer_zh": "1—1；2—4；3—0；4—2",
+      "explanation_en": "Use longest-prefix match against the table; otherwise use interface 4.",
+      "explanation_zh": "按最长前缀匹配查表；没有匹配时使用默认接口 4。",
+      "image": "assets/figures/data-plane-2.png",
+      "source": "Data Control Plane · Q1",
+      "wangdao": false,
+      "imageId": "FIG-DCP-01"
+    },
+    {
+      "id": "DCP-02",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "fragmentation"
+      ],
+      "difficulty": 3,
+      "stem_en": "A host sends an IPv4 datagram with a 2900-byte payload. MTU=820 B, IPv4 header=20 B, no options. Write one number per blank.",
+      "stem_zh": "主机发送 IPv4 数据报，载荷 2900B；MTU=820B，IPv4 首部 20B，无选项。每空填一个数字。",
+      "subs": [
+        {
+          "q_en": "1. Max payload of a non-last fragment (B)",
+          "q_zh": "1. 非最后一片的最大数据长度（B）",
+          "a": "800"
+        },
+        {
+          "q_en": "2. Total number of fragments",
+          "q_zh": "2. 分片总数",
+          "a": "4"
+        },
+        {
+          "q_en": "3. Fragment offset of the 3rd fragment",
+          "q_zh": "3. 第 3 片的片偏移",
+          "a": "200"
+        },
+        {
+          "q_en": "4. MF flag of the last fragment",
+          "q_zh": "4. 最后一片的 MF 标志",
+          "a": "0"
+        },
+        {
+          "q_en": "5. Payload size of the last fragment (B)",
+          "q_zh": "5. 最后一片的数据长度（B）",
+          "a": "500"
+        }
+      ],
+      "answer": "1—800；2—4；3—200；4—0；5—500",
+      "answer_en": "1—800；2—4；3—200；4—0；5—500",
+      "answer_zh": "1—800；2—4；3—200；4—0；5—500",
+      "explanation_en": "Each non-last fragment carries 800 B (820−20, multiple of 8). 2900=800×3+500, so 4 fragments; third offset is 800×2/8=200; last MF=0 and payload 500.",
+      "explanation_zh": "每片最大数据 820−20=800B（8 的倍数）。2900=800×3+500，共 4 片；第 3 片偏移 800×2/8=200；最后一片 MF=0、数据 500B。",
+      "image": null,
+      "source": "Data Control Plane · Q2",
+      "wangdao": false
+    },
+    {
+      "id": "DCP-03",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "A host has IPv4 address 192.168.10.70/26. Answer the questions.",
+      "stem_zh": "主机 IPv4 地址为 192.168.10.70/26，回答下列问题。",
+      "subs": [
+        {
+          "q_en": "1. Traditional class (A/B/C/D/E)",
+          "q_zh": "1. 传统分类（A/B/C/D/E）",
+          "a": "C"
+        },
+        {
+          "q_en": "2. Subnet mask in dotted decimal",
+          "q_zh": "2. 点分十进制子网掩码",
+          "a": "255.255.255.192"
+        },
+        {
+          "q_en": "3. Network address",
+          "q_zh": "3. 网络地址",
+          "a": "192.168.10.64"
+        },
+        {
+          "q_en": "4. Broadcast address",
+          "q_zh": "4. 广播地址",
+          "a": "192.168.10.127"
+        },
+        {
+          "q_en": "5. Number of usable hosts",
+          "q_zh": "5. 可用主机地址数",
+          "a": "62"
+        }
+      ],
+      "answer": "1—C；2—255.255.255.192；3—192.168.10.64；4—192.168.10.127；5—62",
+      "answer_en": "1—C；2—255.255.255.192；3—192.168.10.64；4—192.168.10.127；5—62",
+      "answer_zh": "1—C；2—255.255.255.192；3—192.168.10.64；4—192.168.10.127；5—62",
+      "explanation_en": "/26 mask is 255.255.255.192; 70 & 192 = 64, so network 192.168.10.64, broadcast .127, usable 2^6−2=62.",
+      "explanation_zh": "/26 掩码为 255.255.255.192；70 & 192 = 64，网络地址 192.168.10.64，广播地址 .127，可用主机 2^6−2=62。",
+      "image": null,
+      "source": "Data Control Plane · Q3",
+      "wangdao": false
+    },
+    {
+      "id": "DCP-05",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "routing",
+        "ip-addressing"
+      ],
+      "difficulty": 3,
+      "stem_en": "A router has a forwarding table. For each destination, write the output interface number.",
+      "stem_zh": "路由器有转发表，写出每个目的地址对应的输出接口号。",
+      "subs": [
+        {
+          "q_en": "1. 10.1.2.4 → interface",
+          "q_zh": "1. 10.1.2.4 → 接口",
+          "a": "3"
+        },
+        {
+          "q_en": "2. 10.1.9.2 → interface",
+          "q_zh": "2. 10.1.9.2 → 接口",
+          "a": "2"
+        },
+        {
+          "q_en": "3. 10.9.8.7 → interface",
+          "q_zh": "3. 10.9.8.7 → 接口",
+          "a": "1"
+        },
+        {
+          "q_en": "4. 192.168.1.8 → interface",
+          "q_zh": "4. 192.168.1.8 → 接口",
+          "a": "4"
+        },
+        {
+          "q_en": "5. 8.8.8.8 → interface",
+          "q_zh": "5. 8.8.8.8 → 接口",
+          "a": "5"
+        }
+      ],
+      "answer": "1—3；2—2；3—1；4—4；5—5",
+      "answer_en": "1—3；2—2；3—1；4—4；5—5",
+      "answer_zh": "1—3；2—2；3—1；4—4；5—5",
+      "explanation_en": "Forward using the most specific matching prefix; use the default when no prefix matches.",
+      "explanation_zh": "按最长前缀匹配转发；没有匹配时走默认路由。",
+      "image": null,
+      "source": "Data Control Plane · Q5",
+      "wangdao": false
+    },
+    {
+      "id": "DCP-06",
+      "type": "big",
+      "chapter": "ch4",
+      "tags": [
+        "routing"
+      ],
+      "difficulty": 3,
+      "stem_en": "Use Dijkstra from node u to z. Answer with D(*)p(*) or inf (e.g., 3u, 4x, 5v, inf).",
+      "stem_zh": "以 u 为源运行 Dijkstra 到 z，用 D(*)p(*) 或 inf 回答（如 3u、4x、5v、inf）。",
+      "subs": [
+        {
+          "q_en": "1. D(t)p(t) at Step 0",
+          "q_zh": "1. Step 0 的 D(t)p(t)",
+          "a": "2u"
+        },
+        {
+          "q_en": "2. D(z)p(z) at Step 0",
+          "q_zh": "2. Step 0 的 D(z)p(z)",
+          "a": "inf"
+        },
+        {
+          "q_en": "3. D(y)p(y) at Step 1",
+          "q_zh": "3. Step 1 的 D(y)p(y)",
+          "a": "9t"
+        },
+        {
+          "q_en": "4. Number of steps",
+          "q_zh": "4. 算法步数",
+          "a": "7"
+        },
+        {
+          "q_en": "5. First node chosen after u in N*",
+          "q_zh": "5. N* 中 u 之后首先选中的节点",
+          "a": "t"
+        }
+      ],
+      "answer": "1—2u；2—inf；3—9t；4—7；5—t",
+      "answer_en": "1—2u；2—inf；3—9t；4—7；5—t",
+      "answer_zh": "1—2u；2—inf；3—9t；4—7；5—t",
+      "explanation_en": "Initialize distances to neighbors of u. At Step 0, t is reachable with cost 2 via u; z is not reachable (inf). After choosing t, y can be reached with cost 9 via t. The algorithm takes 7 steps and chooses t first.",
+      "explanation_zh": "初始化 u 的邻居距离。Step 0 时 t 经 u 代价 2，z 不可达（inf）；选择 t 后 y 经 t 代价 9。算法共 7 步，u 后首先选 t。",
+      "image": null,
+      "source": "Data Control Plane · Q6",
+      "wangdao": false
+    },
+    {
+      "id": "C3-11",
+      "type": "fill",
+      "chapter": "ch3",
+      "tags": [
+        "link"
+      ],
+      "difficulty": 2,
+      "stem_en": "Rdt2.0 adopts ACK and ____ in the channel to recover from errors.",
+      "stem_zh": "Rdt2.0 使用 ACK 和 ____ 在信道中恢复差错。",
+      "answer": [
+        "NAK"
+      ],
+      "explanation_en": "Rdt2.0 uses positive and negative acknowledgments.",
+      "explanation_zh": "Rdt2.0 使用肯定确认和否定确认。",
+      "source": "C3+C4 · Q11",
+      "wangdao": false
+    },
+    {
+      "id": "C3-12",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "performance"
+      ],
+      "difficulty": 2,
+      "stem_en": "A 1 Gbps link has 15 ms propagation delay and 9000-bit packets. The sender utilization is ____ % (two decimals).",
+      "stem_zh": "1Gbps 链路、15ms 传播时延、9000bit 分组，发送方利用率是 ____%（保留两位小数）。",
+      "answer": [
+        "0.03"
+      ],
+      "explanation_en": "Transmission delay = 9000/1e9 = 9 μs; utilization = 9μs/(9μs+15ms) ≈ 0.03%.",
+      "explanation_zh": "发送时延 9000/1e9=9μs；利用率=9μs/(9μs+15ms)≈0.03%。",
+      "source": "C3+C4 · Q12",
+      "wangdao": false
+    },
+    {
+      "id": "C3-13",
+      "type": "fill",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem_en": "What is the decimal equivalent of 11011111.00000001.00000011.00011011?",
+      "stem_zh": "二进制 11011111.00000001.00000011.00011011 的十进制形式是？",
+      "answer": [
+        "223.1.3.27"
+      ],
+      "explanation_en": "Convert each octet to decimal: 223, 1, 3, 27.",
+      "explanation_zh": "逐字节转十进制：223、1、3、27。",
+      "source": "C3+C4 · Q13",
+      "wangdao": false
+    },
+    {
+      "id": "C3-14",
+      "type": "fill",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem_en": "What is the decimal equivalent of 11011111 00000001 00000001 00000001?",
+      "stem_zh": "二进制 11011111 00000001 00000001 00000001 的十进制形式是？",
+      "answer": [
+        "223.1.1.1"
+      ],
+      "explanation_en": "223, 1, 1, 1.",
+      "explanation_zh": "逐字节转换得到 223.1.1.1。",
+      "source": "C3+C4 · Q14",
+      "wangdao": false
+    },
+    {
+      "id": "C3-15",
+      "type": "judge",
+      "chapter": "ch5",
+      "tags": [
+        "transport"
+      ],
+      "difficulty": 2,
+      "stem_en": "In connection-oriented demux, the receiver uses all four values to direct a segment to the appropriate socket.",
+      "stem_zh": "面向连接的解复用中，接收方使用四元组把报文段交给对应套接字。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation_en": "TCP demux uses source IP/port and destination IP/port.",
+      "explanation_zh": "TCP 解复用使用源/目的 IP 和端口四元组。",
+      "source": "C3+C4 · Q15",
+      "wangdao": false
+    },
+    {
+      "id": "C3-16",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem_en": "A host can get an IP address only by DHCP.",
+      "stem_zh": "主机只能通过 DHCP 获得 IP 地址。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation_en": "A host can also be configured statically or use other mechanisms.",
+      "explanation_zh": "主机也可以静态配置或使用其他机制。",
+      "source": "C3+C4 · Q16",
+      "wangdao": false
+    },
+    {
+      "id": "C3-17",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "network"
+      ],
+      "difficulty": 2,
+      "stem_en": "In checksum, all one-bit errors will be detected, but some two-bit errors can be undetected.",
+      "stem_zh": "校验和中所有 1 位错误都能检测，但某些 2 位错误可能检测不到。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation_en": "The Internet checksum detects all one-bit errors but not all two-bit errors.",
+      "explanation_zh": "Internet 校验和能检测所有 1 位错误，但不能保证所有 2 位错误。",
+      "source": "C3+C4 · Q17",
+      "wangdao": false
     }
   ]
 };
