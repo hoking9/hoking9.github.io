@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NETFUN LAB · 计算机网络刷题台</title>
-  <link rel="stylesheet" href="assets/style.css?v=20261201w">
+  <link rel="stylesheet" href="assets/style.css?v=20261201x">
 </head>
 <body>
   <div class="app">
@@ -61,6 +61,12 @@
 
     <main class="main">
       <div class="topbar">
+        <div class="bank-switch" id="bankSwitch" title="选择题库">
+          <span class="bank-label">题库</span>
+          <button data-bank="all" class="active">混合</button>
+          <button data-bank="wangdao">王道</button>
+          <button data-bank="bank">库题</button>
+        </div>
         <button class="feedback-btn" data-action="open-feedback">反馈</button>
         <button class="lang-toggle" id="langToggle" title="English / 中文">
           <span class="en">EN</span><span class="cn">CN</span>
@@ -124,10 +130,11 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="data/questions.js?v=20261201w"></script>
-  <script src="assets/app.js?v=20261201w"></script>
+  <script src="data/questions.js?v=20261201x"></script>
+  <script src="assets/app.js?v=20261201x"></script>
 </body>
 </html>
+
 
 
 

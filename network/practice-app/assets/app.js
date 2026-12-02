@@ -4,6 +4,14 @@
 
   const QS = window.QUESTIONS || [];
   const KS = window.KNOWLEDGE || [];
+  const BANK_KEY = 'netfun_bank_mode_v1';
+  let bankMode = localStorage.getItem(BANK_KEY) || 'all';
+  if (!['all', 'wangdao', 'bank'].includes(bankMode)) bankMode = 'all';
+  function pool() {
+    if (bankMode === 'wangdao') return QS.filter(q => q.wangdao);
+    if (bankMode === 'bank') return QS.filter(q => !q.wangdao);
+    return QS;
+  }
   const CHAPTERS = (window.COURSE && window.COURSE.chapters) || [];
   const TAG = Object.fromEntries(KS.map(k => [k.id, k]));
   const CH = Object.fromEntries(CHAPTERS.map(c => [c.id, c]));
@@ -125,7 +133,7 @@
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   const shuffle = a => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
-  const pick = (t, n) => shuffle(QS.filter(q => q.type === t)).slice(0, n);
+  const pick = (t, n) => shuffle(pool().filter(q => q.type === t)).slice(0, n);
   const arr = v => Array.isArray(v) ? v : (v == null || v === '' ? [] : [v]);
   const norm = s => String(s == null ? '' : s).toLowerCase()
     .replace(/\s+/g, '')
@@ -243,17 +251,20 @@
   }
 
   function stats() {
+    const list = pool();
+    const ids = new Set(list.map(q => q.id));
     let attempts = 0, correct = 0, attempted = 0;
     Object.keys(store.progress).forEach(id => {
+      if (!ids.has(id)) return;
       const p = store.progress[id];
       if (p.attempts > 0) attempted++;
       attempts += p.attempts || 0;
       correct += p.correct || 0;
     });
     return {
-      total: QS.length, attempted, attempts, correct,
+      total: list.length, attempted, attempts, correct,
       accuracy: attempts ? Math.round(correct / attempts * 100) : null,
-      wrong: Object.keys(store.wrong).filter(id => qById(id)).length
+      wrong: Object.keys(store.wrong).filter(id => ids.has(id)).length
     };
   }
 
@@ -267,7 +278,7 @@
   }
 
   function tagStats(id) {
-    const list = QS.filter(q => (q.tags || []).includes(id));
+    const list = pool().filter(q => (q.tags || []).includes(id));
     return blockStats(list);
   }
 
@@ -602,6 +613,26 @@
     else render();
   }
 
+  function setBankMode(next) {
+    if (!['all', 'wangdao', 'bank'].includes(next) || next === bankMode) return;
+    if (session || (exam && !exam.submitted)) {
+      if (!confirm('切换题库会退出当前练习，确定切换吗？')) return;
+      session = null;
+      if (exam) { if (exam.timer) clearInterval(exam.timer); exam = null; }
+    }
+    bankMode = next;
+    localStorage.setItem(BANK_KEY, bankMode);
+    updateBankButtons();
+    if (currentView === 'exam' && !exam) currentView = 'exam';
+    if (currentView === 'home' || currentView === 'blocks' || currentView === 'knowledge' || currentView === 'wrong' || currentView === 'exam') render();
+    else { currentView = 'home'; setNav('home'); render(); }
+    updateSidebar();
+  }
+
+  function updateBankButtons() {
+    document.querySelectorAll('#bankSwitch [data-bank]').forEach(b => b.classList.toggle('active', b.dataset.bank === bankMode));
+  }
+
   /* ---------------- views ---------------- */
   function render() {
     const fn = {
@@ -641,6 +672,7 @@
           <p><b>知识点</b>：按 TCP、子网、路由、DNS 等标签筛选；点卡片看讲解，点“练习”做专项。</p>
           <p><b>随机期末</b>：22 题、60 分钟，含连线题与 3 道大题，交卷后自动判分。</p>
           <p><b>错题本</b>：练习和模考中的错题会自动收集，可重做、看答案、移出。</p>
+          <p><b>题库选择</b>：顶部可切换“混合 / 王道 / 库题”；切换后分块、知识点、期末和统计都会按所选题库计算。</p>
         </div>
         <div class="card help-card">
           <div class="q-id">LANGUAGE</div><h3>2. 中英文切换</h3>
@@ -683,8 +715,9 @@
 
   function renderHome() {
     const s = stats();
-    const wdCount = QS.filter(q => q.wangdao).length;
-    const bankCount = QS.length - wdCount;
+    const list = pool();
+    const wdCount = list.filter(q => q.wangdao).length;
+    const bankCount = list.length - wdCount;
     const last = store.history[store.history.length - 1];
     const recentWrong = Object.keys(store.wrong).filter(id => qById(id))
       .sort((a, b) => (store.wrong[b].ts || 0) - (store.wrong[a].ts || 0)).slice(0, 3);
@@ -703,7 +736,7 @@
           <h2>今天，从一道<span>好题</span>开始。</h2>
           <p>题库覆盖体系结构、物理层、数据链路层、网络层、传输层与应用层。每道题都带知识点标签，练习记录自动保存在本地。</p>
           <div class="hero-actions">
-            <button class="btn btn-amber" data-action="start-exam">开始随机期末 · 22 题</button>
+            <button class="btn btn-amber" data-action="start-exam">开始随机期末 · ${Object.values(examQuota()).reduce((a,b)=>a+b,0)} 题</button>
             <button class="btn btn-ghost" data-action="go" data-view="blocks">进入分块练习</button>
           </div>
         </div>
@@ -740,8 +773,8 @@
         </div>
         <div class="card chapter-card" data-action="start-type" data-type="big">
           <div class="num">BIG</div><h4>大题专项</h4><div class="en">Delay, subnetting, fragmentation, TCP</div>
-          <div class="chapter-meta"><span>${QS.filter(q => q.type === 'big').length} 题</span><span>按参考答案自评</span></div>
-          <div class="progress"><i style="width:${pct(blockStats(QS.filter(q => q.type === 'big')).done, QS.filter(q => q.type === 'big').length)}%"></i></div>
+          <div class="chapter-meta"><span>${pool().filter(q => q.type === 'big').length} 题</span><span>按参考答案自评</span></div>
+          <div class="progress"><i style="width:${pct(blockStats(pool().filter(q => q.type === 'big')).done, pool().filter(q => q.type === 'big').length)}%"></i></div>
         </div>
       </div>
 
@@ -754,7 +787,7 @@
   }
 
   function chapterCard(ch) {
-    const list = QS.filter(q => q.chapter === ch.id);
+    const list = pool().filter(q => q.chapter === ch.id);
     const st = blockStats(list);
     const tags = [...new Set(list.flatMap(q => q.tags || []))].slice(0, 3);
     return `
@@ -770,7 +803,7 @@
   }
 
   function renderBlocks() {
-    const all = blockStats(QS);
+    const all = blockStats(pool());
     return `
       <div class="page-top">
         <div><div class="eyebrow">BLOCK PRACTICE</div><h1 class="page-title">分块练习</h1><div class="page-sub">按章节或题型切块，每块最多 12 题，提交后立即看解析。</div></div>
@@ -789,7 +822,7 @@
           ['matching', '连线题', '概念与层次对应'],
           ['big', '大题', '计算与综合分析']
         ].map(([t, name, desc]) => {
-          const list = QS.filter(q => q.type === t);
+          const list = pool().filter(q => q.type === t);
           const st = blockStats(list);
           return `<div class="card chapter-card" data-action="start-type" data-type="${t}">
             <div class="num">${TYPE_SHORT[t] || t}</div><h4>${name}</h4><div class="en">${desc}</div>
@@ -833,7 +866,8 @@
   }
 
   function renderWrong() {
-    const ids = Object.keys(store.wrong).filter(id => qById(id)).sort((a, b) => (store.wrong[b].ts || 0) - (store.wrong[a].ts || 0));
+    const idsInPool = new Set(pool().map(q => q.id));
+    const ids = Object.keys(store.wrong).filter(id => idsInPool.has(id)).sort((a, b) => (store.wrong[b].ts || 0) - (store.wrong[a].ts || 0));
     if (!ids.length) {
       return `<div class="page-top"><div><div class="eyebrow">WRONG BOOK</div><h1 class="page-title">错题本</h1><div class="page-sub">做错的题会自动收进来，随时回炉。</div></div></div>
         <div class="empty"><div class="icon">◎</div><h3>错题本还是空的</h3><p>去分块练习或随机期末里做几题，答错的题会自动记录在这里。</p><div class="mt-18"><button class="btn btn-primary" data-action="go" data-view="blocks">去练习</button></div></div>`;
@@ -862,21 +896,34 @@
     </div>`;
   }
 
+  function examQuota() {
+    const base = { single: 8, multiple: 4, fill: 4, judge: 2, matching: 1, big: 3 };
+    const order = ['single', 'multiple', 'fill', 'judge', 'matching', 'big'];
+    const avail = Object.fromEntries(order.map(t => [t, pool().filter(q => q.type === t).length]));
+    const plan = {};
+    let total = 0;
+    order.forEach(t => { plan[t] = Math.min(base[t], avail[t]); total += plan[t]; });
+    for (const t of order) {
+      while (total < 22 && plan[t] < avail[t]) { plan[t] += 1; total += 1; }
+    }
+    return plan;
+  }
+
   function renderExamIntro() {
-    return `<div class="page-top"><div><div class="eyebrow">RANDOM FINAL</div><h1 class="page-title">随机期末练习</h1><div class="page-sub">从题库随机抽 22 题，覆盖选择、填空、判断、连线与大题，限时 60 分钟。</div></div></div>
+    const quota = examQuota();
+    const total = Object.values(quota).reduce((a, b) => a + b, 0);
+    const labels = { single: '单选题', multiple: '多选题', fill: '填空题', judge: '判断题', matching: '连线题', big: '大题' };
+    const rows = Object.keys(labels).filter(t => quota[t] > 0)
+      .map(t => `<div>${labels[t]}</div><b>${quota[t]} 题</b>`).join('');
+    return `<div class="page-top"><div><div class="eyebrow">RANDOM FINAL</div><h1 class="page-title">随机期末练习</h1><div class="page-sub">从当前题库随机抽 ${total} 题，限时 60 分钟。</div></div></div>
       <div class="exam-intro">
         <div class="card" style="padding:28px 30px">
           <div class="q-id">PAPER STRUCTURE</div>
           <h2 style="font-size:24px;margin:6px 0 8px">一份缩小版的期末卷</h2>
-          <p class="muted" style="font-size:13px;line-height:1.7">题量约为完整期末卷（44 题）的一半。含 1 道连线题；大题按空/分问题输入，交卷后与参考答案自动比对。</p>
+          <p class="muted" style="font-size:13px;line-height:1.7">按当前题库自动配题；题型不足时自动用其他题型补齐。交卷后所有题型自动比对参考答案。</p>
           <div class="exam-structure">
-            <div>单选题</div><b>8 题</b>
-            <div>多选题</div><b>4 题</b>
-            <div>填空题</div><b>4 题</b>
-            <div>判断题</div><b>2 题</b>
-            <div>连线题</div><b>1 题</b>
-            <div>大题</div><b>3 题</b>
-            <div style="border-top:1px solid #e2e8f0;padding-top:9px">合计</div><b style="border-top:1px solid #e2e8f0;padding-top:9px">22 题 · 60 分钟</b>
+            ${rows}
+            <div style="border-top:1px solid #e2e8f0;padding-top:9px">合计</div><b style="border-top:1px solid #e2e8f0;padding-top:9px">${total} 题 · 60 分钟</b>
           </div>
           <div class="rules">
             <div class="rule"><div class="n">1</div><p><b>随机抽题。</b>每次进入都会重新洗牌，题目组合不固定。</p></div>
@@ -890,7 +937,7 @@
           <div class="q-id">WHAT YOU GET</div>
           <div style="display:flex;flex-direction:column;gap:16px;margin-top:14px">
             <div><div class="stat-label">题库覆盖</div><div style="font-size:20px;font-weight:800;margin-top:4px">${KS.length} 个知识点</div></div>
-            <div><div class="stat-label">可选题目</div><div style="font-size:20px;font-weight:800;margin-top:4px">${QS.length} 题</div></div>
+            <div><div class="stat-label">可选题目</div><div style="font-size:20px;font-weight:800;margin-top:4px">${pool().length} 题</div></div>
             <div><div class="stat-label">历史模考</div><div style="font-size:20px;font-weight:800;margin-top:4px">${store.history.length} 次</div></div>
           </div>
           <div class="answer-panel" style="margin-top:22px"><div class="ans-title">提示</div><div class="ans-expl">随机期末的错题也会进入错题本。建议先做分块练习，再回来模考。</div></div>
@@ -1068,15 +1115,10 @@
   let exam = null;
 
   function buildExam() {
-    const list = [
-      ...pick('single', 8),
-      ...pick('multiple', 4),
-      ...pick('fill', 4),
-      ...pick('judge', 2),
-      ...pick('matching', 1),
-      ...pick('big', 3)
-    ];
-    return { list, idx: 0, answers: {}, results: {}, submitted: false, left: 3600, timer: null, started: Date.now() };
+    const quota = examQuota();
+    const list = [];
+    Object.keys(quota).forEach(t => { if (quota[t] > 0) list.push(...pick(t, quota[t])); });
+    return { list: shuffle(list), idx: 0, answers: {}, results: {}, submitted: false, left: 3600, timer: null, started: Date.now() };
   }
 
   function startExam() {
@@ -1234,19 +1276,19 @@
     if (action === 'go') { go(el.dataset.view); return; }
     if (action === 'start-exam') { startExam(); return; }
     if (action === 'start-block') {
-      const list = QS.filter(q => q.chapter === el.dataset.chapter);
+      const list = pool().filter(q => q.chapter === el.dataset.chapter);
       startPractice(list, chapterName(el.dataset.chapter) + ' · 分块练习', 'block');
       return;
     }
     if (action === 'start-tag') {
       const id = el.dataset.tag;
-      const list = QS.filter(q => (q.tags || []).includes(id));
+      const list = pool().filter(q => (q.tags || []).includes(id));
       startPractice(list, (TAG[id] ? TAG[id].name : id) + ' · 知识点专项', 'tag');
       return;
     }
     if (action === 'start-type') {
       const t = el.dataset.type;
-      const list = QS.filter(q => q.type === t);
+      const list = pool().filter(q => q.type === t);
       startPractice(list, (TYPE[t] || t) + ' · 题型专项', 'type');
       return;
     }
@@ -1460,6 +1502,11 @@
   document.getElementById('openProfile').addEventListener('click', openProfile);
   document.getElementById('langToggle').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
   updateLangButton();
+  document.getElementById('bankSwitch').addEventListener('click', e => {
+    const b = e.target.closest('[data-bank]');
+    if (b) setBankMode(b.dataset.bank);
+  });
+  updateBankButtons();
   document.querySelector('.feedback-btn').addEventListener('click', () => openFeedback('', '功能问题'));
   const feedbackModal = document.getElementById('feedbackModal');
   feedbackModal.addEventListener('click', e => {
@@ -1482,7 +1529,7 @@
     if (el.dataset.kaction === 'practice') {
       const id = el.dataset.tag;
       closeKnowledge();
-      const list = QS.filter(q => (q.tags || []).includes(id));
+      const list = pool().filter(q => (q.tags || []).includes(id));
       startPractice(list, (TAG[id] ? TAG[id].name : id) + ' · 知识点专项', 'tag');
     }
   });
@@ -1514,6 +1561,8 @@
     stats
   };
 })();
+
+
 
 
 

@@ -601,3 +601,8 @@ h1.page-title { font-size: 30px; letter-spacing: -.5px; }
 .sealed-icon { font-size: 36px; margin-bottom: 6px; }
 .sealed-note h3 { font-size: 21px; margin-bottom: 8px; }
 .sealed-note p { font-size: 13px; line-height: 1.7; color: #64748b; margin: 0 0 18px; }
+.bank-switch { display: inline-flex; align-items: center; gap: 2px; margin-right: auto; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.85); }
+.bank-switch .bank-label { font-size: 10px; font-weight: 850; color: #94a3b8; padding: 0 7px 0 5px; letter-spacing: .5px; }
+.bank-switch button { border: 0; background: transparent; color: var(--muted); border-radius: 7px; padding: 5px 9px; font-size: 11px; font-weight: 750; cursor: pointer; white-space: nowrap; }
+.bank-switch button.active { background: var(--navy); color: #fff; }
+@media (max-width: 640px) { .topbar { flex-wrap: wrap; gap: 7px; } .bank-switch { order: 3; width: 100%; justify-content: center; } .bank-switch button { flex: 1; } }
