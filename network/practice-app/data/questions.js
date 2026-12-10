@@ -24356,7 +24356,7 @@ window.COURSE = {
         "being able to joint more countries/regions in the implementation of the Internet",
         "change of implementation of layer's service is transparent to the rest of the Internet"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 C. 能够联合更多国家/地区实施互联网。该选项符合题意；A. 显式结构允许识别复杂系统各部分之间的关​​系；B. 模块化简化了维护；D. 层服务实现的更改对于互联网的其余部分是透明的 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24398,7 +24398,7 @@ window.COURSE = {
         "Cache",
         "DNS"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. 曲奇饼。该选项符合题意；B. 文件传输协议；C. 缓存；D. 域名系统 与题意不符。 考点：第6章 应用层、DNS、HTTP、FTP。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24437,7 +24437,7 @@ window.COURSE = {
         "No user replication needed",
         "Can not affect off-line computer"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. 需要某种形式的人类互动才能传播。该选项符合题意；B. 一段时间后会消失；C. 无需用户复制；D. 不影响离线电脑 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24476,7 +24476,7 @@ window.COURSE = {
         "Transmission delay",
         "Propagation delay"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 D. 传播延迟。该选项符合题意；A. 处理延迟；B. 排队延迟；C. 传输延迟 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24515,7 +24515,7 @@ window.COURSE = {
         "* * * means no response (probe lost, router not replying)",
         "The IP of gaia.cs.umass.edu is 193.55.113.142"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 C. * * * 表示无响应（探针丢失，路由器未回复）。该选项符合题意；A. 1 cs-gw (128.119.240.254) 1 ms 1 ms 2 ms 表示 2 个测量；B. “ms”表示英里 * 秒；D. gaia.cs.umass.edu的IP是193.55.113.142 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
       "image": "assets/figures/c1-27.png",
       "imageId": "FIG-BK-0005"
@@ -24557,7 +24557,7 @@ window.COURSE = {
         "routing: determines source-destination route taken by packets",
         "forwarding: move packets from router's input to appropriate output"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 目的地址位于到达数据包的尾部。该选项符合题意；A. 如果到达速率超过传输速率一段时间，当缓冲区填满时，数据包可能会被丢弃；C. 路由：确定数据包所采取的源-目的路由；D. 转发：将数据包从路由器的输入移动到适当的输出 与题意不符。 考点：第1章 计算机网络体系结构、IP 地址与子网。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24596,7 +24596,7 @@ window.COURSE = {
         "Transmission delay: check bit errors and determine output link",
         "d_trans = L/R (where L: packet length in bits; R: link bandwidth in bps) — marked as wrong per exam key"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 D. d_trans = L/R（其中 L：以位为单位的数据包长度；R：以 bps 为单位的链路带宽）— 根据考试密钥标记为错误。该选项符合题意；A. d_node=d_trans+d_queue+d_prop+d_proc；B. 排队延迟（在输入链路等待传输）；C. 传输延迟：检查误码并确定输出链路 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
       "image": "assets/figures/c1-40.png",
       "imageId": "FIG-BK-0007"
@@ -24637,7 +24637,7 @@ window.COURSE = {
         "ISPs design protocols that control sending/receiving of messages",
         "Packet switches are routers and switches that forward packets"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 C. ISP 设计控制消息发送/接收的协议。该选项符合题意；A. 通信链路包含光纤、铜线、无线电、卫星；B. 数十亿连接的计算设备；D. 分组交换机是转发分组的路由器和交换机 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
       "image": "assets/figures/c1-47.png",
       "imageId": "FIG-BK-0008"
@@ -24678,7 +24678,7 @@ window.COURSE = {
         "Processing delay",
         "Propagation delay"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. 排队延迟。该选项符合题意；B. 传输延迟；C. 处理延迟；D. 传播延迟 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24717,7 +24717,7 @@ window.COURSE = {
         "resource sharing feature",
         "simpler, no call setup"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. 没有拥堵。该选项符合题意；B. 非常适合突发数据；C. 资源共享功能；D. 更简单，无需呼叫设置 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24756,7 +24756,7 @@ window.COURSE = {
         "Mobile Network",
         "Home Network"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. ISP核心网络。该选项符合题意；B. 局域网；C. 移动网络；D. 家庭网络 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24795,7 +24795,7 @@ window.COURSE = {
         "DSL",
         "FTTH"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 D. 光纤到户。该选项符合题意；A. 氢氟碳化合物；B. 卫星；C. DSL 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24834,7 +24834,7 @@ window.COURSE = {
         "18 seconds",
         "144 ms"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 18 ms。该选项符合题意；A. 8 ms；C. 18 s；D. 144 ms 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24873,7 +24873,7 @@ window.COURSE = {
         "In the link, not yet reached B",
         "Unknown"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 刚离开主机A。该选项符合题意；A. 刚到达主机B；C. 在链接中，尚未到达B；D. 未知 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24914,7 +24914,7 @@ window.COURSE = {
         "HTTP",
         "FTP"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 语音通话。该选项符合题意；A. 电子邮件；C. HTTP协议；D. 文件传输协议 与题意不符。 考点：第6章 应用层、HTTP、FTP。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24953,7 +24953,7 @@ window.COURSE = {
         "traceroute",
         "get-end"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 C. 跟踪路由。该选项符合题意；A. 平；B. 路由器；D. 结束 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -24993,7 +24993,7 @@ window.COURSE = {
         "Network Layer: routing of datagrams source to destination",
         "Application Layer: supporting network applications"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 物理层：进程间数据传输。该选项符合题意；A. 链路层：相邻网络元素之间的帧传输；C. 网络层：数据报源到目的地的路由；D. 应用层：支持网络应用 与题意不符。 考点：第1章 计算机网络体系结构、IP 地址与子网。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25032,7 +25032,7 @@ window.COURSE = {
         "Access ISPs must in turn be interconnected",
         "End systems connect via access ISPs"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. ICT 技术推动了发展。该选项符合题意；A. 网络的网络非常复杂；C. 接入 ISP 必须依次互连；D. 终端系统通过接入 ISP 连接 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25071,7 +25071,7 @@ window.COURSE = {
         "takes R/L seconds to transmit L-bit packet into link at R bps",
         "end-end delay = L/R (only valid for single hop)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 整个数据包必须到达路由器才能在下一个链路上传输（存储转发）。该选项符合题意；A. 一跳传输延迟 = 10 秒；C. 需要 R/L 秒才能以 R bps 将 L 位数据包传输到链路中；D. 端到端延迟 = L/R（仅对单跳有效） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank.",
       "image": "assets/figures/c1-117.png",
       "imageId": "FIG-BK-0019"
@@ -25112,7 +25112,7 @@ window.COURSE = {
         "unguided media",
         "twisted media"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 引导媒体。该选项符合题意；A. 固体介质；C. 不受引导的媒体；D. 扭曲的媒体 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25152,7 +25152,7 @@ window.COURSE = {
         "Assign dynamic IP addresses",
         "Route packets between autonomous systems"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 将域名翻译成IP地址。该选项符合题意；A. 加密密码；C. 分配动态IP地址；D. 在自治系统之间路由数据包 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25191,7 +25191,7 @@ window.COURSE = {
         "105Mbps",
         "500Mbps"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 5 Mbps (the bottleneck link)。该选项符合题意；A. 100 Mbps；C. 105 Mbps；D. 500 Mbps 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25230,7 +25230,7 @@ window.COURSE = {
         "Resolve domain names to IP addresses",
         "Dynamically assign IP addresses"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 A. 将 IP 地址映射到同一本地网络上的 MAC 地址。该选项符合题意；B. 全局将 MAC 地址映射到 IP 地址；C. 将域名解析为IP地址；D. 动态分配IP地址 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25270,7 +25270,7 @@ window.COURSE = {
         "IPsec",
         "WPA2"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 C. 网络安全协议。该选项符合题意；A. 传输层安全协议；B. HTTPS；D. WPA2 与题意不符。 考点：第6章 应用层、HTTP。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25311,7 +25311,7 @@ window.COURSE = {
         "Encrypt packets at the application layer",
         "Replace DNS servers"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 允许多个私有主机共享一个（或几个）公共 IP 地址。该选项符合题意；A. 将端口号转换为 MAC 地址；C. 应用层加密报文；D. 更换 DNS 服务器 与题意不符。 考点：第6章 应用层、IP 地址与子网、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25352,7 +25352,7 @@ window.COURSE = {
         "The connection is encrypted by default",
         "Only one request is ever allowed"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 通过同一 TCP 连接发送多个对象。该选项符合题意；A. 每个对象请求使用一个新的 TCP 连接；C. 连接默认是加密的；D. 只允许一个请求 与题意不符。 考点：第5章 传输层、TCP、HTTP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25392,7 +25392,7 @@ window.COURSE = {
         "IP subnets automatically",
         "transport ports"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 冲突域。该选项符合题意；A. 广播域；C. 自动IP子网；D. 运输港口 与题意不符。 考点：第4章 网络层、交换机与网桥。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25433,7 +25433,7 @@ window.COURSE = {
         "Translate names to addresses permanently",
         "Encrypt DNS queries"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. 为主机动态分配IP地址、子网掩码、默认网关、DNS。该选项符合题意；A. 静态配置路由器的路由表；C. 将名称永久翻译为地址；D. 加密 DNS 查询 与题意不符。 考点：第6章 应用层、IP 地址与子网、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25474,7 +25474,7 @@ window.COURSE = {
         "SCTP",
         "TLS"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C1 认识网络_题库。",
+      "explanation_zh": "正确答案是 B. UDP协议。该选项符合题意；A. 传输控制协议；C. SCTP；D. 传输层安全协议 与题意不符。 考点：第5章 传输层、TCP、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25514,7 +25514,7 @@ window.COURSE = {
         "Root",
         "SSD"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：DNS练习题（含答案）。",
+      "explanation_zh": "正确答案是 B. 顶级域名。该选项符合题意；A. 集装式；C. 根；D. 固态硬盘 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: DNS practice questions (including answers)."
     },
     {
@@ -25554,7 +25554,7 @@ window.COURSE = {
         ".cn",
         "edu.cn"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：DNS练习题（含答案）。",
+      "explanation_zh": "正确答案是 C. .cn。该选项符合题意；A. www.neuq.edu.cn；B. 南京大学教育网；D. 教育网 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: DNS practice questions (including answers)."
     },
     {
@@ -25594,7 +25594,7 @@ window.COURSE = {
         "CNAME Record",
         "A Record"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：DNS练习题（含答案）。",
+      "explanation_zh": "正确答案是 D. 记录。该选项符合题意；A. AAAA记录；B. MX记录；C. CNAME记录 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: DNS practice questions (including answers)."
     },
     {
@@ -25634,7 +25634,7 @@ window.COURSE = {
         "DNS functions like a directory service.",
         "Top-Level Domain Servers are at the top of the DNS hierarchy."
       ],
-      "explanation_zh": "答案与解析见题库原始文档：DNS练习题（含答案）。",
+      "explanation_zh": "正确答案是 A. DNS 是一个全球分布的分层命名系统。。该选项符合题意；B. 最好的基础设施往往是看不见的。；C. DNS 的功能类似于目录服务。；D. 顶级域名服务器位于 DNS 层次结构的顶部。 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: DNS practice questions (including answers)."
     },
     {
@@ -25674,7 +25674,7 @@ window.COURSE = {
         "Good flexibility and easy to implement",
         "Promote standardization"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 B. 减少协议数量　。该选项符合题意；A. 各层之间独立　；C. 灵活性好易于实现　；D. 促进标准化 与题意不符。 考点：第1章 计算机网络体系结构、体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25713,7 +25713,7 @@ window.COURSE = {
         "Authorize users",
         "Open to users"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 B. 对用户透明　。该选项符合题意；A. 对用户黑盒　；C. 对用户授权　；D. 对用户开放 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25752,7 +25752,7 @@ window.COURSE = {
         "Multicast",
         "Unicast"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 C. 组播　。该选项符合题意；A. 驻播　；B. 广播　；D. 单播 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25834,7 +25834,7 @@ window.COURSE = {
         "Datagram",
         "Packet"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 B. Segment　。该选项符合题意；A. Frame　；C. Datagram　；D. Packet 与题意不符。 考点：第5章 传输层、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25873,7 +25873,7 @@ window.COURSE = {
         "MAN",
         "LAN"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. WAN　。该选项符合题意；B. PAN　；C. MAN　；D. LAN 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25912,7 +25912,7 @@ window.COURSE = {
         "Switching node",
         "Communication software"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. 通信链路　。该选项符合题意；B. 通信供应商　；C. 交换节点　；D. 通信软件 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25951,7 +25951,7 @@ window.COURSE = {
         "NOAA",
         "UCSB"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. MIT　。该选项符合题意；B. UCLA　；C. NOAA　；D. UCSB 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -25990,7 +25990,7 @@ window.COURSE = {
         "Max-effort",
         "QoS"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. Non-guaranteed　。该选项符合题意；B. 尽力而为　；C. Max-effort　；D. QoS 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -26029,7 +26029,7 @@ window.COURSE = {
         "IEEE 802.3",
         "ISO 9001"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. IEEE 802.11　。该选项符合题意；B. IEEE 802.18　；C. IEEE 802.3　；D. ISO 9001 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -26068,7 +26068,7 @@ window.COURSE = {
         "Information China",
         "Manufacturing power"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation_zh": "正确答案是 A. 数字中国　。该选项符合题意；B. 网络强国　；C. 信息中国　；D. 制造强国 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
     },
     {
@@ -26109,7 +26109,7 @@ window.COURSE = {
         "Checksum",
         "Sequence number"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 D. 序号。该选项符合题意；A. 源端口号；B. 目的端口号；C. 校验和 与题意不符。 考点：第5章 传输层、UDP、IP 地址与子网。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26152,7 +26152,7 @@ window.COURSE = {
         "HTTP",
         "DNS"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 传输控制协议。该选项符合题意；A. UDP协议；C. HTTP协议；D. 域名系统 与题意不符。 考点：第5章 传输层、TCP、UDP、DNS、HTTP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26191,7 +26191,7 @@ window.COURSE = {
         "0,127",
         "0,255"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 A. 0, 1023。该选项符合题意；B. 0, 65535；C. 0, 127；D. 0, 255 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26230,7 +26230,7 @@ window.COURSE = {
         "maintaining the PPP link",
         "all of the above"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 D. 上述所有的。该选项符合题意；A. 断开 PPP 链路；B. 初始化 PPP 链路；C. 维护 PPP 链路 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26270,7 +26270,7 @@ window.COURSE = {
         "slow start and congestion avoidance",
         "safe start and congestion abandonment"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 C. slow start and congestion avoidance。该选项符合题意；A. slow start and congestion abandon；B. safe start and congestion avoidance；D. safe start and congestion abandon 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26310,7 +26310,7 @@ window.COURSE = {
         "Congestion window",
         "Sliding window"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 接收窗口。该选项符合题意；A. 缓冲；C. 拥塞窗口；D. 推拉窗 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26349,7 +26349,7 @@ window.COURSE = {
         "No two adapters have the same MAC address.",
         "MAC broadcast address is FF-FF-FF-FF-FF-FF."
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 上述所有的。该选项符合题意；A. 带有以太网卡的便携式计算机始终具有相同的 MAC 地址，无论计算机位于何处。；C. 没有两个适配器具有相同的 MAC 地址。；D. MAC广播地址是FF-FF-FF-FF-FF-FF。 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26389,7 +26389,7 @@ window.COURSE = {
         "999",
         "1001"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 A. 1000。该选项符合题意；B. 50万；C. 999；D. 1001 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26429,7 +26429,7 @@ window.COURSE = {
         "Transport",
         "Networking"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 应用。该选项符合题意；A. 关联；C. 运输；D. 联网 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26470,7 +26470,7 @@ window.COURSE = {
         "Check sum",
         "Sequence number"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 A. 最大段大小 (MSS)。该选项符合题意；B. 最大传输单元；C. 校验和；D. 序号 与题意不符。 考点：第4章 网络层、TCP、IP 分片。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26510,7 +26510,7 @@ window.COURSE = {
         "Both [A] and [B]",
         "[B]: Through a receiving duplicate ACK-s event"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 A. [A] 和 [B] 之一。该选项符合题意；B. [A]：通过超时事件；C. [A] 和 [B]；D. [B]：通过接收重复的 ACK-s 事件 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26550,7 +26550,7 @@ window.COURSE = {
         "110",
         "80"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 53。该选项符合题意；A. 25；C. 110；D. 80 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26589,7 +26589,7 @@ window.COURSE = {
         "user agent",
         "client"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 D. 客户。该选项符合题意；A. 路由器；B. 服务器；C. 用户代理 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26629,7 +26629,7 @@ window.COURSE = {
         "The MAC address doesn't change no matter where the adapter goes.",
         "No two adapters have the same MAC address."
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. MAC地址具有层次结构。。该选项符合题意；A. MAC 地址是一个节点适配器的地址。；C. 无论适配器去往何处，MAC 地址都不会改变。；D. 没有两个适配器具有相同的 MAC 地址。 与题意不符。 考点：第3章 数据链路层、路由与转发。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26670,7 +26670,7 @@ window.COURSE = {
         "Maximum segment size (MSS)",
         "Sequence number"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 最大传输单元。该选项符合题意；A. 校验和；C. 最大段大小 (MSS)；D. 序号 与题意不符。 考点：第4章 网络层、TCP、IP 分片。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26710,7 +26710,7 @@ window.COURSE = {
         "The services that a transport-layer protocol can provide are often constrained by the service model of the network-layer protocol",
         "The transport-layer protocol provides logical communication between processes"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 B. 传输层协议提供主机之间的逻辑通信。该选项符合题意；A. 计算机网络可以提供多种传输协议；C. 传输层协议所能提供的服务往往受到网络层协议的服务模型的限制；D. 传输层协议提供进程之间的逻辑通信 与题意不符。 考点：第1章 计算机网络体系结构、路由与转发。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26749,7 +26749,7 @@ window.COURSE = {
         "RAM",
         "NIC"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 D. 网卡。该选项符合题意；A. 缓存；B. 硬盘；C. 内存 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26789,7 +26789,7 @@ window.COURSE = {
         "OSPF",
         "ARP"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 D. ARP。该选项符合题意；A. 安息吧；B. 知识产权；C. 开放式SPF协议 与题意不符。 考点：第4章 网络层、路由与转发。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26831,7 +26831,7 @@ window.COURSE = {
         "IGMP",
         "FTP"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 C. 组播组管理协议。该选项符合题意；A. 传输控制协议；B. UDP协议；D. 文件传输协议 与题意不符。 考点：第5章 传输层、TCP、UDP、FTP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26870,7 +26870,7 @@ window.COURSE = {
         "Physical",
         "MAC"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation_zh": "正确答案是 A. 应用。该选项符合题意；B. 联网；C. 身体的；D. 苹果 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
     },
     {
@@ -26909,7 +26909,7 @@ window.COURSE = {
         "Intel",
         "DARPA"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：NETFUN Revision V2（含答案）。",
+      "explanation_zh": "正确答案是 A. IEEE。该选项符合题意；B. 太阳微系统公司；C. 英特尔；D. 美国国防部高级研究计划局 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: NETFUN Revision V2 (including answers)."
     },
     {
@@ -26948,7 +26948,7 @@ window.COURSE = {
         "WAN",
         "MAN"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：NETFUN Revision V2（含答案）。",
+      "explanation_zh": "正确答案是 A. 局域网。该选项符合题意；B. 平底锅；C. 广域网；D. 男人 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: NETFUN Revision V2 (including answers)."
     },
     {
@@ -26987,7 +26987,7 @@ window.COURSE = {
         "cabled",
         "campus My Answer: A. wireless (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. wireless。该选项符合题意；B. city area；C. cabled；D. campus My Answer: A. wireless（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "The answers and analysis can be found in the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27026,7 +27026,7 @@ window.COURSE = {
         "end systems",
         "clients My Answer: A. routers (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. servers；C. end systems；D. clients My Answer: A. routers（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "The answers and analysis can be found in the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27065,7 +27065,7 @@ window.COURSE = {
         "communication links",
         "coaxial cable My Answer: C. communication links (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. communication links。该选项符合题意；A. fiber optics；B. copper wire；D. coaxial cable My Answer: C. communication links（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27104,7 +27104,7 @@ window.COURSE = {
         "telephone",
         "datagram My Answer: D. datagram (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 D. datagram My Answer: D. datagram（5分）。该选项符合题意；A. television；B. circuit-switched；C. telephone 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27143,7 +27143,7 @@ window.COURSE = {
         "twisted-pair wire",
         "fiber optics My Answer: A. satellite (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. satellite。该选项符合题意；B. coaxial cable；C. twisted-pair wire；D. fiber optics My Answer: A. satellite（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27183,7 +27183,7 @@ window.COURSE = {
         "If the traffic intensity is close to zero, the average queuing delay will be close to zero.",
         "The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be close to zero. (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.。该选项符合题意；A. The traffic intensity must be greater than 1.；B. If the traffic intensity is close to one, the average queuing delay will be close to one.；D. The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be ",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27222,7 +27222,7 @@ window.COURSE = {
         "message",
         "datagram My Answer: D. datagram (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 D. datagram My Answer: D. datagram（5分）。该选项符合题意；A. segment；B. frame；C. message 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27261,7 +27261,7 @@ window.COURSE = {
         "Frames",
         "bit streams My Answer: C. Frames (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. Frames。该选项符合题意；A. Datagrams；B. Segments；D. bit streams My Answer: C. Frames（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27300,7 +27300,7 @@ window.COURSE = {
         "switch net",
         "Intranet My Answer: B. Internet (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 B. Internet。该选项符合题意；A. television net；C. switch net；D. Intranet My Answer: B. Internet（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27339,7 +27339,7 @@ window.COURSE = {
         "twisted-pair copper wire",
         "fiber optics My Answer: B. digital satellite channel (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 B. digital satellite channel。该选项符合题意；A. a coaxial cable；C. twisted-pair copper wire；D. fiber optics My Answer: B. digital satellite channel（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27378,7 +27378,7 @@ window.COURSE = {
         "2",
         "-1 My Answer: B. 1 (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 B. 1。该选项符合题意；A. 0；C. 2；D. -1 My Answer: B. 1（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27417,7 +27417,7 @@ window.COURSE = {
         "LAN",
         "WAN My Answer: A. intranets (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. intranets。该选项符合题意；B. internets；C. LAN；D. WAN My Answer: A. intranets（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27456,7 +27456,7 @@ window.COURSE = {
         "fiber optics",
         "wireless LAN My Answer: C. fiber optics (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. fiber optics。该选项符合题意；A. geostationary satellite；B. low-altitude satellite；D. wireless LAN My Answer: C. fiber optics（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27495,7 +27495,7 @@ window.COURSE = {
         "the transmission signals are digital signals or analog signals",
         "the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. the transmission signals are digital signals or analog signals。该选项符合题意；A. the format of messages exchanged between two or more communicating entities；B. the order of messages exchanged between two or more communicating entities；D. the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27534,7 +27534,7 @@ window.COURSE = {
         "c.clients",
         "servers My Answer: A. hosts (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. hosts。该选项符合题意；B. routers；C. clients；D. servers My Answer: A. hosts（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27573,7 +27573,7 @@ window.COURSE = {
         "TDM",
         "FDM My Answer: B. Store-and-forward transmission (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 B. Store-and-forward transmission。该选项符合题意；A. End-to-end connection；C. TDM；D. FDM My Answer: B. Store-and-forward transmission（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27612,7 +27612,7 @@ window.COURSE = {
         "end systems",
         "servers My Answer: A. routers (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. clients；C. end systems；D. servers My Answer: A. routers（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27651,7 +27651,7 @@ window.COURSE = {
         "La/R",
         "Ra/L My Answer: C. La/R (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. La/R。该选项符合题意；A. L/a；B. LR/a；D. Ra/L My Answer: C. La/R（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27692,7 +27692,7 @@ window.COURSE = {
         "network protocol",
         "the protocol stack My Answer: D. the protocol stack (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 D. the protocol stack My Answer: D. the protocol stack（5分）。该选项符合题意；A. TCP/IP；B. ISP；C. network protocol 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27731,7 +27731,7 @@ window.COURSE = {
         "Flow control",
         "Reliable data transfer My Answer: C. Flow control (5 points)"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Wk2测验整理。",
+      "explanation_zh": "正确答案是 C. Flow control。该选项符合题意；A. Handshaking procedure；B. Congestion control；D. Reliable data transfer My Answer: C. Flow control（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27770,7 +27770,7 @@ window.COURSE = {
         "Switch",
         "Router"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 B. 扩音器。该选项符合题意；A. 网关；C. 转变；D. 路由器 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -27809,7 +27809,7 @@ window.COURSE = {
         "end-end delay = L/R",
         "Entire packet must arrive at router before it can be transmitted on next link"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. 整个数据包必须到达路由器才能在下一个链路上传输。该选项符合题意；A. 一跳传输延迟 = 10 秒；B. 需要 R/L 秒才能以 R bps 的速率将 L 位数据包传输（推出）到链路中；C. 端到端延迟 = L/R 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
       "image": "assets/figures/exam-q2.png",
       "imageId": "FIG-BK-0088"
@@ -27850,7 +27850,7 @@ window.COURSE = {
         "A/S",
         "P2P"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. 对等。该选项符合题意；A. 购买力平价；B. 信息系统；C. 作为 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -27889,7 +27889,7 @@ window.COURSE = {
         "A switch",
         "A client host"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 B. 一台服务器。该选项符合题意；A. 路由器一个；C. 一个开关；D. 客户端主机 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
       "image": "assets/figures/q5.png",
       "imageId": "FIG-BK-0090"
@@ -27930,7 +27930,7 @@ window.COURSE = {
         "/25",
         "/23"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. /23。该选项符合题意；A. /20；B. /21；C. /25 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -27970,7 +27970,7 @@ window.COURSE = {
         "Error correction",
         "Process management"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 传输位。该选项符合题意；B. 路由数据包；C. 纠错；D. 流程管理 与题意不符。 考点：第1章 计算机网络体系结构、体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28009,7 +28009,7 @@ window.COURSE = {
         "bluetooth",
         "coax cable"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. fibre。该选项符合题意；B. twisted pair；C. bluetooth；D. coax cable 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28049,7 +28049,7 @@ window.COURSE = {
         "Transport Connection Protocol",
         "Transmission Control Protocol"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. 传输控制协议。该选项符合题意；A. 传输控制协议；B. 传输连接协议；C. 传输连接协议 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28088,7 +28088,7 @@ window.COURSE = {
         "Timing and Order",
         "Best effort"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. 尽最大努力。该选项符合题意；A. 最小丢包率；B. 带宽；C. 时间和顺序 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28127,7 +28127,7 @@ window.COURSE = {
         "ISO",
         "CERNET"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 互联网名称与数字地址分配机构。该选项符合题意；B. IEEE；C. 国际标准化组织；D. 中国教育部计算机网络 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28166,7 +28166,7 @@ window.COURSE = {
         "Fiber",
         "HFC"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 802.11b/g/n。该选项符合题意；B. DSLAM；C. 纤维；D. 氢氟碳化合物 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28205,7 +28205,7 @@ window.COURSE = {
         "China Internet Network Information Center",
         "China Internet Network IP Center"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 C. 中国互联网络信息中心。该选项符合题意；A. 中国互联网络信息城；B. 中国互联网络信息中心；D. 中国互联网络IP中心 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28244,7 +28244,7 @@ window.COURSE = {
         "Rc",
         "Rs."
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. Rs。该选项符合题意；A. 0；B. Rs+Rc；C. Rc 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers).",
       "image": "assets/figures/exam-q14.png",
       "imageId": "FIG-BK-0099"
@@ -28286,7 +28286,7 @@ window.COURSE = {
         "120Mbps",
         "50Mbps"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 D. 50Mbps。该选项符合题意；A. 100Mbps；B. 25Mbps；C. 120Mbps 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28325,7 +28325,7 @@ window.COURSE = {
         "Routing processor",
         "Input ports"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 交换结构。该选项符合题意；B. 输出端口；C. 路由处理器；D. 输入端口 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28365,7 +28365,7 @@ window.COURSE = {
         "Traffic control",
         "Unreliable"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 拥塞控制。该选项符合题意；B. 面向连接；C. 交通管制；D. 不可靠 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28406,7 +28406,7 @@ window.COURSE = {
         "Header Plane",
         "Control Plane"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 数据平面。该选项符合题意；B. 有效载荷飞机；C. 标题平面；D. 控制平面 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28447,7 +28447,7 @@ window.COURSE = {
         "through FTTH",
         "through CSMA/CA"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 硬编码的。该选项符合题意；B. 通过 DHCP；C. 通过光纤到户；D. 通过CSMA/CA 与题意不符。 考点：第4章 网络层、IP 地址与子网、介质访问控制。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28487,7 +28487,7 @@ window.COURSE = {
         "Payload",
         "Checksum"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. 长度。该选项符合题意；B. 源端口号；C. 有效载荷；D. 校验和 与题意不符。 考点：第5章 传输层、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28528,7 +28528,7 @@ window.COURSE = {
         "PPPoE",
         "UDP"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 B. 传输控制协议。该选项符合题意；A. 邮件传输协议；C. PPPoE；D. UDP协议 与题意不符。 考点：第5章 传输层、TCP、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28567,7 +28567,7 @@ window.COURSE = {
         "Max-effort",
         "Do your best"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 A. Non-guaranteed。该选项符合题意；B. QoS；C. Max-effort；D. 尽力而为 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28607,7 +28607,7 @@ window.COURSE = {
         "Zoom online lecture",
         "Wechat Voice Call"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 C. Zoom在线讲座。该选项符合题意；A. 网络；B. 电子邮件；D. 微信语音通话 与题意不符。 考点：第1章 计算机网络体系结构、HTTP。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28646,7 +28646,7 @@ window.COURSE = {
         "It is a six-byte address",
         "NIC manufacturer buys portion of MAC address space"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation_zh": "正确答案是 B. 一般采用十六进制（以 16 为基数）表示法。该选项符合题意；A. MAC 地址分配由 ICANN 管理；C. 这是一个六字节地址；D. NIC 制造商购买部分 MAC 地址空间 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28687,7 +28687,7 @@ window.COURSE = {
         "Make a timestamp request",
         "Send a loopback request message to the router"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. 获取主机 IP 地址。该选项符合题意；B. 向源主机发送网络不可达报文；C. 进行时间戳请求；D. 向路由器发送回送请求报文 与题意不符。 考点：第4章 网络层、路由与转发、体系结构。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28726,7 +28726,7 @@ window.COURSE = {
         "10 megabaud",
         "40 megabaud"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 B. 20兆波特。该选项符合题意；A. 50兆波特；C. 10兆波特；D. 40兆波特 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28766,7 +28766,7 @@ window.COURSE = {
         "Port",
         "Grouping"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. 套接口。该选项符合题意；B. 服务器；C. 端口；D. 分组 与题意不符。 考点：第5章 传输层、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28807,7 +28807,7 @@ window.COURSE = {
         "ARP is encapsulated in the data part of the IP datagram",
         "To send an ARP packet, you need to know the other party’s MAC address."
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. ARP 是采用广播方式发送的。该选项符合题意；B. ARP 是用于 IP 地址到域名的转换；C. ARP 封装在 IP 数据报的数据部分；D. 发送ARP 包需要知道对方的 MAC 地址 与题意不符。 考点：第6章 应用层、DNS、体系结构。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28848,7 +28848,7 @@ window.COURSE = {
         "Control, SYN",
         "Reserve, ACK"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. 控制，SYN。该选项符合题意；A. 保留，SYN；B. 偏移，ACK；D. 保留，ACK 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28889,7 +28889,7 @@ window.COURSE = {
         "Transport layer and network layer",
         "Network layer and link layer"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. 传输层和网络层。该选项符合题意；A. 应用层和传输层；B. 链路层和物理层；D. 网络层和链路层 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28930,7 +28930,7 @@ window.COURSE = {
         "Reliable and connection-oriented",
         "Unreliable connection-oriented"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. 不可靠的无连接的。该选项符合题意；B. 可靠的无连接的；C. 可靠的面向连接的；D. 不可靠的面向连接的 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -28970,7 +28970,7 @@ window.COURSE = {
         "Link state routing",
         "Shortest path routing"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. 链路状态路由选择。该选项符合题意；A. 基于流量的路由选择；B. 扩散法；D. 最短路径路由选择 与题意不符。 考点：第4章 网络层、路由与转发。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29009,7 +29009,7 @@ window.COURSE = {
         "Internet Research Task Force",
         "Internet Engineering Task Force"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. 互联网工程任务组。该选项符合题意；A. 互联网路由器表论坛；B. 互联网应急工作组；C. 互联网研究工作组 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29048,7 +29048,7 @@ window.COURSE = {
         "Packet Fragmentation",
         "Subnetting"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. 聚合。该选项符合题意；B. 隧道技术；C. 数据包碎片；D. 子网划分 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29088,7 +29088,7 @@ window.COURSE = {
         "Internet connection",
         "Process communication"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. 进程通信。该选项符合题意；A. 网络服务；B. 数据交换；C. 网络连接 与题意不符。 考点：第4章 网络层、体系结构。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29129,7 +29129,7 @@ window.COURSE = {
         "Internet layer",
         "Application layer"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. 应用层。该选项符合题意；A. 传输层；B. 数据链路层；C. 互联网络层 与题意不符。 考点：第5章 传输层、UDP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29168,7 +29168,7 @@ window.COURSE = {
         "Bluetooth",
         "FDDI"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. 蓝牙。该选项符合题意；A. 无线麦克斯；B. 全球定位系统；D. FDDI 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29207,7 +29207,7 @@ window.COURSE = {
         "CPU",
         "RAM"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 A. 网卡。该选项符合题意；B. 硬盘；C. 中央处理器；D. 内存 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29247,7 +29247,7 @@ window.COURSE = {
         "Flexible header format",
         "Simplified protocol"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 B. 强大的流量控制功能。该选项符合题意；A. 允许对网络资源进行预分配；C. 灵活的首部格式；D. 简化了协议 与题意不符。 考点：第4章 网络层、体系结构。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29288,7 +29288,7 @@ window.COURSE = {
         "Run the shortest path first (SPF) algorithm",
         "Increase the received path metric by 1"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. 将接收的路径度量增加 1。该选项符合题意；A. 测试每条路径；B. 通过向相邻路由器发送一次广播以询问最佳路径；C. 运行最短路径优先（SPF）算法 与题意不符。 考点：第4章 网络层、路由与转发、体系结构。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29329,7 +29329,7 @@ window.COURSE = {
         "ARP",
         "RAP"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. ARP。该选项符合题意；A. NAT；B. RIP；D. RARP 与题意不符。 考点：第4章 网络层、IP 地址与子网、路由与转发。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29371,7 +29371,7 @@ window.COURSE = {
         "Server",
         "Host"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 C. 服务器。该选项符合题意；A. 分布；B. 客户；D. 主机 与题意不符。 考点：第5章 传输层、TCP、HTTP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29412,7 +29412,7 @@ window.COURSE = {
         "FIN,ACK",
         "SYN,ACK"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. SYN，ACK。该选项符合题意；A. RST，ACK；B. PSH，ACK；C. FIN，ACK 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29452,7 +29452,7 @@ window.COURSE = {
         "4,3",
         "3,4"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：Router and IP。",
+      "explanation_zh": "正确答案是 D. 3，4。该选项符合题意；A. 3，3；B. 2，3；C. 4，3 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
     },
     {
@@ -29491,7 +29491,7 @@ window.COURSE = {
         "acknowledgement #",
         "port #"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确答案是 B. 顺序 ＃。该选项符合题意；A. 主机IP#；C. 致谢#；D. 港口 ＃ 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29533,7 +29533,7 @@ window.COURSE = {
         "Server name",
         "Ethernet address"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确答案是 B. IP地址。该选项符合题意；A. TCP端口号；C. 服务器名称；D. 以太网地址 与题意不符。 考点：第5章 传输层、TCP、DNS、HTTP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29572,7 +29572,7 @@ window.COURSE = {
         "stop and wait",
         "collision avoided"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确答案是 C. 停下来等待。该选项符合题意；A. 返回-N；B. 路由和交换；D. 避免碰撞 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29613,7 +29613,7 @@ window.COURSE = {
         "do not provide bandwidth guarantees",
         "TCP: reliable, in-order delivery"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确答案是 A. 提供延误保证服务。该选项符合题意；B. UDP：不可靠、无序的传送；C. 不提供带宽保证；D. TCP：可靠、按顺序交付 与题意不符。 考点：第5章 传输层、TCP、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29654,7 +29654,7 @@ window.COURSE = {
         "RTT/W",
         "W/RTT"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确答案是 B. 6W/RTT。该选项符合题意；A. 3W/4RTT；C. 实时传输时间/周；D. 实时传输时间 与题意不符。 考点：第5章 传输层、TCP、性能计算。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29696,7 +29696,7 @@ window.COURSE = {
         "datagrams “reassembled” at every router",
         "large IP datagram is divided within net"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确选项是 A. 网络链路有MTU、B. 不同的链路类型，不同的MTU、D. 大型 IP 数据报在网络内划分。多选题需要选全所有符合题意的选项，漏选或多选均不得分。 考点：第4章 网络层、IP 分片。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29738,7 +29738,7 @@ window.COURSE = {
         "Switching fabrics",
         "Input ports"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确选项是 A. 路由处理器、B. 输出端口、C. 交换结构、D. 输入端口。多选题需要选全所有符合题意的选项，漏选或多选均不得分。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4.",
       "image": "assets/figures/router-architecture.png",
       "imageId": "FIG-BK-C3-136"
@@ -29782,7 +29782,7 @@ window.COURSE = {
         "reduced the computers that have access to the Internet",
         "shortage should be solved by IPv6"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确选项是 A. 违反端到端论证、B. 路由器最多只能处理第 3 层地址、D. IPv6应解决短缺问题。多选题需要选全所有符合题意的选项，漏选或多选均不得分。 考点：第4章 网络层、IP 地址与子网。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29823,7 +29823,7 @@ window.COURSE = {
         "Receiver only sends cumulative ack",
         "May receive duplicate ACKs"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确选项是 A. 典型的流水线协议、C. 接收方仅发送累积确认、D. 可能会收到重复的 ACK。多选题需要选全所有符合题意的选项，漏选或多选均不得分。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29865,7 +29865,7 @@ window.COURSE = {
         "DHCP repair",
         "DHCP discover"
       ],
-      "explanation_zh": "答案与解析见题库原始文档：C3+C4。",
+      "explanation_zh": "正确选项是 A. DHCP 报价、B. DHCP 确认、D. DHCP 发现。多选题需要选全所有符合题意的选项，漏选或多选均不得分。 考点：第4章 网络层、IP 地址与子网。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
