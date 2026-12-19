@@ -920,7 +920,8 @@ window.COURSE = {
         "If H1 sends 15kb of data to H2, message switching saves more time than circuit switching."
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD11-13",
@@ -1051,7 +1052,8 @@ window.COURSE = {
         "80.10ms"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD11-16",
@@ -1094,7 +1096,8 @@ window.COURSE = {
         "1000Mb/s 1000Mb/s Router 1000Mb/s 10Mb/s IMb/s 10Mb/s HI Router Router 100Mb/s 100Mb/s H2 Router"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD11-17",
@@ -1136,7 +1139,8 @@ window.COURSE = {
         "Tps>TMs>Tcs"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.1节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD12-01",
@@ -1562,7 +1566,8 @@ window.COURSE = {
         "I, II and III"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》1.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 1.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD12-11",
@@ -3695,7 +3700,8 @@ window.COURSE = {
         "80kb/s"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》2.1节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 2.1 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD21-24",
@@ -6726,37 +6732,37 @@ window.COURSE = {
         "architecture"
       ],
       "difficulty": 2,
-      "stem": "【2023统考真题】假设通过同一条信道，数据链路层分别采用停止-等待协议、GBN 协 议和SR 协议(发送窗口和接收窗口相等)传输数据，三个协议的数据帧长相同，忽略 确认帧长，帧序号位数为3比特。若对应三个协议的发送方最大信道利用率分别是U?、 U?和U?,则U?、U?和U?满足的关系是()。",
+      "stem": "帧序号为 3 位，帧长相同，忽略确认帧长度。停止等待、GBN、SR（收发窗口相等）的最大信道利用率依次为 U1、U2、U3，关系是？",
       "options": [
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?"
+        "U1 ≤ U2 ≤ U3",
+        "U1 ≤ U3 ≤ U2",
+        "U2 ≤ U1 ≤ U3",
+        "U3 ≤ U2 ≤ U1"
       ],
       "answer": [
         "B"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》3.4节答案与解析。",
+      "explanation": "Window limits are 1, 7 and 4. Utilization is nondecreasing up to saturation.",
       "source": "王道 · 3.4 流量控制与可靠传输",
       "wangdao": true,
       "section": "3.4",
       "knowledge": "sec3-4",
-      "stem_zh": "【2023统考真题】假设通过同一条信道，数据链路层分别采用停止-等待协议、GBN 协 议和SR 协议(发送窗口和接收窗口相等)传输数据，三个协议的数据帧长相同，忽略 确认帧长，帧序号位数为3比特。若对应三个协议的发送方最大信道利用率分别是U?、 U?和U?,则U?、U?和U?满足的关系是()。",
-      "stem_en": "[2023 Unified Examination Real Questions] Assume that through the same channel, the data link layer uses the stop-wait protocol, the GBN protocol and the SR protocol (the sending window and the receiving window are equal) to transmit data. The data frame lengths of the three protocols are the same, the acknowledgment frame length is ignored, and the frame sequence number is 3 bits. If the maximum channel utilization of the sender corresponding to the three protocols is U?, U? and U? respectively, then the relationship satisfied by U?, U? and U? is ().",
+      "stem_zh": "帧序号为 3 位，帧长相同，忽略确认帧长度。停止等待、GBN、SR（收发窗口相等）的最大信道利用率依次为 U1、U2、U3，关系是？",
+      "stem_en": "For 3-bit sequence numbers, equal frames and negligible ACK size, compare maximum utilization for stop-and-wait (U1), GBN (U2) and equal-window SR (U3).",
       "options_zh": [
-        "U?≤U?≤U？",
-        "U?≤U?≤U？",
-        "U?≤U?≤U？",
-        "U?≤U?≤U？"
+        "U1 ≤ U2 ≤ U3",
+        "U1 ≤ U3 ≤ U2",
+        "U2 ≤ U1 ≤ U3",
+        "U3 ≤ U2 ≤ U1"
       ],
       "options_en": [
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?",
-        "U?≤U?≤U?"
+        "U1 ≤ U2 ≤ U3",
+        "U1 ≤ U3 ≤ U2",
+        "U2 ≤ U1 ≤ U3",
+        "U3 ≤ U2 ≤ U1"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_zh": "最大发送窗口分别为 1、7、4，利用率随窗口增大而不减，最高为 100%。",
+      "explanation_en": "Window limits are 1, 7 and 4. Utilization is nondecreasing up to saturation."
     },
     {
       "id": "WD34-31",
@@ -6799,7 +6805,8 @@ window.COURSE = {
         "F4,F1"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD35-01",
@@ -7582,37 +7589,37 @@ window.COURSE = {
         "sec3-5"
       ],
       "difficulty": 2,
-      "stem": "站",
+      "stem": "CDMA 中 A、B、C 的码片依次为 (+1,-1,-1,+1)、(-1,+1,-1,+1)、(+1,+1,+1,+1)。D 收到 (3,-1,1,1)，三站分别发送了什么比特？",
       "options": [
-        "",
-        "",
-        "D通过CDMA共享链路，A、B、C要向D发送数据，A、B、C的码片 序列分别是(+1,-1,-1,+1)、(-1,+1,-1,+1)和(+1,+1,+1,+1)。若D从链路上收 到的序列是(3,-1,1,1),则A、B、C发送的数据分别是()。 A. 1,0,1 B. 0,0,1 C. 1,0,0",
+        "1,0,1",
+        "0,0,1",
+        "1,0,0",
         "0,1,0"
       ],
       "answer": [
         "A"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》3.5节答案与解析。",
+      "explanation": "Normalized dot products are +1, -1, +1, giving 1, 0, 1.",
       "source": "王道 · 3.5 介质访问控制",
       "wangdao": true,
       "section": "3.5",
       "knowledge": "sec3-5",
-      "stem_zh": "站",
-      "stem_en": "stand",
+      "stem_zh": "CDMA 中 A、B、C 的码片依次为 (+1,-1,-1,+1)、(-1,+1,-1,+1)、(+1,+1,+1,+1)。D 收到 (3,-1,1,1)，三站分别发送了什么比特？",
+      "stem_en": "CDMA codes A, B, C are (+1,-1,-1,+1), (-1,+1,-1,+1), (+1,+1,+1,+1). Decode (3,-1,1,1).",
       "options_zh": [
-        "",
-        "",
-        "D通过CDMA共享链路，A、B、C要向D发送数据，A、B、C的码片 序列分别是(+1,-1,-1,+1)、(-1,+1,-1,+1)和(+1,+1,+1,+1)。若D从链路上收 到的序列是(3,-1,1,1),则A、B、C发送的数据分别是()。 A. 1,0,1 B. 0,0,1 C. 1,0,0",
+        "1,0,1",
+        "0,0,1",
+        "1,0,0",
         "0,1,0"
       ],
       "options_en": [
-        "",
-        "",
-        "D shares the link through CDMA. A, B, and C want to send data to D. The chip sequences of A, B, and C are (+1,-1,-1,+1), (-1,+1,-1,+1), and (+1,+1,+1,+1) respectively. If the sequence received by D from the link is (3,-1,1,1), then the data sent by A, B, and C are () respectively. A. 1,0,1 B. 0,0,1 C. 1,0,0",
+        "1,0,1",
+        "0,0,1",
+        "1,0,0",
         "0,1,0"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.5节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_zh": "分别做内积并除以 4，得到 +1、-1、+1，对应 1、0、1。",
+      "explanation_en": "Normalized dot products are +1, -1, +1, giving 1, 0, 1."
     },
     {
       "id": "WD35-20",
@@ -7665,37 +7672,37 @@ window.COURSE = {
         "sec3-5"
       ],
       "difficulty": 2,
-      "stem": "【2014统考真题】站",
+      "stem": "【2014统考真题】站A、B、C通过CDMA共享链路，A、B、C的码片序列分别是(1,1, 1,1)、(1,-1,1,-1)和(1,1,-1,-1)。若C从链路上收到的序列是(2,0,2,0,0,-2,0,-2,0,2, 0,2),则C收到A发送的数据是()。",
       "options": [
-        "",
-        "C通过CDMA共享链路，A、B、C的码片序列分别是(1,1, 1,1)、(1,-1,1,-1)和(1,1,-1,-1)。若C从链路上收到的序列是(2,0,2,0,0,-2,0,-2,0,2, 0,2),则C收到A发送的数据是()。 A.000 B. 101",
+        "000",
+        "101",
         "110",
         "111"
       ],
       "answer": [
         "B"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》3.5节答案与解析。",
+      "explanation": "Normalized correlations with A are +1, -1, +1: 101.",
       "source": "王道 · 3.5 介质访问控制",
       "wangdao": true,
       "section": "3.5",
       "knowledge": "sec3-5",
-      "stem_zh": "【2014统考真题】站",
-      "stem_en": "【2014 Unified Examination Real Questions】Website",
+      "stem_zh": "【2014统考真题】站A、B、C通过CDMA共享链路，A、B、C的码片序列分别是(1,1, 1,1)、(1,-1,1,-1)和(1,1,-1,-1)。若C从链路上收到的序列是(2,0,2,0,0,-2,0,-2,0,2, 0,2),则C收到A发送的数据是()。",
+      "stem_en": "CDMA codes A, B, C are (1,1,1,1), (1,-1,1,-1), (1,1,-1,-1). C receives (2,0,2,0,0,-2,0,-2,0,2,0,2). Decode A.",
       "options_zh": [
-        "",
-        "C通过CDMA共享链路，A、B、C的码片序列分别是(1,1, 1,1)、(1,-1,1,-1)和(1,1,-1,-1)。若C从链路上收到的序列是(2,0,2,0,0,-2,0,-2,0,2, 0,2),则C收到A发送的数据是()。 A.000 B. 101",
+        "000",
+        "101",
         "110",
         "111"
       ],
       "options_en": [
-        "",
-        "C shares the link through CDMA. The chip sequences of A, B, and C are (1,1, 1,1), (1,-1,1,-1), and (1,1,-1,-1) respectively. If the sequence received by C from the link is (2,0,2,0,0,-2,0,-2,0,2, 0,2), then the data sent by C received by A is (). A.000 B.101",
+        "000",
+        "101",
         "110",
         "111"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.5节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.5 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_zh": "每四个码片与 A 的码片序列做内积再除以 4，得到 1、-1、1，解码为 101。",
+      "explanation_en": "Normalized correlations with A are +1, -1, +1: 101."
     },
     {
       "id": "WD36-01",
@@ -9011,7 +9018,8 @@ window.COURSE = {
         "MACB,BSSID2,MAC?"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.6节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD36-32",
@@ -9440,7 +9448,8 @@ window.COURSE = {
         "512m Switch Hub192.168.3.254 H4 R2 E1 192.168.3.252 H3HI H2 192.168.3.251 192.168.3.2 192.168.3.3"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.6节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD36-42",
@@ -9656,7 +9665,8 @@ window.COURSE = {
         "IFS4"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.6节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.6 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD36-47",
@@ -10858,7 +10868,8 @@ window.COURSE = {
         "500Mb/s,1100Mb/s,500Mb/s"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.8节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.8 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.8 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD38-14",
@@ -11046,8 +11057,13 @@ window.COURSE = {
         "architecture"
       ],
       "difficulty": 2,
-      "stem": "某以太网如下图所示，假设交换机1和交换机2的交换表初始为空，各主机之间依次进 行以下通信：A→B、H→A、E→X、X→E,则关于上述通信过程叙述错误的是( )。 交换机1 交换机2 1 交换表 4 B F 口 交换表 4 集线器 地址 接口 地址 接口 2 5 G G 2 5 D 3 6 3 6 A.当A→B时，除A外的全部主机都能收到A发送的帧 B.当H→A时，仅A能收到H发送的帧 C.当E→X时，仅X能收到E发送的帧 D.当X→E时，交换机2收不到X发送的帧",
-      "options": [],
+      "stem": "某以太网如下图所示，假设交换机1和交换机2的交换表初始为空，各主机之间依次进 行以下通信：A→B、H→A、E→X、X→E,则关于上述通信过程叙述错误的是( )。",
+      "options": [
+        "当A→B时，除A外的全部主机都能收到A发送的帧",
+        "当H→A时，仅A能收到H发送的帧",
+        "当E→X时，仅X能收到E发送的帧",
+        "当X→E时，交换机2收不到X发送的帧"
+      ],
       "answer": [
         "C"
       ],
@@ -11056,12 +11072,18 @@ window.COURSE = {
       "wangdao": true,
       "section": "3.8",
       "knowledge": "sec3-8",
-      "stem_zh": "某以太网如下图所示，假设交换机1和交换机2的交换表初始为空，各主机之间依次进 行以下通信：A→B、H→A、E→X、X→E,则关于上述通信过程叙述错误的是( )。 交换机1 交换机2 1 交换表 4 B F 口 交换表 4 集线器 地址 接口 地址 接口 2 5 G G 2 5 D 3 6 3 6 A.当A→B时，除A外的全部主机都能收到A发送的帧 B.当H→A时，仅A能收到H发送的帧 C.当E→X时，仅X能收到E发送的帧 D.当X→E时，交换机2收不到X发送的帧",
+      "stem_zh": "某以太网如下图所示，假设交换机1和交换机2的交换表初始为空，各主机之间依次进 行以下通信：A→B、H→A、E→X、X→E,则关于上述通信过程叙述错误的是( )。",
       "stem_en": "An Ethernet network is shown in the figure below. Assume that the switching tables of switch 1 and switch 2 are initially empty, and the following communications are performed between hosts in sequence: A→B, H→A, E→X, X→E. The wrong description of the above communication process is (). Switch 1 Switch 2 1 Switching table 4 B F port Switching table 4 Hub Address Interface Address Interface 2 5 G G 2 5 D 3 6 3 6 A. When A→B, all hosts except A can receive the frame sent by A. B. When H→A, only A can receive the frame sent by H. C. When E→X, only X can receive the frame sent by E. D. When X→E, switch 2 cannot receive the frame sent by X",
-      "options_zh": [],
+      "options_zh": [
+        "当A→B时，除A外的全部主机都能收到A发送的帧",
+        "当H→A时，仅A能收到H发送的帧",
+        "当E→X时，仅X能收到E发送的帧",
+        "当X→E时，交换机2收不到X发送的帧"
+      ],
       "options_en": [],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》3.8节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.8 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 3.8 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD38-19",
@@ -12468,10 +12490,10 @@ window.COURSE = {
         "片偏移"
       ],
       "options_en": [
-        "Overall length",
-        "Logo",
-        "Logo",
-        "Chip offset"
+        "Total Length",
+        "Identification",
+        "Flags",
+        "Fragment Offset"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
       "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
@@ -13119,22 +13141,37 @@ window.COURSE = {
         "ip-addressing"
       ],
       "difficulty": 2,
-      "stem": "一台主机有两个IP地址，一个地址是192.168.11.25,另一个地址可能是( )。 A. 192.168.11.0 B. 192.168.11.26 . 192.168.13.25 D. 192.168.11.24",
-      "options": [],
+      "stem": "主机的两个接口分别位于不同的 /24 子网，一个地址是 192.168.11.25，另一个可能是？",
+      "options": [
+        "192.168.11.0",
+        "192.168.11.26",
+        "192.168.13.25",
+        "192.168.11.24"
+      ],
       "answer": [
         "C"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
+      "explanation": "Only C is outside 192.168.11.0/24.",
       "source": "王道 · 4.2 IPv4",
       "wangdao": true,
       "section": "4.2",
       "knowledge": "sec4-2",
-      "stem_zh": "一台主机有两个IP地址，一个地址是192.168.11.25,另一个地址可能是( )。 A. 192.168.11.0 B. 192.168.11.26 . 192.168.13.25 D. 192.168.11.24",
-      "stem_en": "A host has two IP addresses, one address is 192.168.11.25, and the other address may be (). A. 192.168.11.0 B. 192.168.11.26 . 192.168.13.25 D. 192.168.11.24",
-      "options_zh": [],
-      "options_en": [],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "stem_zh": "主机的两个接口分别位于不同的 /24 子网，一个地址是 192.168.11.25，另一个可能是？",
+      "stem_en": "Two interfaces are on different /24 networks. One address is 192.168.11.25. Which can be the other?",
+      "options_zh": [
+        "192.168.11.0",
+        "192.168.11.26",
+        "192.168.13.25",
+        "192.168.11.24"
+      ],
+      "options_en": [
+        "192.168.11.0",
+        "192.168.11.26",
+        "192.168.13.25",
+        "192.168.11.24"
+      ],
+      "explanation_zh": "只有 C 的前三个字节不同于已知前缀。",
+      "explanation_en": "Only C is outside 192.168.11.0/24."
     },
     {
       "id": "WD42-24",
@@ -13490,22 +13527,37 @@ window.COURSE = {
         "ip-addressing"
       ],
       "difficulty": 2,
-      "stem": "主机A和主机B的IP地址分别为216.12.31.20和216.13.32.21,要想让A和B工作在 同一个IP子网内，应该给它们分配的子网掩码是( )。 A. 255.255.255.0 B 255.255.0.0 C. 255.255.255.255 D. 255.0.0.0",
-      "options": [],
+      "stem": "216.12.31.20 和 216.13.32.21 使用哪个掩码可位于同一子网？",
+      "options": [
+        "255.255.255.0",
+        "255.255.0.0",
+        "255.255.255.255",
+        "255.0.0.0"
+      ],
       "answer": [
         "D"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
+      "explanation": "Only /8 among the choices covers both addresses.",
       "source": "王道 · 4.2 IPv4",
       "wangdao": true,
       "section": "4.2",
       "knowledge": "sec4-2",
-      "stem_zh": "主机A和主机B的IP地址分别为216.12.31.20和216.13.32.21,要想让A和B工作在 同一个IP子网内，应该给它们分配的子网掩码是( )。 A. 255.255.255.0 B 255.255.0.0 C. 255.255.255.255 D. 255.0.0.0",
-      "stem_en": "The IP addresses of host A and host B are 216.12.31.20 and 216.13.32.21 respectively. If you want A and B to work in the same IP subnet, the subnet mask that should be assigned to them is ( ). A. 255.255.255.0 B 255.255.0.0 C. 255.255.255.255 D. 255.0.0.0",
-      "options_zh": [],
-      "options_en": [],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "stem_zh": "216.12.31.20 和 216.13.32.21 使用哪个掩码可位于同一子网？",
+      "stem_en": "Which mask places 216.12.31.20 and 216.13.32.21 on the same subnet?",
+      "options_zh": [
+        "255.255.255.0",
+        "255.255.0.0",
+        "255.255.255.255",
+        "255.0.0.0"
+      ],
+      "options_en": [
+        "255.255.255.0",
+        "255.255.0.0",
+        "255.255.255.255",
+        "255.0.0.0"
+      ],
+      "explanation_zh": "第二个字节不同，给定选项中只有 /8 能覆盖两者。",
+      "explanation_en": "Only /8 among the choices covers both addresses."
     },
     {
       "id": "WD42-34",
@@ -14014,7 +14066,8 @@ window.COURSE = {
         "If H3 sends data to H4, H3 can receive the ARP response message from H4."
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD42-46",
@@ -14571,7 +14624,8 @@ window.COURSE = {
         "H3 cannot perform normal IP communication with H4"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD42-59",
@@ -14789,7 +14843,8 @@ window.COURSE = {
         "00-1a-2b-3c-4d-51,00-a1-b2-c3-d4-61"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD42-64",
@@ -15002,7 +15057,8 @@ window.COURSE = {
         "255.255.255.224,192.168.1.62"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD42-69",
@@ -15015,22 +15071,37 @@ window.COURSE = {
         "routing"
       ],
       "difficulty": 2,
-      "stem": "【2023统考真题】某网络拓扑如下图所示，其中路由器R2实现NAT 功能。若主机H 向 Internet发送1个IP分组，则经过R2转发后，该IP分组的源IP地址是()。 NAT Internet 195.123.0.34/30 192.168.0.1RL R2 H 192.168.0.3 A.195.123.0.33 B. 195.123.0.35 . 192.168.0.1 D. 192.168.0.3",
-      "options": [],
+      "stem": "R2 为 192.168.0.3 做源 NAT，公网链路对端为 195.123.0.34/30。使用 R2 公网接口地址转换后源地址为？",
+      "options": [
+        "195.123.0.33",
+        "195.123.0.35",
+        "192.168.0.1",
+        "192.168.0.3"
+      ],
       "answer": [
         "A"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
+      "explanation": "The /30 has hosts .33 and .34; the peer uses .34.",
       "source": "王道 · 4.2 IPv4",
       "wangdao": true,
       "section": "4.2",
       "knowledge": "sec4-2",
-      "stem_zh": "【2023统考真题】某网络拓扑如下图所示，其中路由器R2实现NAT 功能。若主机H 向 Internet发送1个IP分组，则经过R2转发后，该IP分组的源IP地址是()。 NAT Internet 195.123.0.34/30 192.168.0.1RL R2 H 192.168.0.3 A.195.123.0.33 B. 195.123.0.35 . 192.168.0.1 D. 192.168.0.3",
-      "stem_en": "[2023 Unified Examination Real Questions] A certain network topology is shown in the figure below, in which router R2 implements the NAT function. If host H sends an IP packet to the Internet, after being forwarded by R2, the source IP address of the IP packet is (). NAT Internet 195.123.0.34/30 192.168.0.1RL R2 H 192.168.0.3 A.195.123.0.33 B. 195.123.0.35 . 192.168.0.1 D. 192.168.0.3",
-      "options_zh": [],
-      "options_en": [],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "stem_zh": "R2 为 192.168.0.3 做源 NAT，公网链路对端为 195.123.0.34/30。使用 R2 公网接口地址转换后源地址为？",
+      "stem_en": "R2 performs source NAT for 192.168.0.3 using its public interface. Its peer is 195.123.0.34/30. What is the translated source?",
+      "options_zh": [
+        "195.123.0.33",
+        "195.123.0.35",
+        "192.168.0.1",
+        "192.168.0.3"
+      ],
+      "options_en": [
+        "195.123.0.33",
+        "195.123.0.35",
+        "192.168.0.1",
+        "192.168.0.3"
+      ],
+      "explanation_zh": "该 /30 的可用地址为 .33 和 .34，对端占用 .34。",
+      "explanation_en": "The /30 has hosts .33 and .34; the peer uses .34.",
       "image": "assets/figures/wd-WD42-69.png",
       "imageId": "FIG-WD42-69"
     },
@@ -15117,7 +15188,8 @@ window.COURSE = {
         "192.168.3.129,00-08-6E-05-A7-82,14:52:00 convex convex convex"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD42-72",
@@ -15160,7 +15232,8 @@ window.COURSE = {
         "255.255.255.255,192.168.5.9"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.2节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.2 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD43-01",
@@ -16366,22 +16439,37 @@ window.COURSE = {
         "routing"
       ],
       "difficulty": 2,
-      "stem": "考虑如下图所示的子网，该子网使用了距离-向量算法，下面的向量刚刚到达路由器C: 来自B的向量为(5,0,8,12,6,2);来自D的向量为(16,12,6,0,9,10);来自E的向量为 (7,6,3,9,0,4)。经过测量，C到B、D和E的延迟分别为6、3和5,则C到达所有节 点的最短路径是( )。 B CO O O ODA O O E F A.(5,6,0,9,6,2) B.(11,6,0,3,5,8) C.(5,11,0,12,8,9) D.(11,8,0,7,4,9)",
-      "options": [],
+      "stem": "考虑一个子网，该子网使用了距离-向量算法，下面的向量刚刚到达路由器C: 来自B的向量为(5,0,8,12,6,2);来自D的向量为(16,12,6,0,9,10);来自E的向量为 (7,6,3,9,0,4)。经过测量，C到B、D和E的延迟分别为6、3和5,则C到达所有节 点的最短路径是( )。",
+      "options": [
+        "(5,6,0,9,6,2)",
+        "(11,6,0,3,5,8)",
+        "(5,11,0,12,8,9)",
+        "(11,8,0,7,4,9)"
+      ],
       "answer": [
         "B"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
+      "explanation": "Add link costs and take column minima, with zero distance to C.",
       "source": "王道 · 4.4 路由算法与协议",
       "wangdao": true,
       "section": "4.4",
       "knowledge": "sec4-4",
-      "stem_zh": "考虑如下图所示的子网，该子网使用了距离-向量算法，下面的向量刚刚到达路由器C: 来自B的向量为(5,0,8,12,6,2);来自D的向量为(16,12,6,0,9,10);来自E的向量为 (7,6,3,9,0,4)。经过测量，C到B、D和E的延迟分别为6、3和5,则C到达所有节 点的最短路径是( )。 B CO O O ODA O O E F A.(5,6,0,9,6,2) B.(11,6,0,3,5,8) C.(5,11,0,12,8,9) D.(11,8,0,7,4,9)",
-      "stem_en": "Consider the subnet shown in the figure below, which uses the distance-vector algorithm. The following vectors have just arrived at router C: The vector from B is (5,0,8,12,6,2); the vector from D is (16,12,6,0,9,10); and the vector from E is (7,6,3,9,0,4). After measurement, the delays from C to B, D and E are 6, 3 and 5 respectively, then the shortest path from C to all nodes is (). B CO O O ODA O O E F A.(5,6,0,9,6,2) B.(11,6,0,3,5,8) C.(5,11,0,12,8,9) D.(11,8,0,7,4,9)",
-      "options_zh": [],
-      "options_en": [],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "stem_zh": "考虑一个子网，该子网使用了距离-向量算法，下面的向量刚刚到达路由器C: 来自B的向量为(5,0,8,12,6,2);来自D的向量为(16,12,6,0,9,10);来自E的向量为 (7,6,3,9,0,4)。经过测量，C到B、D和E的延迟分别为6、3和5,则C到达所有节 点的最短路径是( )。",
+      "stem_en": "At C, costs to B,D,E are 6,3,5. Their vectors in A-F order are (5,0,8,12,6,2), (16,12,6,0,9,10), (7,6,3,9,0,4). Find the updated vector.",
+      "options_zh": [
+        "(5,6,0,9,6,2)",
+        "(11,6,0,3,5,8)",
+        "(5,11,0,12,8,9)",
+        "(11,8,0,7,4,9)"
+      ],
+      "options_en": [
+        "(5,6,0,9,6,2)",
+        "(11,6,0,3,5,8)",
+        "(5,11,0,12,8,9)",
+        "(11,8,0,7,4,9)"
+      ],
+      "explanation_zh": "各向量加对应链路代价，逐列取最小值，自身距离置零。",
+      "explanation_en": "Add link costs and take column minima, with zero distance to C."
     },
     {
       "id": "WD44-23",
@@ -16514,7 +16602,8 @@ window.COURSE = {
         "17 In the figure: Internet R1~R3 are routers; 130.18.10.1 RI Switch is a 100Base-T switch; Web server S 20113.9 Hub is a 100Base-T hub; the default domain name service NATLO servers of hosts HI~H3 are configured as 201.1.1.1. 20L1.1.024 E0( LI 201,131R2 R3 20L1.20/25 EI 192.168 3.254 Switch Hub H4 1921683.252 DNS Server H201.1.1.1 HI H2 192168.3.251 192168.3.2 1921683.3"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD44-26",
@@ -16571,37 +16660,37 @@ window.COURSE = {
         "routing"
       ],
       "difficulty": 2,
-      "stem": "【2021统考真题】某网络中的所有路由器均采用距离-向量算法计算路由。若路由器E 与邻居路由器",
+      "stem": "【2021统考真题】某网络中的所有路由器均采用距离-向量算法计算路由。若路由器E 与邻居路由器A、B、C和D之间的直接链路距离分别是8、10、12和6,且E收到邻 居路由器的距离向量如下表所示，则路由器E更新后，到达目的网络Net1～Net4的距 离分别是( )。 目的网络 A的距离向量 B的距离向量 C的距离向量 D的距离向量 Net1 1 23 20 22 Net2 12 35 30 28 Net3 24 18 16 36 Net4 36 30 8 24",
       "options": [
-        "",
-        "C和D之间的直接链路距离分别是8、10、12和6,且E收到邻 居路由器的距离向量如下表所示，则路由器E更新后，到达目的网络Net1～Net4的距 离分别是( )。 目的网络 A的距离向量 B的距离向量 C的距离向量 D的距离向量 Net1 1 23 20 22 Net2 12 35 30 28 Net3 24 18 16 36 Net4 36 30 8 24 A.9,10,12,6 B. 9,10,28,20",
+        "9,10,12,6",
+        "9,10,28,20",
         "9,20,12,20",
         "9,20,28,20"
       ],
       "answer": [
         "D"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
+      "explanation": "Add (8,10,12,6) to each row and take its minimum: 9,20,28,20.",
       "source": "王道 · 4.4 路由算法与协议",
       "wangdao": true,
       "section": "4.4",
       "knowledge": "sec4-4",
-      "stem_zh": "【2021统考真题】某网络中的所有路由器均采用距离-向量算法计算路由。若路由器E 与邻居路由器",
-      "stem_en": "[2021 Unified Examination Real Questions] All routers in a certain network use the distance-vector algorithm to calculate routes. If router E and neighbor router",
+      "stem_zh": "【2021统考真题】某网络中的所有路由器均采用距离-向量算法计算路由。若路由器E 与邻居路由器A、B、C和D之间的直接链路距离分别是8、10、12和6,且E收到邻 居路由器的距离向量如下表所示，则路由器E更新后，到达目的网络Net1～Net4的距 离分别是( )。 目的网络 A的距离向量 B的距离向量 C的距离向量 D的距离向量 Net1 1 23 20 22 Net2 12 35 30 28 Net3 24 18 16 36 Net4 36 30 8 24",
+      "stem_en": "E has link costs (8,10,12,6) to A-D. Their advertised costs by destination are Net1 (1,23,20,22), Net2 (12,35,30,28), Net3 (24,18,16,36), Net4 (36,30,8,24). Find the updated costs at E.",
       "options_zh": [
-        "",
-        "C和D之间的直接链路距离分别是8、10、12和6,且E收到邻 居路由器的距离向量如下表所示，则路由器E更新后，到达目的网络Net1～Net4的距 离分别是( )。 目的网络 A的距离向量 B的距离向量 C的距离向量 D的距离向量 Net1 1 23 20 22 Net2 12 35 30 28 Net3 24 18 16 36 Net4 36 30 8 24 A.9,10,12,6 B. 9,10,28,20",
+        "9,10,12,6",
+        "9,10,28,20",
         "9,20,12,20",
         "9,20,28,20"
       ],
       "options_en": [
-        "",
-        "The direct link distances between C and D are 8, 10, 12 and 6 respectively, and the distance vector received by E from the neighboring router is as shown in the following table, then after router E is updated, the distance to the destination network Net1~Net4 is () respectively. Destination network Distance vector of A Distance vector of B Distance vector of C Distance vector of D Net1 1 23 20 22 Net2 12 35 30 28 Net3 24 18 16 36 Net4 36 30 8 24 A.9,10,12,6 B. 9,10,28,20",
+        "9,10,12,6",
+        "9,10,28,20",
         "9,20,12,20",
         "9,20,28,20"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_zh": "每行分别加上 (8,10,12,6)，逐行取最小值得 9、20、28、20。",
+      "explanation_en": "Add (8,10,12,6) to each row and take its minimum: 9,20,28,20."
     },
     {
       "id": "WD45-01",
@@ -17668,7 +17757,8 @@ window.COURSE = {
         "Congestion may occur on both the R1-R2 link and the R2-R4 link"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.7节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD47-19",
@@ -17800,7 +17890,8 @@ window.COURSE = {
         "4,4"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》4.7节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 4.7 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD51-01",
@@ -21009,37 +21100,37 @@ window.COURSE = {
         "architecture"
       ],
       "difficulty": 2,
-      "stem": "【2019统考真题】某客户通过一个TCP连接向服务器发送数据的部分过程如下图所示。 客户在 to时刻第一次收到确认序号 ack_seq=100的段，并发送序号seq=100的段，但 发生丢失。若TCP支持快速重传，则客户重新发送seq=100段的时刻是()。",
+      "stem": "t0 收到 ACK=100 后发送的 seq=100 段丢失。t1、t2、t3 依次收到重复 ACK=100，t4 超时。何时快速重传？",
       "options": [
-        "t?",
-        "I?",
-        "t?",
-        "t? 服务器 客户 ack seg=100 1o Seq=100seq=200 丢失 seq=300 seq=400 ack seg=1001?+ ack seg=100 I2 ack seg=100 1t4 t时刻seq=100段超时 时间"
+        "t1",
+        "t2",
+        "t3",
+        "t4"
       ],
       "answer": [
         "C"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
+      "explanation": "The third duplicate ACK triggers fast retransmit.",
       "source": "王道 · 5.3 TCP",
       "wangdao": true,
       "section": "5.3",
       "knowledge": "sec5-3",
-      "stem_zh": "【2019统考真题】某客户通过一个TCP连接向服务器发送数据的部分过程如下图所示。 客户在 to时刻第一次收到确认序号 ack_seq=100的段，并发送序号seq=100的段，但 发生丢失。若TCP支持快速重传，则客户重新发送seq=100段的时刻是()。",
-      "stem_en": "[2019 Unified Examination Real Questions] Part of the process of a customer sending data to the server through a TCP connection is shown in the figure below. The client received the segment with confirmation sequence number ack_seq=100 for the first time at time to, and sent the segment with sequence number seq=100, but it was lost. If TCP supports fast retransmission, the time when the client resends seq=100 segments is ().",
+      "stem_zh": "t0 收到 ACK=100 后发送的 seq=100 段丢失。t1、t2、t3 依次收到重复 ACK=100，t4 超时。何时快速重传？",
+      "stem_en": "After ACK=100 at t0, segment 100 is lost. Duplicate ACKs arrive at t1, t2 and t3. Timeout is at t4. When is fast retransmit triggered?",
       "options_zh": [
-        "t?",
-        "I?",
-        "t?",
-        "t? 服务器 客户 ack seg=100 1o Seq=100seq=200 丢失 seq=300 seq=400 ack seg=1001?+ ack seg=100 I2 ack seg=100 1t4 t时刻seq=100段超时 时间"
+        "t1",
+        "t2",
+        "t3",
+        "t4"
       ],
       "options_en": [
-        "t?",
-        "I?",
-        "t?",
-        "t? Server client ack seg=100 1o Seq=100seq=200 lost seq=300 seq=400 ack seg=1001?+ ack seg=100 I2 ack seg=100 1t4 t time seq=100 segment timeout time"
+        "t1",
+        "t2",
+        "t3",
+        "t4"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "explanation_zh": "第三次重复确认触发快速重传。",
+      "explanation_en": "The third duplicate ACK triggers fast retransmit.",
       "image": "assets/figures/wd-WD53-50.png",
       "imageId": "FIG-WD53-50"
     },
@@ -21224,22 +21315,37 @@ window.COURSE = {
         "udp"
       ],
       "difficulty": 2,
-      "stem": "【2021统考真题】若大小为12B的应用层数据分别通过1个UDP数据报和1个TCP段传 输，则该UDP数据报和TCP段实现的有效载荷(应用层数据)最大传输效率分别是( )。 A. 37.5?6.7 . 37.5?7.5 . 60.0?6.7% D.60.0?7.5%",
-      "options": [],
+      "stem": "12 B 应用数据通过 UDP、TCP 发送，最大传输效率依次是？",
+      "options": [
+        "37.5%, 66.7%",
+        "37.5%, 37.5%",
+        "60%, 66.7%",
+        "60%, 37.5%"
+      ],
       "answer": [
         "D"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
+      "explanation": "Minimum headers are 8 and 20 bytes: 12/20 and 12/32.",
       "source": "王道 · 5.3 TCP",
       "wangdao": true,
       "section": "5.3",
       "knowledge": "sec5-3",
-      "stem_zh": "【2021统考真题】若大小为12B的应用层数据分别通过1个UDP数据报和1个TCP段传 输，则该UDP数据报和TCP段实现的有效载荷(应用层数据)最大传输效率分别是( )。 A. 37.5?6.7 . 37.5?7.5 . 60.0?6.7% D.60.0?7.5%",
-      "stem_en": "[2021 Unified Examination Real Questions] If application layer data with a size of 12B is transmitted through 1 UDP datagram and 1 TCP segment respectively, then the maximum transmission efficiency of the payload (application layer data) realized by the UDP datagram and TCP segment is () respectively. A. 37.5?6.7 . 37.5?7.5 . 60.0?6.7% D.60.0?7.5%",
-      "options_zh": [],
-      "options_en": [],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "stem_zh": "12 B 应用数据通过 UDP、TCP 发送，最大传输效率依次是？",
+      "stem_en": "For 12 bytes of application data, what are the maximum UDP and TCP payload efficiencies?",
+      "options_zh": [
+        "37.5%, 66.7%",
+        "37.5%, 37.5%",
+        "60%, 66.7%",
+        "60%, 37.5%"
+      ],
+      "options_en": [
+        "37.5%, 66.7%",
+        "37.5%, 37.5%",
+        "60%, 66.7%",
+        "60%, 37.5%"
+      ],
+      "explanation_zh": "UDP：12/20=60%；TCP：12/32=37.5%。",
+      "explanation_en": "Minimum headers are 8 and 20 bytes: 12/20 and 12/32."
     },
     {
       "id": "WD53-56",
@@ -21456,7 +21562,8 @@ window.COURSE = {
         "5"
       ],
       "explanation_zh": "本题解析见王道《计算机网络考研复习指导》5.3节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 5.3 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\".",
+      "reviewRequired": true
     },
     {
       "id": "WD53-61",
@@ -23031,37 +23138,37 @@ window.COURSE = {
         "architecture"
       ],
       "difficulty": 2,
-      "stem": "SMTP基于传输层的( )协议，POP3基于传输层的()协议。",
+      "stem": "SMTP 和 POP3 依次使用什么传输层协议？",
       "options": [
         "TCP, TCP",
         "TCP, UDP",
-        "UDP,UDP",
-        "UDP,UDP"
+        "UDP, UDP",
+        "UDP, TCP"
       ],
       "answer": [
         "A"
       ],
-      "explanation": "本题解析见王道《计算机网络考研复习指导》6.4节答案与解析。",
+      "explanation": "Both use reliable TCP streams.",
       "source": "王道 · 6.4 电子邮件",
       "wangdao": true,
       "section": "6.4",
       "knowledge": "sec6-4",
-      "stem_zh": "SMTP基于传输层的( )协议，POP3基于传输层的()协议。",
-      "stem_en": "SMTP is based on the transport layer ( ) protocol, and POP3 is based on the transport layer ( ) protocol.",
+      "stem_zh": "SMTP 和 POP3 依次使用什么传输层协议？",
+      "stem_en": "Which transport protocols do SMTP and POP3 use, respectively?",
       "options_zh": [
-        "传输控制协议，传输控制协议",
-        "TCP、UDP",
-        "UDP,UDP",
-        "UDP,UDP"
+        "TCP, TCP",
+        "TCP, UDP",
+        "UDP, UDP",
+        "UDP, TCP"
       ],
       "options_en": [
         "TCP, TCP",
         "TCP, UDP",
-        "UDP,UDP",
-        "UDP,UDP"
+        "UDP, UDP",
+        "UDP, TCP"
       ],
-      "explanation_zh": "本题解析见王道《计算机网络考研复习指导》6.4节答案与解析。",
-      "explanation_en": "For the analysis of this question, please see the answers and analysis in Section 6.4 of Wangdao's \"Computer Network Postgraduate Entrance Examination Review Guide\"."
+      "explanation_zh": "两者都需要 TCP 的可靠字节流。",
+      "explanation_en": "Both use reliable TCP streams."
     },
     {
       "id": "WD64-03",
@@ -24387,7 +24494,7 @@ window.COURSE = {
       "stem_zh": "拼多多希望为每个顾客保留一份购买记录。使用什么技术？",
       "stem_en": "PINDUODUO wants to keep a purchase record for each customer. What technology is used?",
       "options_zh": [
-        "曲奇饼",
+        "Cookie（浏览器 Cookie）",
         "文件传输协议",
         "缓存",
         "域名系统"
@@ -24398,7 +24505,7 @@ window.COURSE = {
         "Cache",
         "DNS"
       ],
-      "explanation_zh": "正确答案是 A. 曲奇饼。该选项符合题意；B. 文件传输协议；C. 缓存；D. 域名系统 与题意不符。 考点：第6章 应用层、DNS、HTTP、FTP。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
+      "explanation_zh": "正确答案是 A. Cookie（浏览器 Cookie）。该选项符合题意；B. 文件传输协议；C. 缓存；D. 域名系统 与题意不符。 考点：第6章 应用层、DNS、HTTP、FTP。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25102,7 +25209,7 @@ window.COURSE = {
       "stem_en": "The media where signals propagate in copper, fiber, coax is:",
       "options_zh": [
         "固体介质",
-        "引导媒体",
+        "导引型传输介质",
         "不受引导的媒体",
         "扭曲的媒体"
       ],
@@ -25112,7 +25219,7 @@ window.COURSE = {
         "unguided media",
         "twisted media"
       ],
-      "explanation_zh": "正确答案是 B. 引导媒体。该选项符合题意；A. 固体介质；C. 不受引导的媒体；D. 扭曲的媒体 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. 导引型传输介质。该选项符合题意；A. 固体介质；C. 不受引导的媒体；D. 扭曲的媒体 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: C1 Understanding the Network_Question Bank."
     },
     {
@@ -25460,7 +25567,7 @@ window.COURSE = {
       "source": "C1 认识网络_题库",
       "wangdao": false,
       "knowledge": "tcp",
-      "stem_zh": "哪种传输协议是无连接的并且不保证交付/订购？",
+      "stem_zh": "哪种传输协议是无连接的并且不保证可靠交付或按序交付？",
       "stem_en": "Which transport protocol is connectionless and does not guarantee delivery/ordering?",
       "options_zh": [
         "传输控制协议",
@@ -25599,7 +25706,7 @@ window.COURSE = {
     },
     {
       "id": "BK-0033",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch6",
       "tags": [
         "ch6",
@@ -25614,9 +25721,11 @@ window.COURSE = {
         "Top-Level Domain Servers are at the top of the DNS hierarchy."
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C"
       ],
-      "explanation": "答案与解析见题库原始文档：DNS练习题（含答案）。",
+      "explanation": "The course includes B. DNS is a distributed directory rooted above TLD servers.",
       "source": "DNS练习题（含答案）",
       "wangdao": false,
       "knowledge": "dns",
@@ -25634,8 +25743,8 @@ window.COURSE = {
         "DNS functions like a directory service.",
         "Top-Level Domain Servers are at the top of the DNS hierarchy."
       ],
-      "explanation_zh": "正确答案是 A. DNS 是一个全球分布的分层命名系统。。该选项符合题意；B. 最好的基础设施往往是看不见的。；C. DNS 的功能类似于目录服务。；D. 顶级域名服务器位于 DNS 层次结构的顶部。 与题意不符。 考点：第6章 应用层、DNS。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: DNS practice questions (including answers)."
+      "explanation_zh": "按课堂口径选 ABC。DNS 是分布式分层目录服务；层级顶端是根服务器，不是 TLD。",
+      "explanation_en": "The course includes B. DNS is a distributed directory rooted above TLD servers."
     },
     {
       "id": "BK-0034",
@@ -25648,9 +25757,9 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "“分而治之”的优点 在计算机网络中，“分而治之”（分层）的优点不包括：",
       "options": [
-        "各层之间独立　",
-        "减少协议数量　",
-        "灵活性好易于实现　",
+        "各层之间独立",
+        "减少协议数量",
+        "灵活性好易于实现",
         "促进标准化"
       ],
       "answer": [
@@ -25663,9 +25772,9 @@ window.COURSE = {
       "stem_zh": "“分而治之”的优点 在计算机网络中，“分而治之”（分层）的优点不包括：",
       "stem_en": "Advantages of \"Divide and Conquer\" In computer networks, the advantages of \"divide and conquer\" (layering) include:",
       "options_zh": [
-        "各层之间独立　",
-        "减少协议数量　",
-        "灵活性好易于实现　",
+        "各层之间独立",
+        "减少协议数量",
+        "灵活性好易于实现",
         "促进标准化"
       ],
       "options_en": [
@@ -25687,9 +25796,9 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "“透明”的含义 （　）指的是用户不需要关心具体的网络传输细节等，只需要使用即可。",
       "options": [
-        "对用户黑盒　",
-        "对用户透明　",
-        "对用户授权　",
+        "对用户黑盒",
+        "对用户透明",
+        "对用户授权",
         "对用户开放"
       ],
       "answer": [
@@ -25702,9 +25811,9 @@ window.COURSE = {
       "stem_zh": "“透明”的含义 （　）指的是用户不需要关心具体的网络传输细节等，只需要使用即可。",
       "stem_en": "The meaning of \"transparent\" ( ) means that users do not need to care about specific network transmission details, etc., they only need to use it.",
       "options_zh": [
-        "对用户黑盒　",
-        "对用户透明　",
-        "对用户授权　",
+        "对用户黑盒",
+        "对用户透明",
+        "对用户授权",
         "对用户开放"
       ],
       "options_en": [
@@ -25726,9 +25835,9 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "一对多通信方式 一个主机发送给指定特征的多个主机的通信方式称为：",
       "options": [
-        "驻播　",
-        "广播　",
-        "组播　",
+        "驻播",
+        "广播",
+        "组播",
         "单播"
       ],
       "answer": [
@@ -25741,9 +25850,9 @@ window.COURSE = {
       "stem_zh": "一对多通信方式 一个主机发送给指定特征的多个主机的通信方式称为：",
       "stem_en": "One-to-many communication method The communication method that one host sends to multiple hosts with specified characteristics is called:",
       "options_zh": [
-        "驻播　",
-        "广播　",
-        "组播　",
+        "驻播",
+        "广播",
+        "组播",
         "单播"
       ],
       "options_en": [
@@ -25808,9 +25917,9 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "运输层 PDU Which TPDU contains the original data from user?（哪个传输层协议数据单元包含来自用户的原始数据）",
       "options": [
-        "Frame　",
-        "Segment　",
-        "Datagram　",
+        "Frame",
+        "Segment",
+        "Datagram",
         "Packet"
       ],
       "answer": [
@@ -25823,9 +25932,9 @@ window.COURSE = {
       "stem_zh": "运输层 PDU Which TPDU contains the original data from user?（哪个传输层协议数据单元包含来自用户的原始数据）",
       "stem_en": "Transport layer PDU Which TPDU contains the original data from user? (Which transport layer protocol data unit contains the original data from the user)",
       "options_zh": [
-        "Frame　",
-        "Segment　",
-        "Datagram　",
+        "Frame",
+        "Segment",
+        "Datagram",
         "Packet"
       ],
       "options_en": [
@@ -25839,7 +25948,7 @@ window.COURSE = {
     },
     {
       "id": "BK-0039",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -25847,24 +25956,27 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "按范围分类 In terms of the range, computer network can be classified into:",
       "options": [
-        "WAN　",
-        "PAN　",
-        "MAN　",
+        "WAN",
+        "PAN",
+        "MAN",
         "LAN"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "PAN, LAN, MAN and WAN describe geographic scope.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "按范围分类 In terms of the range, computer network can be classified into:",
       "stem_en": "In terms of the range, computer network can be classified into:",
       "options_zh": [
-        "WAN　",
-        "PAN　",
-        "MAN　",
+        "WAN",
+        "PAN",
+        "MAN",
         "LAN"
       ],
       "options_en": [
@@ -25873,12 +25985,12 @@ window.COURSE = {
         "MAN",
         "LAN"
       ],
-      "explanation_zh": "正确答案是 A. WAN　。该选项符合题意；B. PAN　；C. MAN　；D. LAN 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "个人、局域、城域和广域均为按覆盖范围划分的网络。",
+      "explanation_en": "PAN, LAN, MAN and WAN describe geographic scope."
     },
     {
       "id": "BK-0040",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch3",
       "tags": [
         "ch3"
@@ -25886,24 +25998,26 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "网络架构组成 计算机网络从架构上可以分为以下几个部分的组合：",
       "options": [
-        "通信链路　",
-        "通信供应商　",
-        "交换节点　",
+        "通信链路",
+        "通信供应商",
+        "交换节点",
         "通信软件"
       ],
       "answer": [
-        "A"
+        "A",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "Links, switching nodes and software are components; a provider is an organization.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "网络架构组成 计算机网络从架构上可以分为以下几个部分的组合：",
       "stem_en": "Network architecture composition Computer network architecture can be divided into a combination of the following parts:",
       "options_zh": [
-        "通信链路　",
-        "通信供应商　",
-        "交换节点　",
+        "通信链路",
+        "通信供应商",
+        "交换节点",
         "通信软件"
       ],
       "options_en": [
@@ -25912,12 +26026,12 @@ window.COURSE = {
         "Switching node",
         "Communication software"
       ],
-      "explanation_zh": "正确答案是 A. 通信链路　。该选项符合题意；B. 通信供应商　；C. 交换节点　；D. 通信软件 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "通信链路、交换节点和通信软件构成网络；供应商是组织。",
+      "explanation_en": "Links, switching nodes and software are components; a provider is an organization."
     },
     {
       "id": "BK-0041",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch4",
       "tags": [
         "ch4"
@@ -25925,24 +26039,27 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "ARPANET 连接机构（1972） By 1972, the ARPANET has already connected institutes of:",
       "options": [
-        "MIT　",
-        "UCLA　",
-        "NOAA　",
+        "MIT",
+        "UCLA",
+        "NOAA",
         "UCSB"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "The course key lists MIT, UCLA, NOAA and UCSB.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "ARPANET 连接机构（1972） By 1972, the ARPANET has already connected institutes of:",
       "stem_en": "ARPANET Connecting Institutions (1972) By 1972, the ARPANET has already connected institutes of:",
       "options_zh": [
-        "MIT　",
-        "UCLA　",
-        "NOAA　",
+        "MIT",
+        "UCLA",
+        "NOAA",
         "UCSB"
       ],
       "options_en": [
@@ -25951,12 +26068,12 @@ window.COURSE = {
         "NOAA",
         "UCSB"
       ],
-      "explanation_zh": "正确答案是 A. MIT　。该选项符合题意；B. UCLA　；C. NOAA　；D. UCSB 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "按 Layer4+5 原卷名单选 MIT、UCLA、NOAA 和 UCSB。",
+      "explanation_en": "The course key lists MIT, UCLA, NOAA and UCSB."
     },
     {
       "id": "BK-0042",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -25964,24 +26081,26 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "Best-effort 同义表述 Which one(s) has the same meaning in computer networks with Best-effort?",
       "options": [
-        "Non-guaranteed　",
-        "尽力而为　",
-        "Max-effort　",
+        "Non-guaranteed",
+        "尽力而为",
+        "Max-effort",
         "QoS"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "This sheet includes Max-effort, unlike the mock exam. Best effort provides no delivery guarantee.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "Best-effort 同义表述 Which one(s) has the same meaning in computer networks with Best-effort?",
       "stem_en": "Best-effort synonymous expression Which one(s) has the same meaning in computer networks with Best-effort?",
       "options_zh": [
-        "Non-guaranteed　",
-        "尽力而为　",
-        "Max-effort　",
+        "Non-guaranteed",
+        "尽力而为",
+        "Max-effort",
         "QoS"
       ],
       "options_en": [
@@ -25990,12 +26109,12 @@ window.COURSE = {
         "Max-effort",
         "QoS"
       ],
-      "explanation_zh": "正确答案是 A. Non-guaranteed　。该选项符合题意；B. 尽力而为　；C. Max-effort　；D. QoS 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "原卷接受 Max-effort，但另一份模拟卷不接受。标准含义是尽力而为，不承诺交付或服务质量。",
+      "explanation_en": "This sheet includes Max-effort, unlike the mock exam. Best effort provides no delivery guarantee."
     },
     {
       "id": "BK-0043",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -26003,24 +26122,25 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "局域网广泛采用的标准 Which standards are widely adopted in LANs (wired and wireless)?",
       "options": [
-        "IEEE 802.11　",
-        "IEEE 802.18　",
-        "IEEE 802.3　",
+        "IEEE 802.11",
+        "IEEE 802.18",
+        "IEEE 802.3",
         "ISO 9001"
       ],
       "answer": [
-        "A"
+        "A",
+        "C"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "802.11 covers WLANs and 802.3 covers Ethernet.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "局域网广泛采用的标准 Which standards are widely adopted in LANs (wired and wireless)?",
       "stem_en": "Which standards are widely adopted in LANs (wired and wireless)?",
       "options_zh": [
-        "IEEE 802.11　",
-        "IEEE 802.18　",
-        "IEEE 802.3　",
+        "IEEE 802.11",
+        "IEEE 802.18",
+        "IEEE 802.3",
         "ISO 9001"
       ],
       "options_en": [
@@ -26029,12 +26149,12 @@ window.COURSE = {
         "IEEE 802.3",
         "ISO 9001"
       ],
-      "explanation_zh": "正确答案是 A. IEEE 802.11　。该选项符合题意；B. IEEE 802.18　；C. IEEE 802.3　；D. ISO 9001 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "802.11 对应无线局域网，802.3 对应以太网。",
+      "explanation_en": "802.11 covers WLANs and 802.3 covers Ethernet."
     },
     {
       "id": "BK-0044",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -26042,24 +26162,26 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "“十四五”规划 十四五规划提出，要打造数字经济发展新优势，建设：",
       "options": [
-        "数字中国　",
-        "网络强国　",
-        "信息中国　",
+        "数字中国",
+        "网络强国",
+        "信息中国",
         "制造强国"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：Layer4+5。",
+      "explanation": "The sheet lists digital development, cyberspace and manufacturing.",
       "source": "Layer4+5",
       "wangdao": false,
       "knowledge": "ch1",
       "stem_zh": "“十四五”规划 十四五规划提出，要打造数字经济发展新优势，建设：",
       "stem_en": "\"14th Five-Year Plan\" The 14th Five-Year Plan proposes to create new advantages in the development of the digital economy and build:",
       "options_zh": [
-        "数字中国　",
-        "网络强国　",
-        "信息中国　",
+        "数字中国",
+        "网络强国",
+        "信息中国",
         "制造强国"
       ],
       "options_en": [
@@ -26068,8 +26190,8 @@ window.COURSE = {
         "Information China",
         "Manufacturing power"
       ],
-      "explanation_zh": "正确答案是 A. 数字中国　。该选项符合题意；B. 网络强国　；C. 信息中国　；D. 制造强国 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: Layer4+5."
+      "explanation_zh": "原卷列出数字中国、网络强国和制造强国。",
+      "explanation_en": "The sheet lists digital development, cyberspace and manufacturing."
     },
     {
       "id": "BK-0045",
@@ -26875,7 +26997,7 @@ window.COURSE = {
     },
     {
       "id": "BK-0065",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch4",
       "tags": [
         "ch4"
@@ -26889,9 +27011,12 @@ window.COURSE = {
         "DARPA"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：NETFUN Revision V2（含答案）。",
+      "explanation": "NETFUN V2 includes all four organizations.",
       "source": "NETFUN Revision V2（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
@@ -26909,12 +27034,12 @@ window.COURSE = {
         "Intel",
         "DARPA"
       ],
-      "explanation_zh": "正确答案是 A. IEEE。该选项符合题意；B. 太阳微系统公司；C. 英特尔；D. 美国国防部高级研究计划局 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: NETFUN Revision V2 (including answers)."
+      "explanation_zh": "按 NETFUN V2 课堂名单，四个机构均计入。",
+      "explanation_en": "NETFUN V2 includes all four organizations."
     },
     {
       "id": "BK-0066",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -26928,9 +27053,12 @@ window.COURSE = {
         "MAN"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：NETFUN Revision V2（含答案）。",
+      "explanation": "All four classify networks by coverage.",
       "source": "NETFUN Revision V2（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
@@ -26948,8 +27076,8 @@ window.COURSE = {
         "WAN",
         "MAN"
       ],
-      "explanation_zh": "正确答案是 A. 局域网。该选项符合题意；B. 平底锅；C. 广域网；D. 男人 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: NETFUN Revision V2 (including answers)."
+      "explanation_zh": "LAN、PAN、WAN、MAN 都按覆盖范围分类。",
+      "explanation_en": "All four classify networks by coverage."
     },
     {
       "id": "BK-0067",
@@ -26964,7 +27092,7 @@ window.COURSE = {
         "wireless",
         "city area",
         "cabled",
-        "campus My Answer: A. wireless（5分）"
+        "campus"
       ],
       "answer": [
         "A"
@@ -26979,15 +27107,15 @@ window.COURSE = {
         "wireless",
         "city area",
         "cabled",
-        "campus My Answer: A. wireless（5分）"
+        "campus"
       ],
       "options_en": [
         "wireless",
         "city area",
         "cabled",
-        "campus My Answer: A. wireless (5 points)"
+        "campus"
       ],
-      "explanation_zh": "正确答案是 A. wireless。该选项符合题意；B. city area；C. cabled；D. campus My Answer: A. wireless（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. wireless。该选项符合题意；B. city area；C. cabled；D. campus 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "The answers and analysis can be found in the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27003,7 +27131,7 @@ window.COURSE = {
         "routers",
         "servers",
         "end systems",
-        "clients My Answer: A. routers（5分）"
+        "clients"
       ],
       "answer": [
         "A"
@@ -27018,15 +27146,15 @@ window.COURSE = {
         "routers",
         "servers",
         "end systems",
-        "clients My Answer: A. routers（5分）"
+        "clients"
       ],
       "options_en": [
         "routers",
         "servers",
         "end systems",
-        "clients My Answer: A. routers (5 points)"
+        "clients"
       ],
-      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. servers；C. end systems；D. clients My Answer: A. routers（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. servers；C. end systems；D. clients 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "The answers and analysis can be found in the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27042,7 +27170,7 @@ window.COURSE = {
         "fiber optics",
         "copper wire",
         "communication links",
-        "coaxial cable My Answer: C. communication links（5分）"
+        "coaxial cable"
       ],
       "answer": [
         "C"
@@ -27057,15 +27185,15 @@ window.COURSE = {
         "fiber optics",
         "copper wire",
         "communication links",
-        "coaxial cable My Answer: C. communication links（5分）"
+        "coaxial cable"
       ],
       "options_en": [
         "fiber optics",
         "copper wire",
         "communication links",
-        "coaxial cable My Answer: C. communication links (5 points)"
+        "coaxial cable"
       ],
-      "explanation_zh": "正确答案是 C. communication links。该选项符合题意；A. fiber optics；B. copper wire；D. coaxial cable My Answer: C. communication links（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. communication links。该选项符合题意；A. fiber optics；B. copper wire；D. coaxial cable 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27081,7 +27209,7 @@ window.COURSE = {
         "television",
         "circuit-switched",
         "telephone",
-        "datagram My Answer: D. datagram（5分）"
+        "datagram"
       ],
       "answer": [
         "D"
@@ -27096,15 +27224,15 @@ window.COURSE = {
         "television",
         "circuit-switched",
         "telephone",
-        "datagram My Answer: D. datagram（5分）"
+        "datagram"
       ],
       "options_en": [
         "television",
         "circuit-switched",
         "telephone",
-        "datagram My Answer: D. datagram (5 points)"
+        "datagram"
       ],
-      "explanation_zh": "正确答案是 D. datagram My Answer: D. datagram（5分）。该选项符合题意；A. television；B. circuit-switched；C. telephone 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 D. datagram。该选项符合题意；A. television；B. circuit-switched；C. telephone 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27120,7 +27248,7 @@ window.COURSE = {
         "satellite",
         "coaxial cable",
         "twisted-pair wire",
-        "fiber optics My Answer: A. satellite（5分）"
+        "fiber optics"
       ],
       "answer": [
         "A"
@@ -27135,15 +27263,15 @@ window.COURSE = {
         "satellite",
         "coaxial cable",
         "twisted-pair wire",
-        "fiber optics My Answer: A. satellite（5分）"
+        "fiber optics"
       ],
       "options_en": [
         "satellite",
         "coaxial cable",
         "twisted-pair wire",
-        "fiber optics My Answer: A. satellite (5 points)"
+        "fiber optics"
       ],
-      "explanation_zh": "正确答案是 A. satellite。该选项符合题意；B. coaxial cable；C. twisted-pair wire；D. fiber optics My Answer: A. satellite（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. satellite。该选项符合题意；B. coaxial cable；C. twisted-pair wire；D. fiber optics 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27160,7 +27288,7 @@ window.COURSE = {
         "The traffic intensity must be greater than 1.",
         "If the traffic intensity is close to one, the average queuing delay will be close to one.",
         "If the traffic intensity is close to zero, the average queuing delay will be close to zero.",
-        "The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.（5分）"
+        "The fraction of lost packets increases as the traffic intensity decreases."
       ],
       "answer": [
         "C"
@@ -27175,15 +27303,15 @@ window.COURSE = {
         "The traffic intensity must be greater than 1.",
         "If the traffic intensity is close to one, the average queuing delay will be close to one.",
         "If the traffic intensity is close to zero, the average queuing delay will be close to zero.",
-        "The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.（5分）"
+        "The fraction of lost packets increases as the traffic intensity decreases."
       ],
       "options_en": [
         "The traffic intensity must be greater than 1.",
         "If the traffic intensity is close to one, the average queuing delay will be close to one.",
         "If the traffic intensity is close to zero, the average queuing delay will be close to zero.",
-        "The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be close to zero. (5 points)"
+        "The fraction of lost packets increases as the traffic intensity decreases."
       ],
-      "explanation_zh": "正确答案是 C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.。该选项符合题意；A. The traffic intensity must be greater than 1.；B. If the traffic intensity is close to one, the average queuing delay will be close to one.；D. The fraction of lost packets increases as the traffic intensity decreases. My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be ",
+      "explanation_zh": "流量强度接近零时，分组很少需要等待，平均排队时延趋近于零。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27199,7 +27327,7 @@ window.COURSE = {
         "segment",
         "frame",
         "message",
-        "datagram My Answer: D. datagram（5分）"
+        "datagram"
       ],
       "answer": [
         "D"
@@ -27214,15 +27342,15 @@ window.COURSE = {
         "segment",
         "frame",
         "message",
-        "datagram My Answer: D. datagram（5分）"
+        "datagram"
       ],
       "options_en": [
         "segment",
         "frame",
         "message",
-        "datagram My Answer: D. datagram (5 points)"
+        "datagram"
       ],
-      "explanation_zh": "正确答案是 D. datagram My Answer: D. datagram（5分）。该选项符合题意；A. segment；B. frame；C. message 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 D. datagram。该选项符合题意；A. segment；B. frame；C. message 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27238,7 +27366,7 @@ window.COURSE = {
         "Datagrams",
         "Segments",
         "Frames",
-        "bit streams My Answer: C. Frames（5分）"
+        "bit streams"
       ],
       "answer": [
         "C"
@@ -27253,15 +27381,15 @@ window.COURSE = {
         "Datagrams",
         "Segments",
         "Frames",
-        "bit streams My Answer: C. Frames（5分）"
+        "bit streams"
       ],
       "options_en": [
         "Datagrams",
         "Segments",
         "Frames",
-        "bit streams My Answer: C. Frames (5 points)"
+        "bit streams"
       ],
-      "explanation_zh": "正确答案是 C. Frames。该选项符合题意；A. Datagrams；B. Segments；D. bit streams My Answer: C. Frames（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. Frames。该选项符合题意；A. Datagrams；B. Segments；D. bit streams 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27277,7 +27405,7 @@ window.COURSE = {
         "television net",
         "Internet",
         "switch net",
-        "Intranet My Answer: B. Internet（5分）"
+        "Intranet"
       ],
       "answer": [
         "B"
@@ -27292,15 +27420,15 @@ window.COURSE = {
         "television net",
         "Internet",
         "switch net",
-        "Intranet My Answer: B. Internet（5分）"
+        "Intranet"
       ],
       "options_en": [
         "television net",
         "Internet",
         "switch net",
-        "Intranet My Answer: B. Internet (5 points)"
+        "Intranet"
       ],
-      "explanation_zh": "正确答案是 B. Internet。该选项符合题意；A. television net；C. switch net；D. Intranet My Answer: B. Internet（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. Internet。该选项符合题意；A. television net；C. switch net；D. Intranet 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27316,7 +27444,7 @@ window.COURSE = {
         "a coaxial cable",
         "digital satellite channel",
         "twisted-pair copper wire",
-        "fiber optics My Answer: B. digital satellite channel（5分）"
+        "fiber optics"
       ],
       "answer": [
         "B"
@@ -27331,15 +27459,15 @@ window.COURSE = {
         "a coaxial cable",
         "digital satellite channel",
         "twisted-pair copper wire",
-        "fiber optics My Answer: B. digital satellite channel（5分）"
+        "fiber optics"
       ],
       "options_en": [
         "a coaxial cable",
         "digital satellite channel",
         "twisted-pair copper wire",
-        "fiber optics My Answer: B. digital satellite channel (5 points)"
+        "fiber optics"
       ],
-      "explanation_zh": "正确答案是 B. digital satellite channel。该选项符合题意；A. a coaxial cable；C. twisted-pair copper wire；D. fiber optics My Answer: B. digital satellite channel（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. digital satellite channel。该选项符合题意；A. a coaxial cable；C. twisted-pair copper wire；D. fiber optics 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27355,7 +27483,7 @@ window.COURSE = {
         "0",
         "1",
         "2",
-        "-1 My Answer: B. 1（5分）"
+        "-1"
       ],
       "answer": [
         "B"
@@ -27370,15 +27498,15 @@ window.COURSE = {
         "0",
         "1",
         "2",
-        "-1 My Answer: B. 1（5分）"
+        "-1"
       ],
       "options_en": [
         "0",
         "1",
         "2",
-        "-1 My Answer: B. 1 (5 points)"
+        "-1"
       ],
-      "explanation_zh": "正确答案是 B. 1。该选项符合题意；A. 0；C. 2；D. -1 My Answer: B. 1（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. 1。该选项符合题意；A. 0；C. 2；D. -1 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27394,7 +27522,7 @@ window.COURSE = {
         "intranets",
         "internets",
         "LAN",
-        "WAN My Answer: A. intranets（5分）"
+        "WAN"
       ],
       "answer": [
         "A"
@@ -27409,15 +27537,15 @@ window.COURSE = {
         "intranets",
         "internets",
         "LAN",
-        "WAN My Answer: A. intranets（5分）"
+        "WAN"
       ],
       "options_en": [
         "intranets",
         "internets",
         "LAN",
-        "WAN My Answer: A. intranets (5 points)"
+        "WAN"
       ],
-      "explanation_zh": "正确答案是 A. intranets。该选项符合题意；B. internets；C. LAN；D. WAN My Answer: A. intranets（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. intranets。该选项符合题意；B. internets；C. LAN；D. WAN 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27433,7 +27561,7 @@ window.COURSE = {
         "geostationary satellite",
         "low-altitude satellite",
         "fiber optics",
-        "wireless LAN My Answer: C. fiber optics（5分）"
+        "wireless LAN"
       ],
       "answer": [
         "C"
@@ -27448,15 +27576,15 @@ window.COURSE = {
         "geostationary satellite",
         "low-altitude satellite",
         "fiber optics",
-        "wireless LAN My Answer: C. fiber optics（5分）"
+        "wireless LAN"
       ],
       "options_en": [
         "geostationary satellite",
         "low-altitude satellite",
         "fiber optics",
-        "wireless LAN My Answer: C. fiber optics (5 points)"
+        "wireless LAN"
       ],
-      "explanation_zh": "正确答案是 C. fiber optics。该选项符合题意；A. geostationary satellite；B. low-altitude satellite；D. wireless LAN My Answer: C. fiber optics（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. fiber optics。该选项符合题意；A. geostationary satellite；B. low-altitude satellite；D. wireless LAN 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27472,7 +27600,7 @@ window.COURSE = {
         "the format of messages exchanged between two or more communicating entities",
         "the order of messages exchanged between two or more communicating entities",
         "the transmission signals are digital signals or analog signals",
-        "the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals（5分）"
+        "the actions taken on the transmission of a message or other event"
       ],
       "answer": [
         "C"
@@ -27487,15 +27615,15 @@ window.COURSE = {
         "the format of messages exchanged between two or more communicating entities",
         "the order of messages exchanged between two or more communicating entities",
         "the transmission signals are digital signals or analog signals",
-        "the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals（5分）"
+        "the actions taken on the transmission of a message or other event"
       ],
       "options_en": [
         "the format of messages exchanged between two or more communicating entities",
         "the order of messages exchanged between two or more communicating entities",
         "the transmission signals are digital signals or analog signals",
-        "the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals (5 points)"
+        "the actions taken on the transmission of a message or other event"
       ],
-      "explanation_zh": "正确答案是 C. the transmission signals are digital signals or analog signals。该选项符合题意；A. the format of messages exchanged between two or more communicating entities；B. the order of messages exchanged between two or more communicating entities；D. the actions taken on the transmission of a message or other event My Answer: C. the transmission signals are digital signals or analog signals（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络",
+      "explanation_zh": "正确答案是 C. the transmission signals are digital signals or analog signals。该选项符合题意；A. the format of messages exchanged between two or more communicating entities；B. the order of messages exchanged between two or more communicating entities；D. the actions taken on the transmission of a message or other event 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27511,7 +27639,7 @@ window.COURSE = {
         "hosts",
         "routers",
         "clients",
-        "servers My Answer: A. hosts（5分）"
+        "servers"
       ],
       "answer": [
         "A"
@@ -27526,15 +27654,15 @@ window.COURSE = {
         "hosts",
         "routers",
         "clients",
-        "servers My Answer: A. hosts（5分）"
+        "servers"
       ],
       "options_en": [
         "hosts",
         "routers",
         "c.clients",
-        "servers My Answer: A. hosts (5 points)"
+        "servers"
       ],
-      "explanation_zh": "正确答案是 A. hosts。该选项符合题意；B. routers；C. clients；D. servers My Answer: A. hosts（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. hosts。该选项符合题意；B. routers；C. clients；D. servers 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27550,7 +27678,7 @@ window.COURSE = {
         "End-to-end connection",
         "Store-and-forward transmission",
         "TDM",
-        "FDM My Answer: B. Store-and-forward transmission（5分）"
+        "FDM"
       ],
       "answer": [
         "B"
@@ -27565,15 +27693,15 @@ window.COURSE = {
         "End-to-end connection",
         "Store-and-forward transmission",
         "TDM",
-        "FDM My Answer: B. Store-and-forward transmission（5分）"
+        "FDM"
       ],
       "options_en": [
         "End-to-end connection",
         "Store-and-forward transmission",
         "TDM",
-        "FDM My Answer: B. Store-and-forward transmission (5 points)"
+        "FDM"
       ],
-      "explanation_zh": "正确答案是 B. Store-and-forward transmission。该选项符合题意；A. End-to-end connection；C. TDM；D. FDM My Answer: B. Store-and-forward transmission（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. Store-and-forward transmission。该选项符合题意；A. End-to-end connection；C. TDM；D. FDM 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27589,7 +27717,7 @@ window.COURSE = {
         "routers",
         "clients",
         "end systems",
-        "servers My Answer: A. routers（5分）"
+        "servers"
       ],
       "answer": [
         "A"
@@ -27604,15 +27732,15 @@ window.COURSE = {
         "routers",
         "clients",
         "end systems",
-        "servers My Answer: A. routers（5分）"
+        "servers"
       ],
       "options_en": [
         "routers",
         "clients",
         "end systems",
-        "servers My Answer: A. routers (5 points)"
+        "servers"
       ],
-      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. clients；C. end systems；D. servers My Answer: A. routers（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 A. routers。该选项符合题意；B. clients；C. end systems；D. servers 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27628,7 +27756,7 @@ window.COURSE = {
         "L/a",
         "LR/a",
         "La/R",
-        "Ra/L My Answer: C. La/R（5分）"
+        "Ra/L"
       ],
       "answer": [
         "C"
@@ -27643,15 +27771,15 @@ window.COURSE = {
         "L/a",
         "LR/a",
         "La/R",
-        "Ra/L My Answer: C. La/R（5分）"
+        "Ra/L"
       ],
       "options_en": [
         "L/a",
         "LR/a",
         "La/R",
-        "Ra/L My Answer: C. La/R (5 points)"
+        "Ra/L"
       ],
-      "explanation_zh": "正确答案是 C. La/R。该选项符合题意；A. L/a；B. LR/a；D. Ra/L My Answer: C. La/R（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. La/R。该选项符合题意；A. L/a；B. LR/a；D. Ra/L 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27669,7 +27797,7 @@ window.COURSE = {
         "TCP/IP",
         "ISP",
         "network protocol",
-        "the protocol stack My Answer: D. the protocol stack（5分）"
+        "the protocol stack"
       ],
       "answer": [
         "D"
@@ -27684,15 +27812,15 @@ window.COURSE = {
         "TCP/IP",
         "ISP",
         "network protocol",
-        "the protocol stack My Answer: D. the protocol stack（5分）"
+        "the protocol stack"
       ],
       "options_en": [
         "TCP/IP",
         "ISP",
         "network protocol",
-        "the protocol stack My Answer: D. the protocol stack (5 points)"
+        "the protocol stack"
       ],
-      "explanation_zh": "正确答案是 D. the protocol stack My Answer: D. the protocol stack（5分）。该选项符合题意；A. TCP/IP；B. ISP；C. network protocol 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
+      "explanation_zh": "正确答案是 D. the protocol stack。该选项符合题意；A. TCP/IP；B. ISP；C. network protocol 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27708,7 +27836,7 @@ window.COURSE = {
         "Handshaking procedure",
         "Congestion control",
         "Flow control",
-        "Reliable data transfer My Answer: C. Flow control（5分）"
+        "Reliable data transfer"
       ],
       "answer": [
         "C"
@@ -27723,15 +27851,15 @@ window.COURSE = {
         "Handshaking procedure",
         "Congestion control",
         "Flow control",
-        "Reliable data transfer My Answer: C. Flow control（5分）"
+        "Reliable data transfer"
       ],
       "options_en": [
         "Handshaking procedure",
         "Congestion control",
         "Flow control",
-        "Reliable data transfer My Answer: C. Flow control (5 points)"
+        "Reliable data transfer"
       ],
-      "explanation_zh": "正确答案是 C. Flow control。该选项符合题意；A. Handshaking procedure；B. Congestion control；D. Reliable data transfer My Answer: C. Flow control（5分） 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. Flow control。该选项符合题意；A. Handshaking procedure；B. Congestion control；D. Reliable data transfer 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Wk2 test compilation."
     },
     {
@@ -27760,7 +27888,7 @@ window.COURSE = {
       "stem_en": "Which one below is the network equipment operating at the physical layer?",
       "options_zh": [
         "网关",
-        "扩音器",
+        "放大器",
         "转变",
         "路由器"
       ],
@@ -27770,7 +27898,7 @@ window.COURSE = {
         "Switch",
         "Router"
       ],
-      "explanation_zh": "正确答案是 B. 扩音器。该选项符合题意；A. 网关；C. 转变；D. 路由器 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 B. 放大器。该选项符合题意；A. 网关；C. 转变；D. 路由器 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28038,10 +28166,10 @@ window.COURSE = {
       "stem_zh": "TCP在计算机网络中代表什么？",
       "stem_en": "What does TCP stand for in computer networking?",
       "options_zh": [
-        "传输控制协议",
-        "传输连接协议",
-        "传输连接协议",
-        "传输控制协议"
+        "Transfer Control Protocol",
+        "Transmission Connection Protocol",
+        "Transport Connection Protocol",
+        "Transmission Control Protocol"
       ],
       "options_en": [
         "Transfer Control Protocol",
@@ -28049,7 +28177,7 @@ window.COURSE = {
         "Transport Connection Protocol",
         "Transmission Control Protocol"
       ],
-      "explanation_zh": "正确答案是 D. 传输控制协议。该选项符合题意；A. 传输控制协议；B. 传输连接协议；C. 传输连接协议 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
+      "explanation_zh": "TCP 的英文全称是 Transmission Control Protocol，即传输控制协议。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28194,10 +28322,10 @@ window.COURSE = {
       "stem_zh": "CNNIC 是为了",
       "stem_en": "CNNIC is for",
       "options_zh": [
-        "中国互联网络信息城",
-        "中国互联网络信息中心",
-        "中国互联网络信息中心",
-        "中国互联网络IP中心"
+        "China Internet Network Information City",
+        "Center of the Internet Network Information in China",
+        "China Internet Network Information Center",
+        "China Internet Network IP Center"
       ],
       "options_en": [
         "China Internet Network Information City",
@@ -28205,7 +28333,7 @@ window.COURSE = {
         "China Internet Network Information Center",
         "China Internet Network IP Center"
       ],
-      "explanation_zh": "正确答案是 C. 中国互联网络信息中心。该选项符合题意；A. 中国互联网络信息城；B. 中国互联网络信息中心；D. 中国互联网络IP中心 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
+      "explanation_zh": "CNNIC 的英文全称是 China Internet Network Information Center，即中国互联网络信息中心。",
       "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
     },
     {
@@ -28291,7 +28419,7 @@ window.COURSE = {
     },
     {
       "id": "BK-0102",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -28305,9 +28433,12 @@ window.COURSE = {
         "Input ports"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "A router includes input and output ports, switching fabric and a routing processor.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
@@ -28325,12 +28456,12 @@ window.COURSE = {
         "Routing processor",
         "Input ports"
       ],
-      "explanation_zh": "正确答案是 A. 交换结构。该选项符合题意；B. 输出端口；C. 路由处理器；D. 输入端口 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "路由器由输入端口、交换结构、输出端口和路由处理器组成。",
+      "explanation_en": "A router includes input and output ports, switching fabric and a routing processor."
     },
     {
       "id": "BK-0103",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch5",
       "tags": [
         "ch5",
@@ -28345,9 +28476,11 @@ window.COURSE = {
         "Unreliable"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "TCP is connection-oriented and provides reliable delivery, flow and congestion control.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
@@ -28365,12 +28498,12 @@ window.COURSE = {
         "Traffic control",
         "Unreliable"
       ],
-      "explanation_zh": "正确答案是 A. 拥塞控制。该选项符合题意；B. 面向连接；C. 交通管制；D. 不可靠 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "TCP 面向连接，提供流量控制、拥塞控制和可靠传输。",
+      "explanation_en": "TCP is connection-oriented and provides reliable delivery, flow and congestion control."
     },
     {
       "id": "BK-0104",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch5",
       "tags": [
         "ch5",
@@ -28386,9 +28519,10 @@ window.COURSE = {
         "Control Plane"
       ],
       "answer": [
-        "A"
+        "A",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "The data plane forwards packets; the control plane determines routes.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
@@ -28406,12 +28540,12 @@ window.COURSE = {
         "Header Plane",
         "Control Plane"
       ],
-      "explanation_zh": "正确答案是 A. 数据平面。该选项符合题意；B. 有效载荷飞机；C. 标题平面；D. 控制平面 与题意不符。 考点：第5章 传输层、TCP、体系结构。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "数据平面负责转发，控制平面负责确定路径。",
+      "explanation_en": "The data plane forwards packets; the control plane determines routes."
     },
     {
       "id": "BK-0105",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch4",
       "tags": [
         "ch4",
@@ -28427,9 +28561,10 @@ window.COURSE = {
         "through CSMA/CA"
       ],
       "answer": [
-        "A"
+        "A",
+        "B"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "Addresses can be configured statically or assigned by DHCP.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ip-addressing",
@@ -28447,12 +28582,12 @@ window.COURSE = {
         "through FTTH",
         "through CSMA/CA"
       ],
-      "explanation_zh": "正确答案是 A. 硬编码的。该选项符合题意；B. 通过 DHCP；C. 通过光纤到户；D. 通过CSMA/CA 与题意不符。 考点：第4章 网络层、IP 地址与子网、介质访问控制。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "可静态配置或通过 DHCP 获取地址；FTTH 和 CSMA/CA 不负责地址分配。",
+      "explanation_en": "Addresses can be configured statically or assigned by DHCP."
     },
     {
       "id": "BK-0106",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch5",
       "tags": [
         "ch5",
@@ -28467,9 +28602,11 @@ window.COURSE = {
         "Checksum"
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "UDP headers contain source and destination ports, length and checksum, not payload.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "udp",
@@ -28487,12 +28624,12 @@ window.COURSE = {
         "Payload",
         "Checksum"
       ],
-      "explanation_zh": "正确答案是 A. 长度。该选项符合题意；B. 源端口号；C. 有效载荷；D. 校验和 与题意不符。 考点：第5章 传输层、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "UDP 首部包含源端口、目的端口、长度和校验和。载荷在首部之后。",
+      "explanation_en": "UDP headers contain source and destination ports, length and checksum, not payload."
     },
     {
       "id": "BK-0107",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch5",
       "tags": [
         "ch5",
@@ -28508,9 +28645,10 @@ window.COURSE = {
         "UDP"
       ],
       "answer": [
-        "B"
+        "B",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "TCP and UDP provide process-to-process transport. SMTP is an application protocol.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
@@ -28528,12 +28666,12 @@ window.COURSE = {
         "PPPoE",
         "UDP"
       ],
-      "explanation_zh": "正确答案是 B. 传输控制协议。该选项符合题意；A. 邮件传输协议；C. PPPoE；D. UDP协议 与题意不符。 考点：第5章 传输层、TCP、UDP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "TCP 和 UDP 提供进程间传输；SMTP 是应用层协议。",
+      "explanation_en": "TCP and UDP provide process-to-process transport. SMTP is an application protocol."
     },
     {
       "id": "BK-0108",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1"
@@ -28547,9 +28685,10 @@ window.COURSE = {
         "尽力而为"
       ],
       "answer": [
-        "A"
+        "A",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "This mock exam excludes Max-effort, unlike Layer4+5. Best effort gives no guarantees.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
@@ -28567,12 +28706,12 @@ window.COURSE = {
         "Max-effort",
         "Do your best"
       ],
-      "explanation_zh": "正确答案是 A. Non-guaranteed。该选项符合题意；B. QoS；C. Max-effort；D. 尽力而为 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "本模拟卷仅接受 Non-guaranteed 和尽力而为。另一份讲义将 Max-effort 也列为答案，口径不同。",
+      "explanation_en": "This mock exam excludes Max-effort, unlike Layer4+5. Best effort gives no guarantees."
     },
     {
       "id": "BK-0109",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch1",
       "tags": [
         "ch1",
@@ -28587,9 +28726,10 @@ window.COURSE = {
         "Wechat Voice Call"
       ],
       "answer": [
-        "C"
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "The key focuses on real-time impairments in voice and video, unlike retransmitted web and email traffic.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "http",
@@ -28607,12 +28747,12 @@ window.COURSE = {
         "Zoom online lecture",
         "Wechat Voice Call"
       ],
-      "explanation_zh": "正确答案是 C. Zoom在线讲座。该选项符合题意；A. 网络；B. 电子邮件；D. 微信语音通话 与题意不符。 考点：第1章 计算机网络体系结构、HTTP。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "按原卷的实时体验口径，语音与直播在丢包时会出现卡顿或失真；网页和邮件通常依靠可靠传输重传。",
+      "explanation_en": "The key focuses on real-time impairments in voice and video, unlike retransmitted web and email traffic."
     },
     {
       "id": "BK-0110",
-      "type": "single",
+      "type": "multiple",
       "chapter": "ch3",
       "tags": [
         "ch3"
@@ -28626,9 +28766,11 @@ window.COURSE = {
         "NIC manufacturer buys portion of MAC address space"
       ],
       "answer": [
-        "B"
+        "B",
+        "C",
+        "D"
       ],
-      "explanation": "答案与解析见题库原始文档：计算机网络期末考模拟题（含答案）。",
+      "explanation": "Ethernet MAC addresses typically use six bytes in hex. IEEE administers vendor address blocks, not ICANN.",
       "source": "计算机网络期末考模拟题（含答案）",
       "wangdao": false,
       "knowledge": "ch1",
@@ -28646,8 +28788,8 @@ window.COURSE = {
         "It is a six-byte address",
         "NIC manufacturer buys portion of MAC address space"
       ],
-      "explanation_zh": "正确答案是 B. 一般采用十六进制（以 16 为基数）表示法。该选项符合题意；A. MAC 地址分配由 ICANN 管理；C. 这是一个六字节地址；D. NIC 制造商购买部分 MAC 地址空间 与题意不符。 考点：第3章 数据链路层。数据链路层在相邻节点之间传输帧，包括组帧、差错控制、流量控制、介质访问控制、局域网与交换机。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Computer Network Final Exam Simulation Questions (including answers)."
+      "explanation_zh": "常用以太网 MAC 地址为 6 字节，用十六进制表示。厂商可向 IEEE 申请地址块，不由 ICANN 管理。",
+      "explanation_en": "Ethernet MAC addresses typically use six bytes in hex. IEEE administers vendor address blocks, not ICANN."
     },
     {
       "id": "BK-RO-110",
@@ -28789,7 +28931,7 @@ window.COURSE = {
       "answer": [
         "A"
       ],
-      "explanation": "答案与解析见题库原始文档：Router and IP。",
+      "explanation": "A refers to broadcast ARP requests. Replies are normally unicast.",
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "dns",
@@ -28807,8 +28949,8 @@ window.COURSE = {
         "ARP is encapsulated in the data part of the IP datagram",
         "To send an ARP packet, you need to know the other party’s MAC address."
       ],
-      "explanation_zh": "正确答案是 A. ARP 是采用广播方式发送的。该选项符合题意；B. ARP 是用于 IP 地址到域名的转换；C. ARP 封装在 IP 数据报的数据部分；D. 发送ARP 包需要知道对方的 MAC 地址 与题意不符。 考点：第6章 应用层、DNS、体系结构。应用层直接为用户提供服务，包括 C/S 与 P2P 模型、DNS、FTP、电子邮件以及万维网与 HTTP。",
-      "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
+      "explanation_zh": "ARP 请求通常广播，应答通常单播。选项 A 指请求阶段。",
+      "explanation_en": "A refers to broadcast ARP requests. Replies are normally unicast."
     },
     {
       "id": "BK-RO-114",
@@ -29270,7 +29412,7 @@ window.COURSE = {
       "answer": [
         "D"
       ],
-      "explanation": "答案与解析见题库原始文档：Router and IP。",
+      "explanation": "D assumes unit hop cost as in RIP. In general add the cost to the neighbor.",
       "source": "Router and IP",
       "wangdao": false,
       "knowledge": "routing",
@@ -29288,8 +29430,8 @@ window.COURSE = {
         "Run the shortest path first (SPF) algorithm",
         "Increase the received path metric by 1"
       ],
-      "explanation_zh": "正确答案是 D. 将接收的路径度量增加 1。该选项符合题意；A. 测试每条路径；B. 通过向相邻路由器发送一次广播以询问最佳路径；C. 运行最短路径优先（SPF）算法 与题意不符。 考点：第4章 网络层、路由与转发、体系结构。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
-      "explanation_en": "For answers and explanations, see the original document of the question bank: Router and IP."
+      "explanation_zh": "D 按 RIP 单位跳数计。一般距离矢量算法加上到邻居的链路代价，不一定为 1。",
+      "explanation_en": "D assumes unit hop cost as in RIP. In general add the cost to the neighbor."
     },
     {
       "id": "BK-RO-126",
@@ -29481,7 +29623,7 @@ window.COURSE = {
       "stem_en": "The byte stream number of the first byte in transmitter's segment's data is called",
       "options_zh": [
         "主机IP#",
-        "顺序 ＃",
+        "序列号",
         "致谢#",
         "港口 ＃"
       ],
@@ -29491,7 +29633,7 @@ window.COURSE = {
         "acknowledgement #",
         "port #"
       ],
-      "explanation_zh": "正确答案是 B. 顺序 ＃。该选项符合题意；A. 主机IP#；C. 致谢#；D. 港口 ＃ 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
+      "explanation_zh": "正确答案是 B. 序列号。该选项符合题意；A. 主机IP#；C. 致谢#；D. 港口 ＃ 与题意不符。 考点：第4章 网络层。网络层负责分组的转发与路由，核心内容包括 IPv4/IPv6、子网与 CIDR、ARP/DHCP/ICMP、路由算法与路由器。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29563,7 +29705,7 @@ window.COURSE = {
       "options_zh": [
         "返回-N",
         "路由和交换",
-        "停下来等待",
+        "停止等待协议",
         "避免碰撞"
       ],
       "options_en": [
@@ -29572,7 +29714,7 @@ window.COURSE = {
         "stop and wait",
         "collision avoided"
       ],
-      "explanation_zh": "正确答案是 C. 停下来等待。该选项符合题意；A. 返回-N；B. 路由和交换；D. 避免碰撞 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
+      "explanation_zh": "正确答案是 C. 停止等待协议。该选项符合题意；A. 返回-N；B. 路由和交换；D. 避免碰撞 与题意不符。 考点：第1章 计算机网络体系结构。本章讨论计算机网络的概念、组成、分类、性能指标与分层体系结构。重点掌握时延、吞吐量、OSI 七层模型与 TCP/IP 四层模型。",
       "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
     },
     {
@@ -29636,7 +29778,7 @@ window.COURSE = {
       "answer": [
         "B"
       ],
-      "explanation": "答案与解析见题库原始文档：C3+C4。",
+      "explanation": "A sawtooth from W/2 to W averages 3W/4 bytes. Multiply by 8 and divide by RTT.",
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "tcp",
@@ -29654,8 +29796,8 @@ window.COURSE = {
         "RTT/W",
         "W/RTT"
       ],
-      "explanation_zh": "正确答案是 B. 6W/RTT。该选项符合题意；A. 3W/4RTT；C. 实时传输时间/周；D. 实时传输时间 与题意不符。 考点：第5章 传输层、TCP、性能计算。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, please see the original document of the question bank: C3+C4."
+      "explanation_zh": "经典拥塞避免模型中，窗口从 W/2 增至 W，平均 3W/4 字节，乘 8 并除以 RTT 得 6W/RTT bit/s。",
+      "explanation_en": "A sawtooth from W/2 to W averages 3W/4 bytes. Multiply by 8 and divide by RTT."
     },
     {
       "id": "BK-C3-135",
@@ -29682,7 +29824,7 @@ window.COURSE = {
       "source": "C3+C4",
       "wangdao": false,
       "knowledge": "fragmentation",
-      "stem_zh": "下面哪一个是？",
+      "stem_zh": "以下哪些说法正确？",
       "stem_en": "Which one(s) is(are) RIGHT below?",
       "options_zh": [
         "网络链路有MTU",
@@ -30070,6 +30212,7 @@ window.COURSE = {
         "They are assigned by DNS."
       ],
       "options_zh": [
+        "它们的长度为 48 位。",
         "它们通常以十六进制书写。",
         "前 3 个字节标识制造商。",
         "它们是由 DNS 分配的。"

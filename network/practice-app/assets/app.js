@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const QS = window.QUESTIONS || [];
+  const QS = (window.QUESTIONS || []).filter(q => !q.reviewRequired);
   const KS = window.KNOWLEDGE || [];
   const BANK_KEY = 'netfun_bank_mode_v1';
   let bankMode = localStorage.getItem(BANK_KEY) || 'all';
@@ -135,15 +135,23 @@
   const shuffle = a => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
   const pick = (t, n) => shuffle(pool().filter(q => q.type === t)).slice(0, n);
   const arr = v => Array.isArray(v) ? v : (v == null || v === '' ? [] : [v]);
-  const norm = s => String(s == null ? '' : s).toLowerCase()
-    .replace(/\s+/g, '')
-    .replace(/[，。；;、,.:：\-–—_()（）]/g, '');
+  const norm = s => String(s ?? '').normalize('NFKC').trim().toLowerCase().replace(/\s*\/\s*/g, '/');
 
   function answersMatch(input, expected) {
     const x = norm(input);
     const y = norm(expected);
+    if (!x || !y) return false;
     if (x === y) return true;
-    return String(expected == null ? '' : expected).split(/[\/|]/).some(part => norm(part) === x);
+    if (expected === 'T') return ['true', '正确', '对'].includes(x);
+    if (expected === 'F') return ['false', '错误', '错'].includes(x);
+    if (y === 'inf') return ['infinity', '∞'].includes(x);
+    if (/^\d+b$/.test(y)) return x.replace(/\s*(bytes?|字节|b)$/, 'b') === y;
+    const mac = /^(?:[a-f\d]{2}[:-]){5}[a-f\d]{2}$/;
+    if (mac.test(y) && mac.test(x)) return x.replace(/-/g, ':') === y.replace(/-/g, ':');
+    // Keep binary words, addresses and fractions intact. Strip only decimal padding.
+    const decimal = /^-?(?:0|[1-9]\d*)(?:\.\d+)?$/;
+    const unpad = v => v.includes('.') ? v.replace(/0+$/, '').replace(/\.$/, '') : v;
+    return decimal.test(y) && !/^[01]{8,}$/.test(y) && decimal.test(x) && unpad(x) === unpad(y);
   }
   const qById = id => QS.find(q => q.id === id);
   const FIG_V = '20261201o';
@@ -773,7 +781,7 @@
         </div>
         <div class="card chapter-card" data-action="start-type" data-type="big">
           <div class="num">BIG</div><h4>大题专项</h4><div class="en">Delay, subnetting, fragmentation, TCP</div>
-          <div class="chapter-meta"><span>${pool().filter(q => q.type === 'big').length} 题</span><span>按参考答案自评</span></div>
+          <div class="chapter-meta"><span>${pool().filter(q => q.type === 'big').length} 题</span><span>所有小问答对计分</span></div>
           <div class="progress"><i style="width:${pct(blockStats(pool().filter(q => q.type === 'big')).done, pool().filter(q => q.type === 'big').length)}%"></i></div>
         </div>
       </div>
@@ -928,8 +936,8 @@
           <div class="rules">
             <div class="rule"><div class="n">1</div><p><b>随机抽题。</b>每次进入都会重新洗牌，题目组合不固定。</p></div>
             <div class="rule"><div class="n">2</div><p><b>先做会做的。</b>右上角题号面板可以跳题，交卷前统一检查。</p></div>
-            <div class="rule"><div class="n">3</div><p><b>大题自评。</b>提交后对照参考答案，点击“算我对/算我错”计入总分。</p></div>
-            <div class="rule"><div class="n">4</div><p><b>错题自动入本。</b>答错的客观题和自评错误的大题都会进入错题本。</p></div>
+            <div class="rule"><div class="n">3</div><p><b>自动判分。</b>这是随机短卷，每题 1 分，多选须选全，大题须全部小问正确。</p></div>
+            <div class="rule"><div class="n">4</div><p><b>错题自动入本。</b>答错和未答的题目都会进入错题本。</p></div>
           </div>
           <div class="mt-24"><button class="btn btn-primary" data-action="start-exam">开始抽题 →</button></div>
         </div>
@@ -1561,7 +1569,6 @@
     stats
   };
 })();
-
 
 
 
