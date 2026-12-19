@@ -32655,7 +32655,7 @@ window.COURSE = {
         "PPP"
       ]
     },
-    {
+        {
       "id": "EXB-01",
       "type": "single",
       "chapter": "ch1",
@@ -32694,7 +32694,9 @@ window.COURSE = {
         "以 R bps 将 L 比特分组推入链路需要 R/L 秒",
         "整个分组必须先到达路由器，才能在下一条链路上传输",
         "一跳发送时延 = 10 秒"
-      ]
+      ],
+      "image": "assets/figures/exb01-packet.png",
+      "imageId": "FIG-EXB-01"
     },
     {
       "id": "EXB-02",
@@ -32842,7 +32844,7 @@ window.COURSE = {
         "错误"
       ]
     },
-    {
+        {
       "id": "EXB-06",
       "type": "judge",
       "chapter": "ch4",
@@ -32876,7 +32878,8 @@ window.COURSE = {
         "正确",
         "错误"
       ],
-      "reviewRequired": true
+      "image": "assets/figures/exb06-sdn.png",
+      "imageId": "FIG-EXB-06"
     },
     {
       "id": "EXB-07",
@@ -33020,7 +33023,7 @@ window.COURSE = {
         "错误"
       ]
     },
-    {
+        {
       "id": "EXC-01",
       "type": "fill",
       "chapter": "ch1",
@@ -33030,9 +33033,9 @@ window.COURSE = {
         "performance"
       ],
       "difficulty": 3,
-      "stem": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via a 56 kbps dial-up modem, it shall take _____ dollars. (Round to two decimal places)",
-      "stem_zh": "话费为每小时 20 美元，若客户端通过 56 kbps 拨号调制解调器传输 10^9 字节的文件，需要 _____ 美元。（精确到两位小数）",
-      "stem_en": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via a 56 kbps dial-up modem, it shall take _____ dollars. (Round to two decimal places)",
+      "stem": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via the provided device, it shall take _____ dollars. (Round to two decimal places)",
+      "stem_zh": "话费为每小时 20 美元，若客户端通过题目提供的设备传输 10^9 字节的文件，需要 _____ 美元。（精确到两位小数）",
+      "stem_en": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via the provided device, it shall take _____ dollars. (Round to two decimal places)",
       "answer": [
         "793.65"
       ],
@@ -33041,7 +33044,9 @@ window.COURSE = {
       "explanation_zh": "10^9 字节 = 8×10^9 比特；传输时间 = 8×10^9 ÷ 56000 ≈ 142857 秒 ≈ 39.68 小时；话费 = 39.68 × 20 = 793.65 美元。",
       "source": "Extra Review Calc & Concept",
       "wangdao": false,
-      "knowledge": "sec1-1"
+      "knowledge": "sec1-1",
+      "image": "assets/figures/exc01-device.png",
+      "imageId": "FIG-EXC-01"
     },
     {
       "id": "EXC-02",
