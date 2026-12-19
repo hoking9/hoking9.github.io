@@ -630,7 +630,6 @@ window.COURSE = {
       "tags": [
         "ch1",
         "sec1-1",
-        "physical",
         "performance"
       ],
       "difficulty": 2,
@@ -1445,7 +1444,6 @@ window.COURSE = {
       "tags": [
         "ch1",
         "sec1-2",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -2168,7 +2166,6 @@ window.COURSE = {
         "ch1",
         "sec1-2",
         "tcp",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -2467,7 +2464,6 @@ window.COURSE = {
         "ch1",
         "sec1-2",
         "routing",
-        "switching",
         "architecture"
       ],
       "difficulty": 2,
@@ -2850,7 +2846,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "下列有关曼彻斯特编码的叙述中，正确的是()。",
@@ -2893,7 +2890,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "在数据通信中使用曼彻斯特编码的主要原因是()。",
@@ -2935,7 +2933,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "不含同步信息的编码是( )。 I. 非归零编码 II.曼彻斯特编码 Ⅲ.差分曼彻斯特编码",
@@ -2978,7 +2977,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "某信道的波特率为1000Baud,若令其数据传输速率达到4kb/s,则一个信号码元所取的 有效离散值个数为( )。",
@@ -3020,7 +3020,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "下图是某比特串的曼彻斯特编码信号波形，则该比特串为()。",
@@ -3065,7 +3066,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "已知某信道的信息传输速率为64kb/s,一个载波信号码元有4个有效离散值，则该信道 的波特率为( )。",
@@ -3323,7 +3325,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "采用8种相位，每种相位各有两种幅度的QAM调制方法，在1200Baud的信息传输速 率下能达到的数据传输速率为( )。",
@@ -3409,7 +3412,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "某信道的带宽为10MHz,信噪比为30dB,采用QAM-32 调制方案。若将带宽提高到 20MHz,信噪比提高到40dB,则信道的极限数据传输速率大约提高到原来的( )倍。",
@@ -3452,7 +3456,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2009统考真题】在无噪声的情况下，若某个通信链路的带宽为3kHz,采用4个相位， 每个相位具有4种幅度的QAM调制技术，则该通信链路的最大数据传输速率是( )。",
@@ -3495,7 +3500,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2011统考真题】若某个通信链路的数据传输速率为2400b/s,采用4个相位调制，则 该链路的波特率是( )。",
@@ -3623,7 +3629,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2015统考真题】使用两种编码方案对比特流01100111进行编码的结果如下图所示， 编码1和编码2分别是( )。 比特流 0 1 1 0 0 1 1 1 编码1 编码2",
@@ -3753,7 +3760,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2021统考真题】下图为一段差分曼彻斯特编码信号波形，该编码的二进制串是()。",
@@ -3841,7 +3849,8 @@ window.COURSE = {
         "ch2",
         "sec2-1",
         "physical",
-        "performance"
+        "performance",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2023统考真题】某个无噪声理想信道带宽为4MHz,采用QAM调制，若该信道的最 大数据传输速率是48Mb/s,则该信道采用的QAM调制方案是( )。",
@@ -3883,7 +3892,8 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-1",
-        "physical"
+        "physical",
+        "encoding"
       ],
       "difficulty": 2,
       "stem": "【2024统考真题】在下列二进制数字调制方法中，需要2个不同频率载波的是( )。",
@@ -4470,8 +4480,7 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-3",
-        "routing",
-        "switching"
+        "routing"
       ],
       "difficulty": 2,
       "stem": "为了使数字信号传输得更远，可采用的设备是( )。",
@@ -4596,7 +4605,6 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-3",
-        "switching",
         "mac"
       ],
       "difficulty": 2,
@@ -4765,7 +4773,6 @@ window.COURSE = {
       "tags": [
         "ch2",
         "sec2-3",
-        "switching",
         "mac",
         "architecture"
       ],
@@ -4975,7 +4982,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-1",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -5182,8 +5188,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-3",
-        "physical"
+        "sec3-3"
       ],
       "difficulty": 2,
       "stem": "字符S的ASCII编码从低到高依次为1100101,采用奇检验，在下述收到的传输后字符 中，错误( )不能检测。",
@@ -5224,8 +5229,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-3",
-        "physical"
+        "sec3-3"
       ],
       "difficulty": 2,
       "stem": "为纠正2比特错误，编码的码距至少应为( )。",
@@ -5307,8 +5311,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-3",
-        "physical"
+        "sec3-3"
       ],
       "difficulty": 2,
       "stem": "下列关于循环冗余检验的说法中，错误的是()。",
@@ -5431,8 +5434,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-3",
-        "physical"
+        "sec3-3"
       ],
       "difficulty": 2,
       "stem": "【2025统考真题】某差错编码的编码集为{1001 1010,0101 1100,1111 0000,0000 1111},该 差错编码的检错和纠错能力是( ),",
@@ -5475,7 +5477,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -5647,7 +5648,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-4",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -5691,7 +5691,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-4",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -5777,7 +5776,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-4",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6161,7 +6159,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6247,7 +6244,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6462,7 +6458,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6507,7 +6502,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6595,7 +6589,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-4",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6682,7 +6675,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-4",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6727,7 +6719,6 @@ window.COURSE = {
         "ch3",
         "sec3-4",
         "tcp",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -6815,8 +6806,7 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-5",
-        "mac",
-        "physical"
+        "mac"
       ],
       "difficulty": 2,
       "stem": "信道划分介质访问控制的核心思想是( )。",
@@ -6901,7 +6891,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-5",
-        "physical",
         "performance"
       ],
       "difficulty": 2,
@@ -6986,7 +6975,6 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-5",
-        "physical",
         "performance"
       ],
       "difficulty": 2,
@@ -7114,7 +7102,6 @@ window.COURSE = {
         "ch3",
         "sec3-5",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -7158,7 +7145,6 @@ window.COURSE = {
         "ch3",
         "sec3-5",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -7245,7 +7231,6 @@ window.COURSE = {
         "ch3",
         "sec3-5",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -7375,7 +7360,6 @@ window.COURSE = {
         "ch3",
         "sec3-5",
         "mac",
-        "physical",
         "performance"
       ],
       "difficulty": 2,
@@ -7544,8 +7528,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-5",
-        "physical"
+        "sec3-5"
       ],
       "difficulty": 2,
       "stem": "一条广播信道上连有4个站点a、b、c、d,采用码分复用技术，当a、b、c要向d发送 数据时，设a的码片序列为(1,-1,1,-1),则b和c的码片序列可以为()。",
@@ -7710,8 +7693,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-6",
-        "physical"
+        "sec3-6"
       ],
       "difficulty": 2,
       "stem": "下列以太网中，采用双绞线作为传输介质的是( )。",
@@ -7752,8 +7734,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-6",
-        "physical"
+        "sec3-6"
       ],
       "difficulty": 2,
       "stem": "10Base-T以太网采用的传输介质是( )。",
@@ -7877,8 +7858,7 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-6",
-        "mac",
-        "physical"
+        "mac"
       ],
       "difficulty": 2,
       "stem": "每个以太网卡都有自己的时钟，每个网卡在互相通信时为了知道什么时候一位结束、下 一位开始，即具有同样的频率，它们采用了()。",
@@ -7964,7 +7944,6 @@ window.COURSE = {
         "sec3-6",
         "switching",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -8303,8 +8282,7 @@ window.COURSE = {
       "tags": [
         "ch3",
         "sec3-6",
-        "mac",
-        "physical"
+        "mac"
       ],
       "difficulty": 2,
       "stem": "以太网中若发生信道访问冲突，则按照二进制指数退避算法决定下一次重发的时间。使 用二进制指数退避算法的理由是()。",
@@ -8560,8 +8538,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-6",
-        "physical"
+        "sec3-6"
       ],
       "difficulty": 2,
       "stem": "IEEE 802.3标准规定，若采用同轴电缆作为传输介质，在无中继的情况下，传输介质的 最大长度不能超过( )。",
@@ -8726,8 +8703,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-6",
-        "physical"
+        "sec3-6"
       ],
       "difficulty": 2,
       "stem": "下列关于吉比特以太网的说法中，错误的是()。",
@@ -8813,7 +8789,6 @@ window.COURSE = {
         "ch3",
         "sec3-6",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -8857,7 +8832,6 @@ window.COURSE = {
         "ch3",
         "sec3-6",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -9371,7 +9345,6 @@ window.COURSE = {
         "ch3",
         "sec3-6",
         "mac",
-        "physical",
         "performance",
         "architecture"
       ],
@@ -9502,7 +9475,6 @@ window.COURSE = {
         "ch3",
         "sec3-6",
         "mac",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -9589,8 +9561,7 @@ window.COURSE = {
       "chapter": "ch3",
       "tags": [
         "ch3",
-        "sec3-6",
-        "physical"
+        "sec3-6"
       ],
       "difficulty": 2,
       "stem": "【2019统考真题】100Base-T快速以太网使用的导向传输介质是( )。",
@@ -10746,7 +10717,6 @@ window.COURSE = {
         "ch3",
         "sec3-8",
         "routing",
-        "physical",
         "architecture"
       ],
       "difficulty": 2,
@@ -30140,7 +30110,6 @@ window.COURSE = {
       "type": "multiple",
       "chapter": "ch3",
       "tags": [
-        "physical",
         "link",
         "network"
       ],
@@ -30734,7 +30703,8 @@ window.COURSE = {
       "chapter": "ch6",
       "tags": [
         "application",
-        "http"
+        "http",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "You are going to visit the NEUQ homepage website with the Firefox browser via a Fiber, and please answer the following questions.",
@@ -30780,7 +30750,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch1",
       "tags": [
-        "performance"
+        "performance",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A packet of 10,000 bits is sent from Host A to Server B through one router. Link 1 (A→Router): 5 Mbps, 50 km. Link 2 (Router→B): 10 Mbps, 50 km. Propagation speed is 2×10^8 m/s. The router uses store-and-forward. Ignore processing delay and fragmentation.",
@@ -30827,7 +30798,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "routing",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A university router receives five packets. The routing table is: 192.0.0.0/8 → R1; 192.168.0.0/16 → R2; 192.168.10.0/24 → R3; 192.168.10.55/32 → R4; 0.0.0.0/0 → R0.",
@@ -30874,7 +30846,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "network",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Website screenshot and CMD output are shown below. A host is visiting the NEU server. Given the experiment result, answer the questions below.\nC:\\Users\\SSTC>ipconfig -all\nIPv4 Address: 10.15.44.229\nSubnet Mask: 255.255.255.128\nPhysical Address: 70-B5-E8-2E-D8-08\nC:\\Users\\SSTC>ping www.neu.edu.cn\nPing www.neu.edu.cn [22.34.56.88] with 32 bytes of data",
@@ -30921,7 +30894,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "fragmentation"
+        "fragmentation",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A host sends a single IPv4 datagram with a payload of 2600 bytes. The path MTU is 620 bytes and the IPv4 header is 20 bytes. The datagram must be fragmented. Fill in each blank with one number.",
@@ -30968,7 +30942,8 @@ window.COURSE = {
       "chapter": "ch5",
       "tags": [
         "tcp",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "The figure shows a pair of RDT sender and receiver. Answer the questions about the events labelled ①–⑤. Each answer is a number, a packet name, or T/F. Do not insert spaces between pkt/ack and the number.",
@@ -31015,7 +30990,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "routing"
+        "routing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Consider the network shown in the figure; edge weights are link costs. Router u runs Dijkstra's link-state algorithm. Fill in each blank with a number, one router name, or T/F.",
@@ -31063,7 +31039,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "performance",
-        "network"
+        "network",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "In a smart-campus core router, packets use strict priority scheduling. H packets are high priority and L packets are low priority. All packets require approximately the same transmission time. Based on the figure, fill in each blank with a packet name from {H1, L2, H3, H4, L5} or T/F.",
@@ -31114,7 +31091,8 @@ window.COURSE = {
         "application",
         "transport",
         "network",
-        "link"
+        "link",
+        "comprehensive"
       ],
       "difficulty": 2,
       "stem_en": "Match each concept below with the TCP/IP layer it primarily operates at or relates to.",
@@ -31165,7 +31143,8 @@ window.COURSE = {
       "chapter": "ch6",
       "tags": [
         "application",
-        "http"
+        "http",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A client sends the following HTTP GET request. Answer the questions below.\nGET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1\nHost: gaia.cs.umass.edu\nAccept: text/plain, text/html, text/xml, image/jpeg, image/gif, audio/mp4, audio/mpeg, video/mp4, video/mpeg\nAccept-Language: en-us, en-gb;q=0.7, en;q=0.4, fr, fr-ch, zh, de, fi, ar, cs\nIf-Modified-Since: Fri, 20 Oct 2023 18:17:56 -0700\nUser-Agent: Mozilla/5.0 (Windows) Firefox/12.0",
@@ -31207,7 +31186,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "network",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Compute the Internet checksum for a TCP segment with source port 50496 and destination port 42925. Answer in 16-bit binary without spaces.",
@@ -31239,7 +31219,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "network",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Compute the Internet checksum for a TCP segment with source port 55792 and destination port 49744. Answer in 16-bit binary without spaces.",
@@ -31272,7 +31253,8 @@ window.COURSE = {
       "tags": [
         "network",
         "link",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Consider the figure below. The IP and MAC addresses are shown for nodes A, B, C, D and the router interfaces. An IP datagram is sent from node D to node B. Answer the following questions.",
@@ -31314,7 +31296,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A host in a subnet has IP address 137.191.25.7 and subnet mask 255.255.240.0. Answer the following (mind upper/lower case and punctuation).",
@@ -31361,7 +31344,8 @@ window.COURSE = {
       "chapter": "ch5",
       "tags": [
         "tcp",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Host A and Server B communicate over a TCP connection for HTTP (B is the server). B has received all bytes through byte 126. A sends two segments back-to-back: 80 bytes and 40 bytes. The first segment has sequence number 127 and source port 302. Answer the questions about the SECOND segment and the acknowledgment.",
@@ -31402,7 +31386,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch2",
       "tags": [
-        "performance"
+        "performance",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "As shown in the figure, hosts A and B are connected to switch S through 10 Mb/s links. The propagation delay of each link is 20 μs. S starts forwarding 35 μs after it has received a complete packet. Calculate the total time to send 10,000 bits from A to B:",
@@ -31435,7 +31420,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "ip-addressing",
-        "fragmentation"
+        "fragmentation",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "An IPv4 packet arrives at a node. Its header (hexadecimal) is: 0x45000054000358502006FFF07C4E0302B40E0F02. Refer to the IPv4 header format and answer:",
@@ -31481,7 +31467,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "link",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Host A has IP 218.207.61.211 and MAC 00:1d:72:98:1d:fc. It receives a frame whose first 64 bytes are shown in the figure. Refer to the Ethernet and IPv4 formats and answer:",
@@ -31519,7 +31506,8 @@ window.COURSE = {
       "chapter": "ch5",
       "tags": [
         "udp",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A UDP header (hexadecimal) is 0xF7210045002CE827, as shown in the figure. Answer:",
@@ -31562,7 +31550,8 @@ window.COURSE = {
       "chapter": "ch6",
       "tags": [
         "application",
-        "tcp"
+        "tcp",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "The email user agent on a host has established a connection with the mail server. A TCP segment is captured; its first 126 bytes in hex and ASCII are shown in the figure. The TCP header is 20 B. Answer:",
@@ -31600,7 +31589,8 @@ window.COURSE = {
       "chapter": "ch5",
       "tags": [
         "tcp",
-        "transport"
+        "transport",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Host A sends three TCP segments to B. The sequence numbers are 90, 120, and 150 respectively. Answer:",
@@ -31637,7 +31627,8 @@ window.COURSE = {
       "chapter": "ch6",
       "tags": [
         "http",
-        "application"
+        "application",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A Web page contains 10 GIF images. RTT is 150 ms, each GIF takes 35 ms to transmit, and the base HTML file plus HTTP messages/TCP segments are small enough to ignore. Calculate the total time using non-persistent and persistent connections:",
@@ -31858,7 +31849,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "routing",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A router has the forwarding table shown in the figure. Give the output interface for each destination address.",
@@ -31900,7 +31892,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "fragmentation"
+        "fragmentation",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A host sends an IPv4 datagram with a 2900-byte payload. MTU=820 B, IPv4 header=20 B, no options. Write one number per blank.",
@@ -31946,7 +31939,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A host has IPv4 address 192.168.10.70/26. Answer the questions.",
@@ -31993,7 +31987,8 @@ window.COURSE = {
       "chapter": "ch4",
       "tags": [
         "routing",
-        "ip-addressing"
+        "ip-addressing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "A router has a forwarding table. For each destination, write the output interface number.",
@@ -32039,7 +32034,8 @@ window.COURSE = {
       "type": "big",
       "chapter": "ch4",
       "tags": [
-        "routing"
+        "routing",
+        "comprehensive"
       ],
       "difficulty": 3,
       "stem_en": "Use Dijkstra from node u to z. Answer with D(*)p(*) or inf (e.g., 3u, 4x, 5v, inf).",
