@@ -26576,34 +26576,34 @@ window.COURSE = {
       "difficulty": 2,
       "stem": "How does TCP sender perceive congestion?",
       "options": [
-        "Either [A] and [B]",
-        "[A]: Through a timeout event",
-        "Both [A] and [B]",
-        "[B]: Through a receiving duplicate ACK-s event"
+        "Only through a timeout event",
+        "Only through receiving duplicate ACKs",
+        "Through either a timeout event or receiving duplicate ACKs",
+        "Through both a timeout event and duplicate ACKs simultaneously"
       ],
       "answer": [
-        "A"
+        "C"
       ],
-      "explanation": "答案与解析见题库原始文档：Link and Switch 题库（含答案）。",
+      "explanation": "A TCP sender infers congestion from two loss signals: a retransmission timeout, or three duplicate ACKs (triggering fast retransmit). Either one alone signals congestion.",
       "source": "Link and Switch 题库（含答案）",
       "wangdao": false,
       "knowledge": "tcp",
       "stem_zh": "TCP发送方如何感知拥塞？",
       "stem_en": "How does TCP sender perceive congestion?",
       "options_zh": [
-        "[A] 和 [B] 之一",
-        "[A]：通过超时事件",
-        "[A] 和 [B]",
-        "[B]：通过接收重复的 ACK-s 事件"
+        "仅通过超时事件",
+        "仅通过接收重复 ACK",
+        "通过超时事件或接收重复 ACK 二者之一",
+        "同时通过超时事件和重复 ACK"
       ],
       "options_en": [
-        "Either [A] and [B]",
-        "[A]: Through a timeout event",
-        "Both [A] and [B]",
-        "[B]: Through a receiving duplicate ACK-s event"
+        "Only through a timeout event",
+        "Only through receiving duplicate ACKs",
+        "Through either a timeout event or receiving duplicate ACKs",
+        "Through both a timeout event and duplicate ACKs simultaneously"
       ],
-      "explanation_zh": "正确答案是 A. [A] 和 [B] 之一。该选项符合题意；B. [A]：通过超时事件；C. [A] 和 [B]；D. [B]：通过接收重复的 ACK-s 事件 与题意不符。 考点：第5章 传输层、TCP。传输层提供进程到进程的通信。TCP 提供面向连接、可靠的字节流；UDP 提供无连接、尽最大努力的数据报服务。",
-      "explanation_en": "For answers and analysis, see the original document of the question bank: Link and Switch question bank (including answers)."
+      "explanation_zh": "TCP 发送方通过两类丢包信号感知拥塞：重传超时（定时器到期），或收到 3 个重复 ACK（触发快速重传）。二者是「或」关系，任一发生即视为拥塞并触发响应，故选 C。仅超时或仅重复 ACK 都只答了一半，二者「同时」发生也非题干本意。",
+      "explanation_en": "A TCP sender infers congestion from two loss signals: a retransmission timeout, or three duplicate ACKs (triggering fast retransmit). Either one alone signals congestion, so the answer is 'either' (C). Options A and B each cover only half, and D incorrectly requires both."
     },
     {
       "id": "BK-0056",
