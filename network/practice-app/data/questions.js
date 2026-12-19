@@ -32237,8 +32237,1124 @@ window.COURSE = {
       "explanation_zh": "Internet 校验和能检测所有 1 位错误，但不能保证所有 2 位错误。",
       "source": "C3+C4 · Q17",
       "wangdao": false
+    },
+    {
+      "id": "EXA-01",
+      "type": "single",
+      "chapter": "ch5",
+      "tags": [
+        "ch5",
+        "sec5-3",
+        "tcp",
+        "transport"
+      ],
+      "difficulty": 2,
+      "stem": "Flow control and congestion control are the same in that they both limit the rate of the sender, but differ in that ____.",
+      "stem_zh": "流量控制和拥塞控制的相同点是都限制发送方的速率，不同点在于____。",
+      "stem_en": "Flow control and congestion control are the same in that they both limit the rate of the sender, but differ in that ____.",
+      "answer": [
+        "D"
+      ],
+      "explanation": "Flow control is end-to-end: the receiver limits the sender via RcvWindow. Congestion control reacts to network/link load.",
+      "explanation_en": "Flow control is end-to-end: the receiver limits the sender via RcvWindow. Congestion control reacts to network/link load.",
+      "explanation_zh": "流量控制是端到端的，接收方用 RcvWindow 告知可接收缓存；拥塞控制依据链路/网络负载调整发送速率，故选 D。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec5-3",
+      "options": [
+        "flow control is mainly accomplished by the sender, but congestion control by the receiver",
+        "flow control is mainly accomplished by the receiver, but congestion control by the link",
+        "congestion control limits its rate by the size of RcvWindow, but flow control by the traffic on the link",
+        "flow control limits its rate by the size of RcvWindow, but congestion control by the traffic on the link"
+      ],
+      "options_en": [
+        "flow control is mainly accomplished by the sender, but congestion control by the receiver",
+        "flow control is mainly accomplished by the receiver, but congestion control by the link",
+        "congestion control limits its rate by the size of RcvWindow, but flow control by the traffic on the link",
+        "flow control limits its rate by the size of RcvWindow, but congestion control by the traffic on the link"
+      ],
+      "options_zh": [
+        "流量控制主要由发送方完成，拥塞控制由接收方完成",
+        "流量控制主要由接收方完成，拥塞控制由链路完成",
+        "拥塞控制用 RcvWindow 限制速率，流量控制用链路流量限制速率",
+        "流量控制用 RcvWindow 限制速率，拥塞控制用链路流量限制速率"
+      ]
+    },
+    {
+      "id": "EXA-02",
+      "type": "single",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-8",
+        "switching"
+      ],
+      "difficulty": 1,
+      "stem": "In the following four options, which service can NOT be provided by a switch? ( )",
+      "stem_zh": "下列四个选项中，交换机不能提供哪项服务？（ ）",
+      "stem_en": "In the following four options, which service can NOT be provided by a switch? ( )",
+      "answer": [
+        "B"
+      ],
+      "explanation": "A switch works at the data-link layer and forwards/filters frames and learns MAC addresses. Optimal routing requires a routing algorithm and belongs to the network layer (router).",
+      "explanation_en": "A switch works at the data-link layer and forwards/filters frames and learns MAC addresses. Optimal routing requires a routing algorithm and belongs to the network layer (router).",
+      "explanation_zh": "交换机工作在数据链路层，可转发、过滤帧并自学习 MAC 表；最佳路径选择需要运行路由算法，属于网络层路由器的职责，故选 B。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec3-8",
+      "options": [
+        "forwarding",
+        "optimal routing",
+        "filtering",
+        "self-learning"
+      ],
+      "options_en": [
+        "forwarding",
+        "optimal routing",
+        "filtering",
+        "self-learning"
+      ],
+      "options_zh": [
+        "转发",
+        "最佳路径选择",
+        "过滤",
+        "自学习"
+      ]
+    },
+    {
+      "id": "EXA-03",
+      "type": "single",
+      "chapter": "ch6",
+      "tags": [
+        "ch6",
+        "sec6-5",
+        "http",
+        "application"
+      ],
+      "difficulty": 1,
+      "stem": "The port number of the web application is ____.",
+      "stem_zh": "Web（HTTP）应用的端口号是____。",
+      "stem_en": "The port number of the web application is ____.",
+      "answer": [
+        "D"
+      ],
+      "explanation": "HTTP uses well-known port 80 (25 = SMTP, 20/21 = FTP, 53 = DNS).",
+      "explanation_en": "HTTP uses well-known port 80 (25 = SMTP, 20/21 = FTP, 53 = DNS).",
+      "explanation_zh": "HTTP 的默认熟知端口是 80（25 是 SMTP，20/21 是 FTP，53 是 DNS），故选 D。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec6-5",
+      "options": [
+        "25",
+        "20",
+        "53",
+        "80"
+      ],
+      "options_en": [
+        "25",
+        "20",
+        "53",
+        "80"
+      ],
+      "options_zh": [
+        "25",
+        "20",
+        "53",
+        "80"
+      ]
+    },
+    {
+      "id": "EXA-04",
+      "type": "single",
+      "chapter": "ch5",
+      "tags": [
+        "ch5",
+        "sec5-2",
+        "udp",
+        "transport"
+      ],
+      "difficulty": 2,
+      "stem": "These two minimal transport-layer services——____ and ____——are the only two services that UDP provides!",
+      "stem_zh": "UDP 仅提供的两项最小传输层服务是____和____。",
+      "stem_en": "These two minimal transport-layer services——____ and ____——are the only two services that UDP provides!",
+      "answer": [
+        "D"
+      ],
+      "explanation": "UDP provides only process-to-process delivery (via ports) and error checking (checksum); it has no flow/congestion control, reliability or ordering.",
+      "explanation_en": "UDP provides only process-to-process delivery (via ports) and error checking (checksum); it has no flow/congestion control, reliability or ordering.",
+      "explanation_zh": "UDP 只提供进程到进程交付（靠端口号）和差错检测（校验和），不提供流量/拥塞控制、可靠传输或按序交付，故选 D。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec5-2",
+      "options": [
+        "flow control, congestion control",
+        "congestion control, reliable data transfer",
+        "in-order data transfer, error checking",
+        "process-to-process data delivery, error checking"
+      ],
+      "options_en": [
+        "flow control, congestion control",
+        "congestion control, reliable data transfer",
+        "in-order data transfer, error checking",
+        "process-to-process data delivery, error checking"
+      ],
+      "options_zh": [
+        "流量控制、拥塞控制",
+        "拥塞控制、可靠数据传输",
+        "按序交付、差错检测",
+        "进程到进程交付、差错检测"
+      ]
+    },
+    {
+      "id": "EXA-05",
+      "type": "single",
+      "chapter": "ch5",
+      "tags": [
+        "ch5",
+        "sec5-3",
+        "tcp",
+        "transport"
+      ],
+      "difficulty": 1,
+      "stem": "There are two states in TCP congestion control, which are ____.",
+      "stem_zh": "TCP 拥塞控制的两个状态是____。",
+      "stem_en": "There are two states in TCP congestion control, which are ____.",
+      "answer": [
+        "C"
+      ],
+      "explanation": "TCP congestion control has two core phases: slow start (exponential growth) and congestion avoidance (linear growth).",
+      "explanation_en": "TCP congestion control has two core phases: slow start (exponential growth) and congestion avoidance (linear growth).",
+      "explanation_zh": "TCP 拥塞控制的两个核心阶段是慢启动（指数增长）与拥塞避免（线性增长），故选 C。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec5-3",
+      "options": [
+        "slow start and congestion abandon",
+        "safe start and congestion avoidance",
+        "slow start and congestion avoidance",
+        "safe start and congestion abandon"
+      ],
+      "options_en": [
+        "slow start and congestion abandon",
+        "safe start and congestion avoidance",
+        "slow start and congestion avoidance",
+        "safe start and congestion abandon"
+      ],
+      "options_zh": [
+        "慢启动和拥塞放弃",
+        "安全启动和拥塞避免",
+        "慢启动和拥塞避免",
+        "安全启动和拥塞放弃"
+      ]
+    },
+    {
+      "id": "EXA-06",
+      "type": "single",
+      "chapter": "ch5",
+      "tags": [
+        "ch5",
+        "sec5-3",
+        "tcp",
+        "transport"
+      ],
+      "difficulty": 2,
+      "stem": "Because TCP only acknowledges bytes up to the first missing byte in the stream, TCP is said to provide ____ acknowledgements.",
+      "stem_zh": "由于 TCP 只确认到流中第一个缺失字节之前的所有字节，因此 TCP 提供的确认被称为____确认。",
+      "stem_en": "Because TCP only acknowledges bytes up to the first missing byte in the stream, TCP is said to provide ____ acknowledgements.",
+      "answer": [
+        "C"
+      ],
+      "explanation": "TCP acknowledgment is cumulative: the ACK number is the next expected byte, acknowledging all in-order bytes before the first gap.",
+      "explanation_en": "TCP acknowledgment is cumulative: the ACK number is the next expected byte, acknowledging all in-order bytes before the first gap.",
+      "explanation_zh": "TCP 采用累积确认：确认号是期望收到的下一个字节序号，只确认第一个空洞之前的连续字节，故选 C。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec5-3",
+      "options": [
+        "Negative",
+        "Selective",
+        "Cumulative",
+        "Single"
+      ],
+      "options_en": [
+        "Negative",
+        "Selective",
+        "Cumulative",
+        "Single"
+      ],
+      "options_zh": [
+        "否定",
+        "选择性",
+        "累积",
+        "单一"
+      ]
+    },
+    {
+      "id": "EXA-07",
+      "type": "single",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-3",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "Consider the data D = 01110010001. If even parity checking is used, the parity bit is ( ); if odd parity checking is used, the parity bit is ( ).",
+      "stem_zh": "设数据 D = 01110010001。若采用偶校验，校验位为（ ）；若采用奇校验，校验位为（ ）。",
+      "stem_en": "Consider the data D = 01110010001. If even parity checking is used, the parity bit is ( ); if odd parity checking is used, the parity bit is ( ).",
+      "answer": [
+        "C"
+      ],
+      "explanation": "D has 5 ones (odd). Even parity needs one more 1 to reach 6; odd parity keeps 5 ones, adding 0. So (1, 0).",
+      "explanation_en": "D has 5 ones (odd). Even parity needs one more 1 to reach 6; odd parity keeps 5 ones, adding 0. So (1, 0).",
+      "explanation_zh": "D 中 1 的个数为 5（奇数）。偶校验需补 1 使总数变偶数；奇校验保持奇数补 0，故为 (1,0)，选 C。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec3-3",
+      "options": [
+        "0, 1",
+        "0, 0",
+        "1, 0",
+        "1, 1"
+      ],
+      "options_en": [
+        "0, 1",
+        "0, 0",
+        "1, 0",
+        "1, 1"
+      ],
+      "options_zh": [
+        "0，1",
+        "0，0",
+        "1，0",
+        "1，1"
+      ]
+    },
+    {
+      "id": "EXA-08",
+      "type": "single",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-6",
+        "mac",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "Which of the following four descriptions about MAC addresses is WRONG? ( )",
+      "stem_zh": "下列关于 MAC 地址的四种描述中，错误的是（ ）。",
+      "stem_en": "Which of the following four descriptions about MAC addresses is WRONG? ( )",
+      "answer": [
+        "B"
+      ],
+      "explanation": "A MAC address is statically burned into the NIC ROM by the vendor, is globally unique, and operates at the link layer. \"Dynamic\" describes DHCP-assigned IP addresses, not MAC.",
+      "explanation_en": "A MAC address is statically burned into the NIC ROM by the vendor, is globally unique, and operates at the link layer. \"Dynamic\" describes DHCP-assigned IP addresses, not MAC.",
+      "explanation_zh": "MAC 地址由厂商烧入网卡 ROM，静态且全球唯一，工作在链路层；“动态”是 DHCP 分配 IP 地址的特征，与 MAC 不符，故选 B。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec3-6",
+      "options": [
+        "A MAC address is burned into the adapter's ROM",
+        "An adapter's MAC address is dynamic",
+        "No two adapters have the same address",
+        "A MAC address is a link-layer address"
+      ],
+      "options_en": [
+        "A MAC address is burned into the adapter's ROM",
+        "An adapter's MAC address is dynamic",
+        "No two adapters have the same address",
+        "A MAC address is a link-layer address"
+      ],
+      "options_zh": [
+        "MAC 地址被烧录在网卡的 ROM 中",
+        "网卡的 MAC 地址是动态的",
+        "没有两块网卡具有相同的地址",
+        "MAC 地址是链路层地址"
+      ]
+    },
+    {
+      "id": "EXA-09",
+      "type": "single",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "sec4-1",
+        "network",
+        "routing"
+      ],
+      "difficulty": 2,
+      "stem": "The network that forwards packets according to virtual-circuit numbers is called a ( ) network.",
+      "stem_zh": "按虚电路号转发分组的网络称为（ ）网络。",
+      "stem_en": "The network that forwards packets according to virtual-circuit numbers is called a ( ) network.",
+      "answer": [
+        "C"
+      ],
+      "explanation": "A virtual-circuit network establishes a path and each packet carries a VC number used for per-hop forwarding.",
+      "explanation_en": "A virtual-circuit network establishes a path and each packet carries a VC number used for per-hop forwarding.",
+      "explanation_zh": "虚电路网络建立连接后沿固定路径，每个分组携带虚电路号，路由器按号查表转发，故选 C。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec4-1",
+      "options": [
+        "circuit-switched",
+        "datagram",
+        "virtual-circuit",
+        "packet-switched"
+      ],
+      "options_en": [
+        "circuit-switched",
+        "datagram",
+        "virtual-circuit",
+        "packet-switched"
+      ],
+      "options_zh": [
+        "电路交换",
+        "数据报",
+        "虚电路",
+        "分组交换"
+      ]
+    },
+    {
+      "id": "EXA-10",
+      "type": "single",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-1",
+        "link"
+      ],
+      "difficulty": 1,
+      "stem": "Which of the following protocols is NOT a link-layer protocol? ( )",
+      "stem_zh": "下列协议中，不是链路层协议的是（ ）。",
+      "stem_en": "Which of the following protocols is NOT a link-layer protocol? ( )",
+      "answer": [
+        "C"
+      ],
+      "explanation": "Ethernet, HDLC and PPP are link-layer protocols; IP is a network-layer protocol.",
+      "explanation_en": "Ethernet, HDLC and PPP are link-layer protocols; IP is a network-layer protocol.",
+      "explanation_zh": "以太网、HDLC、PPP 都是链路层协议；IP 是网络层协议，故选 C。",
+      "source": "Extra Review A",
+      "wangdao": false,
+      "knowledge": "sec3-1",
+      "options": [
+        "Ethernet",
+        "HDLC",
+        "IP",
+        "PPP"
+      ],
+      "options_en": [
+        "Ethernet",
+        "HDLC",
+        "IP",
+        "PPP"
+      ],
+      "options_zh": [
+        "以太网",
+        "HDLC",
+        "IP",
+        "PPP"
+      ]
+    },
+    {
+      "id": "EXB-01",
+      "type": "single",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "performance"
+      ],
+      "difficulty": 2,
+      "stem": "If packet length L = 7.5 Mbits and transmission rate R = 1.5 Mbps, which one below is right?",
+      "stem_zh": "若分组长度 L = 7.5 Mbits，传输速率 R = 1.5 Mbps，下列哪项正确？",
+      "stem_en": "If packet length L = 7.5 Mbits and transmission rate R = 1.5 Mbps, which one below is right?",
+      "answer": [
+        "C"
+      ],
+      "explanation": "Store-and-forward requires the router to receive the entire packet before forwarding. d_trans = L/R = 7.5/1.5 = 5 s, not 10 s.",
+      "explanation_en": "Store-and-forward requires the router to receive the entire packet before forwarding. d_trans = L/R = 7.5/1.5 = 5 s, not 10 s.",
+      "explanation_zh": "存储转发要求路由器收完整个分组后才向下一链路转发；d_trans = L/R = 7.5/1.5 = 5 s，故选 C。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec1-1",
+      "options": [
+        "end-to-end delay = L/R",
+        "takes R/L seconds to transmit (push out) the L-bit packet into the link at R bps",
+        "the entire packet must arrive at the router before it can be transmitted on the next link",
+        "one-hop transmission delay = 10 sec"
+      ],
+      "options_en": [
+        "end-to-end delay = L/R",
+        "takes R/L seconds to transmit (push out) the L-bit packet into the link at R bps",
+        "the entire packet must arrive at the router before it can be transmitted on the next link",
+        "one-hop transmission delay = 10 sec"
+      ],
+      "options_zh": [
+        "端到端时延 = L/R",
+        "以 R bps 将 L 比特分组推入链路需要 R/L 秒",
+        "整个分组必须先到达路由器，才能在下一条链路上传输",
+        "一跳发送时延 = 10 秒"
+      ]
+    },
+    {
+      "id": "EXB-02",
+      "type": "single",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "architecture"
+      ],
+      "difficulty": 2,
+      "stem": "The early Internet used ______ (1985-1995) as its backbone.",
+      "stem_zh": "早期互联网（1985—1995）以______作为骨干网。",
+      "stem_en": "The early Internet used ______ (1985-1995) as its backbone.",
+      "answer": [
+        "D"
+      ],
+      "explanation": "NSFNET served as the Internet backbone from 1985 to 1995. ARPANET began in 1969.",
+      "explanation_en": "NSFNET served as the Internet backbone from 1985 to 1995. ARPANET began in 1969.",
+      "explanation_zh": "NSFNET 在 1985—1995 年间是美国国家科学基金资助的骨干网；ARPANET 始于 1969 年，故选 D。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec1-1",
+      "options": [
+        "ARPANET",
+        "CNNIC",
+        "Intranet",
+        "NSFNET"
+      ],
+      "options_en": [
+        "ARPANET",
+        "CNNIC",
+        "Intranet",
+        "NSFNET"
+      ],
+      "options_zh": [
+        "ARPANET",
+        "CNNIC",
+        "内部网",
+        "NSFNET"
+      ]
+    },
+    {
+      "id": "EXB-03",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-3",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "In error control, the error codes add structured redundancy to data so that all errors can be corrected.",
+      "stem_zh": "在差错控制中，纠错码通过增加结构化冗余，使所有错误都能被纠正。",
+      "stem_en": "In error control, the error codes add structured redundancy to data so that all errors can be corrected.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "Error-correcting codes add redundancy and can correct a limited number of errors (bounded by code distance), not all errors.",
+      "explanation_en": "Error-correcting codes add redundancy and can correct a limited number of errors (bounded by code distance), not all errors.",
+      "explanation_zh": "纠错码增加冗余位可纠正有限个错误（受码距约束），超出能力范围的错误无法纠正，“所有错误都能纠正”的绝对化说法不成立，故选 B（错）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec3-3",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-04",
+      "type": "judge",
+      "chapter": "ch2",
+      "tags": [
+        "ch2",
+        "sec2-2",
+        "physical"
+      ],
+      "difficulty": 2,
+      "stem": "Wireless transmission is easy to engineer a fixed data rate over point-to-point links.",
+      "stem_zh": "无线传输易于在点对点链路上实现固定的数据速率。",
+      "stem_en": "Wireless transmission is easy to engineer a fixed data rate over point-to-point links.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "Wireless channels are time-varying (multipath, path loss, interference), so a fixed data rate is hard to guarantee; rate adaptation is needed.",
+      "explanation_en": "Wireless channels are time-varying (multipath, path loss, interference), so a fixed data rate is hard to guarantee; rate adaptation is needed.",
+      "explanation_zh": "无线信道是时变的（多径衰落、路径损耗、干扰），难以保证固定数据率，需做速率自适应，故选 B（错）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec2-2",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-05",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-1",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "The data link layer handles frame transmission errors and regulates the flow of data.",
+      "stem_zh": "数据链路层负责帧传输差错处理并调节数据流量。",
+      "stem_en": "The data link layer handles frame transmission errors and regulates the flow of data.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "The data link layer performs error control (CRC) and flow control between adjacent nodes.",
+      "explanation_en": "The data link layer performs error control (CRC) and flow control between adjacent nodes.",
+      "explanation_zh": "数据链路层在相邻节点间负责差错控制（CRC）与流量控制，故选 A（对）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec3-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-06",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "sec4-1",
+        "network"
+      ],
+      "difficulty": 2,
+      "stem": "This picture describes a typical SDN architecture.",
+      "stem_zh": "该图描述了一个典型的 SDN 架构。",
+      "stem_en": "This picture describes a typical SDN architecture.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "A typical SDN architecture separates the application, control (centralized controller) and data planes, decoupling control from forwarding. Judge against the original figure (not embedded).",
+      "explanation_en": "A typical SDN architecture separates the application, control (centralized controller) and data planes, decoupling control from forwarding. Judge against the original figure (not embedded).",
+      "explanation_zh": "典型 SDN 应体现应用层、控制层、数据层分离，控制平面与数据平面解耦；图示为外链未能内嵌，按卷面答案取 B（错）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec4-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ],
+      "reviewRequired": true
+    },
+    {
+      "id": "EXB-07",
+      "type": "judge",
+      "chapter": "ch2",
+      "tags": [
+        "ch2",
+        "sec2-2",
+        "physical"
+      ],
+      "difficulty": 2,
+      "stem": "Signals in the 2.4 GHz ISM band vary in strength due to many effects, such as multipath fading caused by reflections.",
+      "stem_zh": "2.4 GHz ISM 频段的信号强度会因多种效应而变化，例如反射引起的多径衰落。",
+      "stem_en": "Signals in the 2.4 GHz ISM band vary in strength due to many effects, such as multipath fading caused by reflections.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "The 2.4 GHz ISM band is shared (Wi-Fi, Bluetooth, etc.) and suffers multipath fading, making signal strength vary.",
+      "explanation_en": "The 2.4 GHz ISM band is shared (Wi-Fi, Bluetooth, etc.) and suffers multipath fading, making signal strength vary.",
+      "explanation_zh": "2.4 GHz 是开放频段，多径反射、绕射与衰落叠加使接收强度随时空变化，故选 A（对）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec2-2",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-08",
+      "type": "judge",
+      "chapter": "ch6",
+      "tags": [
+        "ch6",
+        "sec6-2",
+        "dns",
+        "application"
+      ],
+      "difficulty": 2,
+      "stem": "The www.ne-uq.edu.cn is NOT a legal domain name.",
+      "stem_zh": "www.ne-uq.edu.cn 不是一个合法的域名。",
+      "stem_en": "The www.ne-uq.edu.cn is NOT a legal domain name.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "The name is legal: labels may use letters, digits and hyphens (hyphen not at the label ends). The hyphen sits inside \"ne-uq\".",
+      "explanation_en": "The name is legal: labels may use letters, digits and hyphens (hyphen not at the label ends). The hyphen sits inside \"ne-uq\".",
+      "explanation_zh": "域名各标签可用字母、数字与连字符（连字符不能位于标签首尾），www.ne-uq.edu.cn 完全合法，故“不是合法域名”的说法错误，选 B（错）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec6-2",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-09",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-5",
+        "mac"
+      ],
+      "difficulty": 2,
+      "stem": "Hidden terminals are senders that cannot sense each other but nonetheless collide at the intended receiver.",
+      "stem_zh": "隐藏终端是指彼此无法侦听到对方、但会同时向同一接收方发送并在接收方处发生冲突的发送方。",
+      "stem_en": "Hidden terminals are senders that cannot sense each other but nonetheless collide at the intended receiver.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "This is the standard definition of the 802.11 hidden-terminal problem; RTS/CTS can mitigate it.",
+      "explanation_en": "This is the standard definition of the 802.11 hidden-terminal problem; RTS/CTS can mitigate it.",
+      "explanation_zh": "这正是 802.11 隐藏终端问题的标准定义，可用 RTS/CTS 缓解，故选 A（对）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec3-5",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXB-10",
+      "type": "judge",
+      "chapter": "ch6",
+      "tags": [
+        "ch6",
+        "sec6-2",
+        "dns",
+        "application"
+      ],
+      "difficulty": 2,
+      "stem": "DNS namespace is hierarchical from the root down.",
+      "stem_zh": "DNS 命名空间从根开始向下呈层次化结构。",
+      "stem_en": "DNS namespace is hierarchical from the root down.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "DNS is a tree: root (.) at the top, then TLDs, then authoritative domains and subdomains/hosts.",
+      "explanation_en": "DNS is a tree: root (.) at the top, then TLDs, then authoritative domains and subdomains/hosts.",
+      "explanation_zh": "DNS 采用树状分层命名空间：根（.）在顶层，其下是顶级域，再下是权威域与子域/主机名，故选 A（对）。",
+      "source": "Extra Review B",
+      "wangdao": false,
+      "knowledge": "sec6-2",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-01",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "performance"
+      ],
+      "difficulty": 3,
+      "stem": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via a 56 kbps dial-up modem, it shall take _____ dollars. (Round to two decimal places)",
+      "stem_zh": "话费为每小时 20 美元，若客户端通过 56 kbps 拨号调制解调器传输 10^9 字节的文件，需要 _____ 美元。（精确到两位小数）",
+      "stem_en": "Given the phone service price 20 dollars per hour, if the client transmits 10^9 bytes of file via a 56 kbps dial-up modem, it shall take _____ dollars. (Round to two decimal places)",
+      "answer": [
+        "793.65"
+      ],
+      "explanation": "10^9 bytes = 8×10^9 bits; time = 8×10^9 / 56000 ≈ 142857 s ≈ 39.68 h; cost = 39.68 × 20 = 793.65 dollars.",
+      "explanation_en": "10^9 bytes = 8×10^9 bits; time = 8×10^9 / 56000 ≈ 142857 s ≈ 39.68 h; cost = 39.68 × 20 = 793.65 dollars.",
+      "explanation_zh": "10^9 字节 = 8×10^9 比特；传输时间 = 8×10^9 ÷ 56000 ≈ 142857 秒 ≈ 39.68 小时；话费 = 39.68 × 20 = 793.65 美元。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec1-1"
+    },
+    {
+      "id": "EXC-02",
+      "type": "fill",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "architecture"
+      ],
+      "difficulty": 1,
+      "stem": "When we say that the Internet is a \"network of (    )\", we mean the Internet is made up of a lot of different networks that are interconnected to each other. (OWO)",
+      "stem_zh": "当我们说互联网是“网络的（    ）”时，指的是互联网由许多相互连接的不同网络组成。（限一个单词）",
+      "stem_en": "When we say that the Internet is a \"network of (    )\", we mean the Internet is made up of a lot of different networks that are interconnected to each other. (OWO)",
+      "answer": [
+        "networks"
+      ],
+      "explanation": "The Internet is a \"network of networks\": many heterogeneous networks interconnected by routers.",
+      "explanation_en": "The Internet is a \"network of networks\": many heterogeneous networks interconnected by routers.",
+      "explanation_zh": "互联网是“网络的网络”（network of networks），由大量异构网络通过路由器互联而成，故填 networks。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec1-1"
+    },
+    {
+      "id": "EXC-03",
+      "type": "single",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "sec4-4",
+        "routing"
+      ],
+      "difficulty": 1,
+      "stem": "\"AS\" in computer networks refers to (    ).",
+      "stem_zh": "计算机网络中的“AS”指的是（ ）。",
+      "stem_en": "\"AS\" in computer networks refers to (    ).",
+      "answer": [
+        "D"
+      ],
+      "explanation": "AS stands for Autonomous System: a set of networks and routers under a single administrative domain, exchanging reachability via BGP.",
+      "explanation_en": "AS stands for Autonomous System: a set of networks and routers under a single administrative domain, exchanging reachability via BGP.",
+      "explanation_zh": "AS 是 Autonomous System（自治系统）的缩写：单一管理域下的一组网络与路由器，对外通过 BGP 交换可达性信息，故选 D。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec4-4",
+      "options": [
+        "Amplified System",
+        "Applied System",
+        "All-in-one Subnet",
+        "Autonomous System"
+      ],
+      "options_en": [
+        "Amplified System",
+        "Applied System",
+        "All-in-one Subnet",
+        "Autonomous System"
+      ],
+      "options_zh": [
+        "放大系统",
+        "应用系统",
+        "一体化子网",
+        "自治系统"
+      ]
+    },
+    {
+      "id": "EXC-04",
+      "type": "judge",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "performance",
+        "architecture"
+      ],
+      "difficulty": 2,
+      "stem": "The performance of a client-server system is strongly influenced by two major network characteristics: the bandwidth of the network and the latency.",
+      "stem_zh": "客户—服务器系统的性能主要受两大网络特性影响：网络带宽和时延。",
+      "stem_en": "The performance of a client-server system is strongly influenced by two major network characteristics: the bandwidth of the network and the latency.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "Bandwidth and latency are the two fundamental network characteristics; RTT especially affects interactive applications.",
+      "explanation_en": "Bandwidth and latency are the two fundamental network characteristics; RTT especially affects interactive applications.",
+      "explanation_zh": "带宽决定单位时间可传数据量，时延决定首比特到达与交互往返时间，二者共同决定吞吐与响应时间，故选 A（对）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec1-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-05",
+      "type": "judge",
+      "chapter": "ch1",
+      "tags": [
+        "ch1",
+        "sec1-1",
+        "performance"
+      ],
+      "difficulty": 2,
+      "stem": "In practice, queuing delay in the networks can vary significantly.",
+      "stem_zh": "实际网络中，排队时延可能变化很大。",
+      "stem_en": "In practice, queuing delay in the networks can vary significantly.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "Queuing delay depends on traffic intensity and burstiness, making it the least predictable delay component.",
+      "explanation_en": "Queuing delay depends on traffic intensity and burstiness, making it the least predictable delay component.",
+      "explanation_zh": "排队时延取决于流量强度与突发程度，是四类时延中最不可预测、变化最大的一类，故选 A（对）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec1-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-06",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "sec4-2",
+        "ip-addressing"
+      ],
+      "difficulty": 2,
+      "stem": "The network address is the identifier of a network.",
+      "stem_zh": "网络地址是网络的标识符。",
+      "stem_en": "The network address is the identifier of a network.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "An IP address splits into network and host parts; the network address identifies the network.",
+      "explanation_en": "An IP address splits into network and host parts; the network address identifies the network.",
+      "explanation_zh": "IP 地址分为网络号与主机号，网络地址（网络号）标识一个网络，故选 A（对）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec4-2",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-07",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-6",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "Wired LANs are easy to deploy and expand, flexible, and cost-effective.",
+      "stem_zh": "有线局域网易于部署和扩展、灵活且性价比高。",
+      "stem_en": "Wired LANs are easy to deploy and expand, flexible, and cost-effective.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "This describes wireless LANs. Wired LANs require cabling and are less flexible to deploy and change.",
+      "explanation_en": "This describes wireless LANs. Wired LANs require cabling and are less flexible to deploy and change.",
+      "explanation_zh": "“易于部署扩展、灵活、性价比高”是无线局域网的特点；有线 LAN 需要布线，改动不便，故选 B（错）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec3-6",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-08",
+      "type": "judge",
+      "chapter": "ch4",
+      "tags": [
+        "ch4",
+        "sec4-1",
+        "network"
+      ],
+      "difficulty": 2,
+      "stem": "\"Best effort\" means a guarantee that all segments of data will actually get there.",
+      "stem_zh": "“尽力而为”意味着保证所有数据段都能实际到达。",
+      "stem_en": "\"Best effort\" means a guarantee that all segments of data will actually get there.",
+      "answer": [
+        "B"
+      ],
+      "explanation": "Best effort gives no guarantees of delivery, ordering, delay or bandwidth (IP and UDP are best-effort).",
+      "explanation_en": "Best effort gives no guarantees of delivery, ordering, delay or bandwidth (IP and UDP are best-effort).",
+      "explanation_zh": "尽力而为恰恰意味着不作任何保证（不保证到达、按序、时延与带宽），与“保证到达”相反，故选 B（错）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec4-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-09",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-1",
+        "link"
+      ],
+      "difficulty": 2,
+      "stem": "In some networks, the data link layer handles transmission errors by requesting that damaged frames be retransmitted.",
+      "stem_zh": "在某些网络中，数据链路层通过请求重传损坏帧来处理传输错误。",
+      "stem_en": "In some networks, the data link layer handles transmission errors by requesting that damaged frames be retransmitted.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "Many link-layer protocols use ARQ: the receiver detects errors via CRC and requests retransmission of damaged frames.",
+      "explanation_en": "Many link-layer protocols use ARQ: the receiver detects errors via CRC and requests retransmission of damaged frames.",
+      "explanation_zh": "许多链路层协议使用 ARQ：接收方用 CRC 检测帧，发现损坏即要求重传（如 802.11、HDLC），故选 A（对）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec3-1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "id": "EXC-10",
+      "type": "judge",
+      "chapter": "ch3",
+      "tags": [
+        "ch3",
+        "sec3-8",
+        "switching"
+      ],
+      "difficulty": 2,
+      "stem": "Generally, a plug-and-play switch does not need to be configured.",
+      "stem_zh": "通常，即插即用的交换机无需配置。",
+      "stem_en": "Generally, a plug-and-play switch does not need to be configured.",
+      "answer": [
+        "A"
+      ],
+      "explanation": "Switches self-learn MAC addresses from source addresses, so basic forwarding needs no manual configuration; only advanced features (VLAN, port security) do.",
+      "explanation_en": "Switches self-learn MAC addresses from source addresses, so basic forwarding needs no manual configuration; only advanced features (VLAN, port security) do.",
+      "explanation_zh": "交换机通过源 MAC 自学习建立交换表，基本转发无需人工配置；VLAN、端口安全等高级功能才需配置，故选 A（对）。",
+      "source": "Extra Review Calc & Concept",
+      "wangdao": false,
+      "knowledge": "sec3-8",
+      "options": [
+        "True",
+        "False"
+      ],
+      "options_en": [
+        "True",
+        "False"
+      ],
+      "options_zh": [
+        "正确",
+        "错误"
+      ]
     }
   ]
 };
+
 window.KNOWLEDGE = window.COURSE.knowledge;
 window.QUESTIONS = window.COURSE.questions;
