@@ -1,0 +1,3432 @@
+
+======================================================================
+文件：C1 认识网络_题库.docx
+======================================================================
+
+Computer Networks Question Bank
+I. Single-Choice Questions
+Q1. Considering "Why layering in the Internet", which one is WRONG?
+A. explicit structure allows identification, relationship of complex system's pieces
+B. modularization eases maintenance
+C. being able to joint more countries/regions in the implementation of the Internet
+D. change of implementation of layer's service is transparent to the rest of the Internet
+Answer: C
+【答案与解析】
+答案：C. 能够联合更多国家/地区实施互联网
+A. 显式结构便于识别复杂系统各部分的关系：错误（这是分层的优点）。分层正是为把复杂系统拆成可辨识的模块。
+B. 模块化简化维护、便于系统更新：错误（这是分层的优点）。某层实现改动不影响其他层，是分层最常被引用的收益。
+C. 能联合更多国家/地区实施互联网：正确（本题要选的「不属于分层理由」）。分层的收益是结构清晰、模块化、实现透明与标准化，与地域扩张没有技术因果关系，属与题意不符。
+D. 层服务实现的更改对其余部分透明：错误（这是分层的优点）。只要服务接口不变，下层换实现不影响上层。
+综合解析：题干问「哪一项不是分层的原因」。A、B、D 分别对应结构清晰、模块化维护、实现透明三大标准理由；C 讲的是地理/组织覆盖，与分层的技术动机无关，故选 C。考点：分层体系结构的动机。
+Q2. PINDUODUO wants to keep a purchase record for each customer. What technology is used?
+A. Cookies
+B. FTP
+C. Cache
+D. DNS
+Answer: A
+【答案与解析】
+答案：A. 曲奇饼
+A. Cookies：正确（原解析误译为「曲奇饼」）。HTTP 本身无状态，服务器用 Set-Cookie 在浏览器写入标识，后续请求自动带回，从而按用户保存购物车与购买记录。
+B. FTP：错误。FTP 是文件传输协议，不维护用户会话与购买状态，属职责错位。
+C. Cache：错误。缓存保存的是资源副本以加速访问，不按用户身份保存交易记录，属概念混淆。
+D. DNS：错误。DNS 做域名到 IP 的解析，与用户状态跟踪无关。
+综合解析：题干关键条件是「为每个顾客保留购买记录」，即跨请求识别同一用户。在无状态 HTTP 上承担这一职责的是 Cookie 会话机制，故选 A；B、C、D 分别是文件传输、资源缓存、名字解析。考点：HTTP 无状态与 Cookie。
+Q3. What is the feature of a Virus?
+A. Requires some form of human interaction to spread
+B. Shall vanish after a period of time
+C. No user replication needed
+D. Can not affect off-line computer
+Answer: A
+【答案与解析】
+答案：A. 需要某种形式的人类互动才能传播
+A. 需要某种形式的人类交互才能传播：正确。病毒必须依附于宿主程序/文件，靠用户打开附件、运行程序等操作被激活并扩散，这是区别于蠕虫的关键特征。
+B. 一段时间后会消失：错误。病毒不会自动消亡，需要查杀或清除宿主，属判断偏差。
+C. 无需用户复制：错误。这描述的是可自我传播、无需人工干预的蠕虫，把病毒与蠕虫混淆，属概念错误。
+D. 不影响离线电脑：错误。病毒可经 U 盘、移动介质感染未联网主机，离线并不免疫，属概念错误。
+综合解析：判据是「病毒 vs 蠕虫」的传播条件：病毒需要宿主和人为触发，蠕虫可主动扫描并自我传播。A 符合病毒定义；B 无依据、C 是蠕虫特征、D 忽视离线介质传播。考点：恶意软件基础（与第 1 章时延等知识点无关，原解析标注不准确）。
+Q4. Which delay depends on link distance?
+A. Processing delay
+B. Queueing delay
+C. Transmission delay
+D. Propagation delay
+Answer: D
+【答案与解析】
+答案：D. 传播延迟
+A. 处理时延：错误。取决于路由器检错、查转发表的速度，与链路距离无关。
+B. 排队时延：错误。取决于流量强度与队列拥塞程度，与距离无关。
+C. 传输（发送）时延：错误。d_trans = L/R，由分组长度与链路带宽决定，与距离无关。
+D. 传播时延：正确。d_prop = 链路距离 m / 传播速率 s，是四类时延中唯一随链路距离线性增长的。
+综合解析：四类时延中只有传播时延含「距离」这一变量：d_prop=m/s。处理时延看设备、排队时延看负载、传输时延看 L/R，均与 m 无关，故选 D。考点：结点时延的四个分量。
+Q5. Given `traceroute: gaia.cs.umass.edu to www.eurecom.fr`, which one is RIGHT?
+
+A. 1 cs-gw (128.119.240.254) 1 ms 1 ms 2 ms denotes 2 measurements
+B. "ms" denotes mile * second
+C. * * * means no response (probe lost, router not replying)
+D. The IP of gaia.cs.umass.edu is 193.55.113.142
+Answer: C
+【答案与解析】
+答案：C. * * * 表示无响应（探针丢失，路由器未回复）
+A. 1 cs-gw … 1 ms 1 ms 2 ms 表示 2 次测量：错误。traceroute 每跳默认发 3 个探针，三个时间值是 3 次测量的 RTT，次数判断错误。
+B. ms 表示 mile×second：错误。ms 是毫秒（millisecond），是时间单位不是长度×时间，属单位概念错误。
+C. * * * 表示无响应（探针丢失或路由器不回复）：正确。三次探针都未收到该跳的 ICMP 超时报文时，traceroute 用三个星号标记。
+D. gaia.cs.umass.edu 的 IP 是 193.55.113.142：错误。该地址是目的端 www.eurecom.fr 一侧的地址；gaia.cs.umass.edu 是 traceroute 的源主机，源/目的被张冠李戴。
+综合解析：判据是 traceroute 输出的格式：每跳 3 个探针、RTT 单位毫秒、无应答显示 * * *、第一跳是源端默认路由器而非目的主机。只有 C 与输出规则相符；A 少数一次、B 单位错、D 把目的地址安到源主机。考点：traceroute 与 ICMP。
+Q6. Which one is WRONG about router forwarding?
+A. if arrival rate exceeds transmission rate for a while, packets can be dropped when buffer fills
+B. destination address locates in arriving packet's tail
+C. routing: determines source-destination route taken by packets
+D. forwarding: move packets from router's input to appropriate output
+Answer: B
+【答案与解析】
+答案：B. 目的地址位于到达数据包的尾部
+A. 到达速率长时间超过发送速率时缓冲满会丢包：错误（该陈述正确）。这正是输出端口队列溢出的情形，不是要选的错误项。
+B. 目的地址位于到达分组的尾部：正确（这是本题要选的错误陈述）。目的 IP 写在 IP 首部（分组前部），路由器必须先读首部才能查表转发；放在尾部无法解释逐跳转发。
+C. 路由决定分组从源到目的所走的路径：错误（该陈述正确）。这是控制平面/路由算法的功能。
+D. 转发把分组从路由器输入端口移到合适的输出端口：错误（该陈述正确）。这是数据平面/转发的定义。
+综合解析：题干问「关于路由器转发哪项错误」。A、C、D 分别正确描述了队列溢出、路由选路、输入到输出的转发；只有 B 把目的地址的位置说成尾部，与 IP 首部格式不符，故选 B。考点：IP 首部与路由器转发。
+Q7. About the four sources of packet delay, which is WRONG?
+
+A. d_nodal=d_trans+d_queue+d_prop+d_proc
+B. Queueing delay (waiting at input link for transmission)
+C. d_proc: check bit errors and determine output link
+D. d_prop = L/R (where L: packet length in bits; R: link bandwidth in bps) — marked as wrong per exam key
+Answer: D
+【答案与解析】
+答案：D. d_prop = L/R（其中 L：以位为单位的数据包长度；R：以 bps 为单位的链路带宽）错误
+A. d_nodal = d_trans + d_queue + d_prop + d_proc：错误（该说法正确）。这是结点总时延的标准四项分解。
+B. 排队时延（在输入链路等待传输）：错误（该说法正确）。这是排队时延的定义。
+C. 处理时延：检查比特差错并确定输出链路。
+D. d_prop = L/R（按考试答案标记为错误）
+Q8. About the Internet, which is NOT true?
+
+A. Communication links contain fiber, copper, radio, satellite
+B. Billions of connected computing devices
+C. ISPs design protocols that control sending/receiving of messages
+D. Packet switches are routers and switches that forward packets
+Answer: C
+【答案与解析】
+答案：C. ISP 设计控制消息发送/接收的协议
+A. 通信链路包含光纤、铜线、无线电、卫星：错误（该陈述正确）。这是因特网链路介质的标准列举。
+B. 数十亿台互联计算设备：错误（该陈述正确）。端系统数量正是这一量级。
+C. ISP 设计控制消息发送/接收的协议：正确（这是要选的错误陈述）。协议由 IETF 等标准化组织以 RFC 形式制定，ISP 只负责部署与运营，职责主体错误。
+D. 分组交换机是转发分组的路由器和链路层交换机：错误（该陈述正确）。这是分组交换机的标准定义。
+综合解析：题干问关于因特网哪一句 NOT true。A、B、D 分别对应链路介质、端系统规模、分组交换机定义，都成立；C 把协议制定主体错写成 ISP，故选 C。考点：因特网组成与标准化组织。
+Q9. Over a fixed route, which delay component is variable?
+A. Queueing delay
+B. Transmission delay
+C. Processing delay
+D. Propagation delay
+Answer: A
+【答案与解析】
+答案：A. 排队延迟
+A. 排队时延：正确。它随其他流量的到达情况与队列拥塞程度变化，是固定路径上唯一不确定的分量。
+B. 传输时延：错误。L/R 中 L（分组长度）与 R（链路带宽）在固定路径上都是定值。
+C. 处理时延：错误。同一路由器的检错与查表时间近似恒定，通常视为常数。
+D. 传播时延：错误。d_prop=m/s，路径固定则距离与介质传播速率都固定。
+综合解析：题干限定 over a fixed route，故 L、R、m、s 与设备处理能力均固定，只有排队时延由同链路其他流量的随机到达决定，因此可变的是 A。考点：时延分量的可变性。
+Q10. Packet switching: which is WRONG?
+A. no congestion
+B. great for bursty data
+C. resource sharing feature
+D. simpler, no call setup
+Answer: A
+【答案与解析】
+答案：A. 没有拥堵
+A. 没有拥塞：正确（这是本题要选的错误陈述）。分组交换共享链路、缓存有限，流量强度接近或超过 1 时必然排队、时延增大甚至丢包。
+B. 非常适合突发数据：错误（该陈述正确）。按需占用链路，不预留固定资源，正是分组交换的优势。
+C. 资源共享：错误（该陈述正确）。多条连接统计复用同一链路。
+D. 更简单、无需呼叫建立：错误（该陈述正确）。相对电路交换省去建连过程。
+综合解析：题干问「关于分组交换哪项错误」。B、C、D 是分组交换的三个标准优点；A 声称不会拥塞与共享缓存的事实相悖（拥塞正是其代价），故选 A。考点：分组交换的优缺点。
+Q11. Classify: China Mobile inter-province fibre link
+A. ISP Core Network
+B. Local Area Network
+C. Mobile Network
+D. Home Network
+Answer: A
+【答案与解析】
+答案：A. ISP核心网络
+A. ISP 核心网络：正确。跨省光纤链路承载全省/全国聚合流量，位于运营商骨干（核心）网络，不属于用户侧接入。
+B. 局域网：错误。LAN 覆盖一栋楼或园区，与跨省距离不符。
+C. 移动网络：错误。移动网络指蜂窝无线接入侧；省际光纤是有线骨干传输，层次错位。
+D. 家庭网络：错误。家庭网络是最小范围的用户侧接入网。
+综合解析：判据是「覆盖范围 + 在 ISP 体系中的位置」。跨省、大容量、汇聚流量 → 运营商核心网，故选 A；B、D 范围过小，C 属接入侧而非骨干传输。考点：网络核心与 ISP 层次结构。
+Q12. Highest-throughput access technology?
+A. HFC
+B. Satellite
+C. DSL
+D. FTTH
+Answer: D
+【答案与解析】
+答案：D. 光纤到户
+A. HFC：错误（原解析误译为「氢氟碳化合物」）。混合光纤同轴是共享介质，带宽被小区用户分摊且上行受限。
+B. Satellite：错误。卫星链路传播时延长、受天气与波束共享影响，吞吐受限。
+C. DSL：错误。受电话铜线长度、线径与噪声限制，速率通常远低于光纤。
+D. FTTH：正确。光纤到户提供最大带宽、低衰减与强抗干扰，是当前吞吐量最高的接入技术。
+综合解析：题干问最高吞吐量的接入技术。四种介质中光纤的可用带宽与抗干扰能力最强，FTTH 把光纤直接引到用户，避免了 DSL/HFC 的铜线段瓶颈，故选 D。考点：接入网技术与吞吐量。
+Q13. One packet switch, store-and-forward, L=1500 bytes, R1=1 Mbps, R2=2 Mbps. Total end-to-end delay?
+A. 8 ms
+B. 18 ms
+C. 18 s
+D. 144 ms
+Answer: B  (1500*8/10^6 = 12 ms + 1500*8/(2*10^6) = 6 ms = 18 ms)
+【答案与解析】
+答案：B. 18 ms
+A. 8 ms：错误。既不是任一段的发送时延，也不是两段之和，无对应推导，属计算偏差。
+B. 18 ms：正确。L=1500B=12000bit；第一段 12000/10⁶=12 ms，第二段 12000/(2×10⁶)=6 ms；存储转发下两段串行，共 12+6=18 ms。
+C. 18 s：错误。数值与 18 ms 相同但单位放大 1000 倍，把毫秒写成秒，属单位错误。
+D. 144 ms：错误。相当于 12×12 ms，重复计入了分组长度或比特/字节换算，属计算偏差。
+综合解析：存储转发时端到端时延 = 各段 L/R 之和（忽略传播、排队、处理）。1500×8=12000 bit，12 ms + 6 ms = 18 ms，故选 B；C 单位错、A/D 数值无依据。易错：忘记把字节乘 8、或把两段速率相加。考点：发送时延与存储转发。
+Q14. At t = d_trans = L/R, where is the last bit?
+A. Just arriving at host B
+B. Just leaving host A
+C. In the link, not yet reached B
+D. Unknown
+Answer: B
+【答案与解析】
+答案：B. 刚离开主机A
+A. 刚到达主机 B：错误。忽略了传播时延；最后一位此刻才刚被推上链路，还需 m/s 才能到 B。
+B. 刚离开主机 A：正确。d_trans=L/R 是把整个分组的所有比特推上链路所需时间，t=L/R 时最后一位恰好离开 A。
+C. 在链路中、尚未到达 B：错误。这描述的是 t 介于 L/R 与 L/R+d_prop 之间的中间时刻，不是恰好 t=L/R。
+D. 未知：错误。由 L/R 的定义即可确定最后一位的位置，不存在不确定性。
+综合解析：抓住 d_trans 的定义：发送方把 L 比特全部推入链路需要 L/R 秒。t=L/R 是「推送结束、传播刚开始」的分界点，最后一位刚离开 A，故选 B；A 漏算传播时延，C 描述的是之后的一个区间。考点：发送时延与传播时延的分界。
+Q15. Which software is adopted as a professional packet analyzer?
+(Option corresponding to Wireshark, labeled B in the exam)
+Answer: B (Wireshark)
+【答案与解析】
+说明：原卷四个选项以图片/图标形式给出，文本未导出选项文字；以下按卷面答案 B（Wireshark）与题干用途逐项判定，A/C/D 只能按「非分组分析器」说明错因。
+A.（选项文字未导出）：错误。卷面答案为 B；专业分组分析器必须能抓取原始帧并按 Ethernet/IP/TCP 等协议解码首部，浏览器中打开网页、收发邮件等软件都不做这件事，与题意不符。
+B. Wireshark：正确（卷面答案）。Wireshark 是专用的分组嗅探与协议分析软件，可把网卡置于混杂模式捕获链路上所有帧，并逐层显示各协议字段，正是 professional packet analyzer。
+C.（选项文字未导出）：错误。此类干扰项一般是应用层客户端或网络配置工具，功能是发起/接收数据或配置参数，不是「捕获并解码任意分组」，属用途错位。
+D.（选项文字未导出）：错误。同理，与「专业分组分析」考点不符；若把它当成抓包工具，是把网络测试工具与协议分析器两个概念混淆。
+综合解析：判据是「能否捕获链路上传输的分组并按协议逐层解码」。Wireshark 具备混杂模式抓包、协议解析与显示过滤能力，故按卷面取 B。易错：把 ping、ipconfig 这类诊断命令当成协议分析器——它们只测试连通性或查看本机配置，不抓取并解析任意分组。
+Q16. Circuit-switched network would be more suitable for which application?
+A. email
+B. Voice call
+C. HTTP
+D. FTP
+Answer: B
+【答案与解析】
+答案：B. 语音通话
+A. 电子邮件：错误。突发、可容忍时延，用分组交换按需传输更省资源。
+B. 语音通话：正确。速率基本恒定、持续时间长、要求固定带宽与低时延抖动，电路交换预先预留端到端资源最匹配。
+C. HTTP：错误。短小的请求—响应，突发性强，建连开销相对不划算。
+D. 文件传输协议：错误。数据量大但速率波动、可容忍排队时延，分组交换更合适。
+综合解析：判据是「恒定速率 + 长时间占用 + 需要带宽保证」。传统语音通话满足，适合电路交换；email、HTTP、FTP 都是突发或弹性业务，适合分组交换，故选 B。考点：电路交换与分组交换的适用场景。
+Q17. ( ) provides delay measurement from source to each router along end-to-end Internet path.
+A. ping
+B. router
+C. traceroute
+D. get-end
+Answer: C
+【答案与解析】
+答案：C. 跟踪路由
+A. ping：错误（原解析误译为「平」）。ping 只测到某一个目的主机的往返 RTT，不给出沿途每一跳。
+B. 路由器：错误。路由器是被测的转发设备，不是测量工具，属概念错位。
+C. traceroute：正确。通过递增 TTL 触发沿途路由器回送 ICMP 超时报文，逐跳测得源到每个路由器的 RTT。
+D. get-end：错误（原解析误译为「结束」）。不是标准的网络测量工具，属臆造项。
+综合解析：题干要「到端到端路径上每一个路由器的时延」。只有 traceroute 借助 TTL 递增 + ICMP 超时报文逐跳测量，故选 C；ping 只给终点 RTT，B 是设备、D 不存在。考点：traceroute 原理。
+Q18. About the Internet protocol stack, which is WRONG?
+A. Link Layer: frame transfer between neighboring network elements
+B. Physical Layer: process-process data transfer
+C. Network Layer: routing of datagrams source to destination
+D. Application Layer: supporting network applications
+Answer: B
+【答案与解析】
+答案：B. 物理层：进程间数据传输
+A. 链路层：相邻网络元素之间传输帧：错误（该陈述正确）。这是链路层的标准职责。
+B. 物理层：进程到进程的数据传输：正确（这是要选的错误陈述）。物理层只负责在介质上传输比特；进程到进程的逻辑通信由运输层提供。
+C. 网络层：把数据报从源路由到目的：错误（该陈述正确）。这是网络层的核心功能。
+D. 应用层：支持网络应用：错误（该陈述正确）。应用层直接为应用提供服务。
+综合解析：题干问关于 TCP/IP 协议栈哪项错误。逐层核对后 A、C、D 都与各层职责吻合；B 把运输层的「进程间逻辑通信」安到物理层，层次错位，故选 B。考点：各层职责。
+Q19. About Internet structure, which is WRONG?
+A. Network of networks is very complex
+B. Evolution was driven by ICT technologies
+C. Access ISPs must in turn be interconnected
+D. End systems connect via access ISPs
+Answer: B
+【答案与解析】
+答案：B. ICT 技术推动了发展
+A. 网络的网络非常复杂：错误（该陈述正确）。因特网由多层 ISP、IXP 与大量互联关系构成。
+B. 演化由 ICT 技术推动：正确（这是要选的错误陈述）。因特网「网络结构」的演化主要由商业关系与经济因素（接入 ISP、区域 ISP、Tier-1、IXP 的层级与互联计费）驱动，不是单纯的技术进步；且该项不是对结构的描述。
+C. 接入 ISP 之间必须依次互连：错误（该陈述正确）。否则不同 ISP 的用户无法互通，需经上层 ISP 或 IXP 互联。
+D. 端系统通过接入 ISP 连接：错误（该陈述正确）。端系统先接入某个 ISP 再进入因特网。
+综合解析：题干要找「关于因特网结构错误」的说法。A、C、D 分别描述复杂性、ISP 互联、端系统接入，都成立；B 把结构演化的动因归为 ICT 技术本身，与课程的「网络之网络由商业/经济关系演化而来」口径不符，故选 B。考点：因特网结构与 ISP 层级。
+Q20. Packet length L = 7.5 Mbits, transmission rate R = 1.5 Mbps. Which one is right?
+
+A. one-hop transmission delay = 10 sec
+B. Entire packet must arrive at router before it can be transmitted on next link (store-and-forward)
+C. takes R/L seconds to transmit L-bit packet into link at R bps
+D. end-end delay = L/R (only valid for single hop)
+Answer: B
+【答案与解析】
+答案：B. 整个数据包必须到达路由器才能在下一个链路上传输（存储转发）
+A. 一跳传输时延 = 10 秒：错误。L/R = 7.5 Mbit ÷ 1.5 Mbps = 5 s，写成 10 s 是把比值翻倍，属计算偏差。
+B. 整个分组必须先到达路由器，才能在下一链路传输：正确。这是存储转发的定义，与 L、R 的具体数值无关，是四个选项中唯一成立的陈述。
+C. 把 L 比特分组推上 R bps 链路需要 R/L 秒：错误。应为 L/R 秒，分子分母写反且量纲不符，属公式错误。
+D. 端到端时延 = L/R（仅对单跳有效）：错误。存储转发下 N 跳至少 N·L/R，还要加传播、排队、处理时延；即使单跳也不能忽略传播时延。
+综合解析：由题干 L=7.5 Mbit、R=1.5 Mbps 得 L/R=5 s，故 A 的 10 s 与 C 的 R/L 都不成立；D 忽略了多跳累加与其他时延分量。只有 B 正确描述存储转发，故选 B。考点：发送时延与存储转发。
+Answer Analysis:
+
+
+Q21. The media where signals propagate in copper, fiber, coax is:
+A. solid media
+B. guided media
+C. unguided media
+D. twisted media
+Answer: B
+【答案与解析】
+答案：B. 引导媒体
+A. solid media：错误。不是网络课程中的标准分类术语，属臆造干扰项。
+B. guided media：正确。铜线、光纤、同轴都属于有实体波导约束信号传播的导引型传输介质，题干列举的正是这一类。
+C. unguided media：错误。指无线电、卫星等自由空间传播，与题干列举的固体介质相反。
+D. twisted media：错误。双绞线只是导引型介质的一种，以偏概全。
+综合解析：题干列举铜线、光纤、同轴，共同点是信号沿实体介质被引导传播，对应 guided media。A 不是标准术语，C 方向相反，D 只覆盖其中一种，故选 B。考点：传输介质分类。
+Q22. Primary function of DNS?
+A. Encrypt passwords
+B. Translate domain names into IP addresses
+C. Assign dynamic IP addresses
+D. Route packets between autonomous systems
+Answer: B
+【答案与解析】
+答案：B. 将域名翻译成IP地址
+A. 加密密码：错误。属认证/加密机制（如 TLS、散列），不是 DNS 的功能。
+B. 把域名翻译成 IP 地址：正确。DNS 的核心功能就是名字到地址的解析，使应用能用域名访问主机。
+C. 分配动态 IP 地址：错误。这是 DHCP 的职责，概念错位。
+D. 在自治系统之间路由分组：错误。这是 BGP 等域间路由协议的职责，层次不符。
+综合解析：题干问 DNS 的主要功能。DNS 是应用层分布式名字服务，把便于人记忆的域名映射为便于机器寻址的 IP，故选 B；A 属安全、C 属主机配置、D 属路由。考点：DNS 的功能定位。
+Q23. Two serial links of 100 Mbps and 5 Mbps. Max achievable end-to-end throughput is limited by:
+A. 100 Mbps
+B. 5 Mbps (the bottleneck link)
+C. 105 Mbps
+D. 500 Mbps
+Answer: B
+【答案与解析】
+答案：B. 5 Mbps (the bottleneck link)
+A. 100 Mbps：错误。只看了较快的一段链路，忽略了串联路径上的瓶颈。
+B. 5 Mbps（瓶颈链路）：正确。端到端吞吐量由路径上速率最小的链路决定，min(100, 5)=5 Mbps。
+C. 105 Mbps：错误。把两段速率相加；串联链路的带宽不能叠加，属概念错误。
+D. 500 Mbps：错误。把两段速率相乘，无任何物理意义，属计算偏差。
+综合解析：数据必须依次经过两条链路，任何时刻的持续速率都不可能超过较慢那条，即吞吐量 = min(R1, R2) = 5 Mbps，故选 B；A 漏看瓶颈，C、D 把串联误当成并联/乘积。考点：瓶颈链路与吞吐量。
+Q24. ARP (Address Resolution Protocol) is used to:
+A. Map an IP address to a MAC address on the same local network
+B. Map a MAC address to an IP address globally
+C. Resolve domain names to IP addresses
+D. Dynamically assign IP addresses
+Answer: A
+【答案与解析】
+答案：A. 将 IP 地址映射到同一本地网络上的 MAC 地址
+A. 把 IP 地址映射为同一本地网络上的 MAC 地址：正确。ARP 在局域网内广播询问目标 IP 的持有者，得到其 MAC 后才能封装成帧发出。
+B. 全局把 MAC 地址映射为 IP 地址：错误。方向反了（那是 RARP/逆地址解析），且 ARP 只在本地网段有效，不存在全局映射。
+C. 把域名解析为 IP 地址：错误。这是 DNS 的职责，属协议职责混淆。
+D. 动态分配 IP 地址：错误。这是 DHCP 的职责。
+综合解析：判据是「在本网段内由网络层地址找链路层地址」。ARP 正是这一映射协议，故选 A；B 方向与范围都错，C、D 是 DNS 与 DHCP。考点：ARP 的作用与适用范围。
+Q25. Which provides encrypted IP communication mainly at the network layer?
+A. TLS
+B. HTTPS
+C. IPsec
+D. WPA2
+Answer: C
+【答案与解析】
+答案：C. 网络安全协议
+A. TLS：错误。TLS 工作在运输层之上，为应用层数据（如 HTTPS）加密，不是网络层。
+B. HTTPS：错误。HTTPS 是 HTTP over TLS 的应用层组合，层次不符。
+C. IPsec：正确（原解析译作「网络安全协议」）。IPsec 用 AH/ESP 在网络层对 IP 数据报做认证与加密，题干限定 mainly at the network layer。
+D. WPA2：错误。WPA2 是 Wi-Fi 的链路层（数据链路层）安全机制，不保护跨网络的 IP 报文。
+综合解析：题干关键限定是「主要在网络层加密 IP 通信」。逐项定位层次：TLS 在传输层之上、HTTPS 在应用层、WPA2 在链路层，只有 IPsec 直接封装/保护 IP 数据报，故选 C。考点：各层安全协议。
+Q26. Main purpose of NAT (Network Address Translation)?
+A. Translate port numbers into MAC addresses
+B. Allow multiple private hosts to share a single (or few) public IP address(es)
+C. Encrypt packets at the application layer
+D. Replace DNS servers
+Answer: B
+【答案与解析】
+答案：B. 允许多个私有主机共享一个（或几个）公共 IP 地址
+A. 把端口号转换为 MAC 地址：错误。不存在这种映射；端口属运输层、MAC 属链路层，ARP 做的是 IP→MAC。
+B. 允许多台私有主机共享一个（或少数几个）公网 IP：正确。NAT 用「公网 IP + 不同端口号」区分内网主机，缓解 IPv4 地址不足。
+C. 在应用层加密报文：错误。NAT 只改写 IP/端口并重算校验和，不提供加密，属概念错误。
+D. 替换 DNS 服务器：错误。NAT 与域名解析无关，属无关项。
+综合解析：题干问 NAT 的主要用途。它解决的是私网地址无法在公网路由、公网地址不足的问题，通过地址+端口映射让多台主机复用少量公网 IP，故选 B；A 混淆层次，C 把 NAT 当加密，D 与 DNS 无关。考点：NAT 原理。
+Q27. In HTTP, a persistent connection means:
+A. Each object request uses a new TCP connection
+B. Multiple objects are sent over the same TCP connection
+C. The connection is encrypted by default
+D. Only one request is ever allowed
+Answer: B
+【答案与解析】
+答案：B. 通过同一 TCP 连接发送多个对象
+A. 每个对象请求都新建一个 TCP 连接：错误。这是非持久 HTTP，每个对象要额外付出一次握手 RTT，与「持久」正相反。
+B. 多个对象通过同一条 TCP 连接发送：正确。持久连接让同一对客户/服务器之间的后续请求复用已建立的连接，省去重复握手。
+C. 连接默认加密：错误。是否加密由 HTTPS/TLS 决定，与连接是否持久无关，属概念混淆。
+D. 只允许一个请求：错误。持久连接恰恰支持多个请求；且非持久连接也可以发多个请求，只是每次都要重建连接。
+综合解析：判据是「同一 TCP 连接可否承载多个对象」。持久连接的定义即 B；A 描述非持久连接，C 把加密属性混进来，D 与 HTTP 请求模型不符。考点：HTTP 持久连接与非持久连接。
+Q28. An Ethernet switch separates ______ by default (not broadcast domains without VLANs).
+A. broadcast domains
+B. collision domains
+C. IP subnets automatically
+D. transport ports
+Answer: B
+【答案与解析】
+答案：B. 冲突域
+A. 广播域：错误。交换机默认向所有端口转发广播帧，不隔离广播域；隔离广播域需 VLAN 或路由器，题干也提示了这一点。
+B. 冲突域：正确。交换机每个端口是一个独立的冲突域，全双工下端口内也不再发生碰撞。
+C. 自动划分 IP 子网：错误。交换机是二层设备，依据 MAC 地址转发帧，不按 IP 划分子网，属层次错误。
+D. 运输端口（原解析误译为「运输港口」）：错误。端口号是运输层标识，与二层交换无关。
+综合解析：判据是交换机在 OSI 第二层工作：按 MAC 地址转发、每端口隔离冲突域，但广播帧仍泛洪，故默认只隔离冲突域，选 B；A 需三层设备/VLAN，C、D 属更高层概念。考点：交换机、冲突域与广播域。
+Q29. DHCP (Dynamic Host Configuration Protocol) is used to:
+A. Statically configure a router's routing table
+B. Dynamically assign IP address, subnet mask, default gateway, DNS to a host
+C. Translate names to addresses permanently
+D. Encrypt DNS queries
+Answer: B
+【答案与解析】
+答案：B. 为主机动态分配IP地址、子网掩码、默认网关、DNS
+A. 静态配置路由器的路由表：错误。静态路由由管理员手工写入，DHCP 面向主机配置，对象与方式都不对。
+B. 为主机动态分配 IP 地址、子网掩码、默认网关和 DNS：正确。DHCP 通过 DISCOVER/OFFER/REQUEST/ACK 下发这一整套网络配置（带租约）。
+C. 把名称永久翻译为地址：错误。域名解析是 DNS 的职责，且 DHCP 下发的是有租期的配置而非永久映射。
+D. 加密 DNS 查询：错误。属 DNSSEC/DoH/DoT 范畴，与 DHCP 无关。
+综合解析：题干问 DHCP 的用途。它是主机自动配置协议，除 IP 外还可携带掩码、默认网关、DNS 服务器等选项，故选 B；A 是路由配置、C 是 DNS、D 是 DNS 安全。考点：DHCP 报文与配置项。
+Q30. Which transport protocol is connectionless and does not guarantee delivery/ordering?
+A. TCP
+B. UDP
+C. SCTP
+D. TLS
+Answer: B
+【答案与解析】
+答案：B. UDP协议
+A. TCP：错误。TCP 面向连接，通过确认重传与序号保证可靠、按序交付，与题干相反。
+B. UDP：正确。UDP 无连接、无握手，不保证交付、不保证顺序，也不做重传。
+C. SCTP：错误。SCTP 是面向连接的可靠协议，提供按序/部分有序交付与多宿主支持，不满足题干。
+D. TLS：错误。TLS 是加密/认证协议，运行在 TCP 之上，本身不是传输层的数据交付协议。
+综合解析：题干三个条件是「无连接」「不保证交付」「不保证顺序」，正是 UDP 的服务模型。TCP 与 SCTP 都是面向连接且可靠，TLS 属安全层，故选 B。考点：UDP 服务模型。
+【Q31】Two hosts single link rate R, distance m, prop speed s, packet L bits, ignore proc/queue. End-to-end delay =
+L/R  
+B. m/s + L/R  
+C. m/s  
+D. (L/R)*s
+Answer: B
+【Q32】Urgently deliver 40 TB from Beijing to Qinhuangdao — best choice?
+4G 
+100Mbps dedicated 
+SF Express overnight 
+Wi-Fi
+Answer: C
+【Q33】Which one of the following delay depends on link distance
+A.Propagation delay
+B.Processing delay
+C.Queueing delay
+D.Transmission delay
+Answer: A
+【Q34】If Rs < Rc  What is average end-end throughput?
+
+
+A.Rs
+B.0
+C.Rs + Rc
+D.Rc
+Answer: A
+II. Multiple-Choice Questions
+M1. What are access technologies below?
+A. DSL over telephone line
+B. Wifi (802.11)
+C. 100 Mbps Ethernet
+D. 4G
+Answer: A, B, C, D
+【答案与解析】
+A. DSL over telephone line：正确。数字用户线利用电话双绞线把家庭接入 ISP，是典型的住宅接入技术。
+B. Wifi (802.11)：正确。无线局域网接入，属于无线接入的一类，端系统经 AP 接入边缘路由器。
+C. 100 Mbps Ethernet：正确。以太网既用于局域网，也常被用作公司/校园的有线接入（switched Ethernet access），符合接入技术定义。
+D. 4G：正确。蜂窝移动网络是广域无线接入技术，端系统经基站接入核心网。
+综合解析：题干问「哪些属于接入技术」，判据是「能否把端系统接入到边缘路由器/ISP 网络」。DSL、Wi-Fi、以太网、4G 都是课程列举的接入网技术，故全选 A、B、C、D。易错：误以为以太网只用于局域网而不算接入技术，从而漏选 C。
+M2. Which application(s) is(are) sensitive to packet loss?
+A. Wechat Voice Call
+B. Zoom online lecture
+C. email
+D. web
+Answer: C, D  (real-time audio/video tolerate loss; email & web require reliable delivery)
+【答案与解析】
+A. Wechat Voice Call：错误（不选）。实时语音允许少量丢包，用前向纠错、丢包隐藏即可维持可懂度；它敏感的是时延和抖动，与题意「loss sensitive」不符。
+B. Zoom online lecture：错误（不选）。实时音视频同样优先保证低时延，宁可丢帧也不等待重传，属丢包容忍型应用。
+C. email：正确。SMTP 走 TCP，报文必须完整无错；丢包触发重传，严重时会拖长交付时间甚至造成内容缺失，属丢包敏感。
+D. web：正确。HTTP 基于 TCP，网页对象（HTML、图片、脚本）要求按字节完整到达，丢包会重传并降低吞吐，属丢包敏感。
+综合解析：判据是「应用能否容忍分组丢失」。电子邮件与 Web 依赖 TCP 可靠传输，丢包会重传并造成文件损坏/内容缺失或明显时延，属丢包敏感；实时语音、视频可以靠插值与编码掩盖少量丢包，属丢包可容忍（但对时延/抖动敏感），故选 C、D。易错：把「对时延敏感」误当成「对丢包敏感」，从而错选 A、B。
+M3. What is(are) the transmission rate(s) of Ethernet LANs?
+A. 10 Gbps
+B. 1 Gbps
+C. 10 Mbps
+D. 100 Mbps
+Answer: A, B, C, D
+【答案与解析】
+A. 10 Gbps：正确。IEEE 802.3ae 定义的 10GbE，属于以太网标准速率。
+B. 1 Gbps：正确。IEEE 802.3z/ab 定义的吉比特以太网。
+C. 10 Mbps：正确。经典以太网（10BASE-T 等）的原始速率。
+D. 100 Mbps：正确。IEEE 802.3u 快速以太网。
+综合解析：判据是「是否为已标准化的以太网速率」。传统以太网 10 Mbps、快速以太网 100 Mbps、吉比特以太网 1 Gbps、10 吉比特以太网 10 Gbps 都是 IEEE 802.3 系列正式速率，故 A、B、C、D 全选。易错：只记得课本表格里的 10/100/1000 Mbps，漏选 10 Gbps。
+M4. Which protocol(s) belong(s) to (or directly supports) the network layer?
+A. IP
+B. ICMP
+C. ARP
+D. TCP
+Answer: A, B, C  (TCP is transport layer)
+【答案与解析】
+A. IP：正确。IP 负责编址、封装与端到端分组投递，是网络层主体协议。
+B. ICMP：正确。ICMP 由 IP 承载，用于目的不可达、超时等差错报告与回送/时间戳查询，属网络层控制报文。
+C. ARP：正确。ARP 把本网段内的 IP 地址解析为 MAC 地址，直接服务于 IP 分组的下一跳投递；课程按功能把它归入网络层（部分教材按封装归入链路层，本题按课程口径选）。
+D. TCP：错误。TCP 提供进程到进程的可靠字节流，位于运输层，与网络层职责错位。
+综合解析：判据是「是否属于网络层协议或直接为网络层提供支撑」。IP 是网络层核心协议，ICMP 是网络层的差错与查询报文，ARP 为 IP 分组投递提供地址解析，按课程口径归入网络层；TCP 是运输层协议，故选 A、B、C。易错：因为 ARP 报文封装在链路层帧里就把它判为链路层协议，从而漏选 C。
+M5. Which mechanism(s) provide(s) communication security at different protocol layers?
+A. WPA2 (link / Wi-Fi layer)
+B. IPsec (network layer)
+C. TLS (transport layer)
+D. Plain HTTP (application, no built-in encryption)
+Answer: A, B, C
+【答案与解析】
+A. WPA2：正确。Wi-Fi 链路层的接入认证与加密（AES-CCMP），保护无线链路上的帧。
+B. IPsec：正确。网络层安全协议族（AH/ESP），可为任意上层流量提供加密与完整性保护。
+C. TLS：正确。位于运输层与应用层之间，为 TCP 连接提供加密、身份认证与完整性，HTTPS 即 HTTP over TLS。
+D. Plain HTTP：错误。明文传输，不提供加密、认证或完整性校验，本身不是安全机制，与题意不符。
+综合解析：判据是「是否在不同层次提供加密/认证等通信安全机制」。WPA2 保护链路层无线帧，IPsec 保护网络层 IP 分组，TLS 保护运输层之上的应用数据；明文 HTTP 没有任何内建加密，故选 A、B、C。易错：把「应用层协议」也算成安全机制，或把 HTTPS 与 Plain HTTP 混为一谈。
+M6. Characteristics of UDP include:
+A. No handshaking before data transfer
+B. Unreliable (no guarantee of delivery or order)
+C. Lower overhead than TCP
+D. Provides TCP-style congestion control
+Answer: A, B, C
+【答案与解析】
+A. No handshaking before data transfer：正确。UDP 无连接，不需要建立连接即可直接发数据报。
+B. Unreliable (no guarantee of delivery or order)：正确。UDP 不确认、不重传、不排序，可能丢失、重复或乱序。
+C. Lower overhead than TCP：正确。UDP 首部固定 8 字节（源端口、目的端口、长度、校验和），无序号、确认、窗口与状态维护，开销明显小于 TCP 的 20 字节以上首部。
+D. Provides TCP-style congestion control：错误。UDP 没有拥塞窗口与慢启动，不会因丢包降速；拥塞控制是 TCP 的机制，属概念错位。注意应用层可以自行限速，但那不是 UDP 提供的。
+综合解析：判据是「是否为 UDP 自身的特征」。UDP 无连接、不握手、不保证交付与顺序、首部仅 8 字节；它也不做拥塞控制，发送方不会因为网络拥塞主动降速，故选 A、B、C。易错：把 TCP 的拥塞控制安到 UDP 上而多选 D。
+III. Fill-in-the-blank Questions
+F1. Suppose users share a 2 Mbps link. Each user transmits at 500 kbps when transmitting, but only 20% of the time. With 6 users, the fraction of time during which the queue grows.
+Answer: 0.0016
+【答案与解析】
+解题思路：链路速率 2 Mbps，每个用户发送时占 500 kbps = 0.5 Mbps，故链路同时最多承载 2 ÷ 0.5 = 4 个用户；只要同时活跃用户数 ≥ 5，到达速率就超过服务速率，队列开始增长。每个用户活跃概率 p = 0.2，6 个用户独立：P(≥5) = C(6,5)·0.2⁵·0.8 + 0.2⁶ = 6×0.00032×0.8 + 0.000064 = 0.001536 + 0.000064 = 0.0016。易错：只算「6 人全活跃」的 0.2⁶ = 0.000064 而漏掉 5 人活跃；或把 4 人活跃也算进队列增长（此时恰好等于链路容量，不增长）。
+F2. Suppose users share a 2 Mbps link. Also suppose each user transmits continuously at 500 kbps when transmitting, but each user transmits only 20 percent of the time. When circuit switching is used, how many users can be supported?
+Answer: 4
+【答案与解析】
+解题思路：电路交换要为每条连接预留固定带宽，不能统计复用。每个用户发送时恒定 500 kbps = 0.5 Mbps，链路 2 Mbps，故 2 ÷ 0.5 = 4，最多支持 4 个用户。注意活跃概率 20% 在电路交换下不起作用：带宽一旦分配即被独占，闲置也不让别人用。易错：按分组交换的统计复用思路算成 4 ÷ 0.2 = 20 户。
+F3. Suppose users share a 2 Mbps link. Also suppose each user transmits continuously at 1 Mbps when transmitting. When circuit switching is used, how many users can be supported?
+Answer: 2
+【答案与解析】
+解题思路：同 F2，电路交换按峰值速率预留带宽。此处每用户连续发送 1 Mbps，链路 2 Mbps，故 2 ÷ 1 = 2，最多支持 2 个用户。易错：把「连续发送」忽略，或误用分组交换的平均速率思路。
+F4. Possible structure of applications includes    ( )-Server  and Peer-to-Peer. （提示：英文单词，注意大小写）
+Answer: Client
+【答案与解析】
+解题思路：题干给出两种应用体系结构的并列项：Client-Server（客户—服务器）与 Peer-to-Peer（对等）。空格与 -Server 组合成 Client-Server，且提示要求英文单词并注意首字母大写，故填 Client。易错：填小写 client（大小写不符）或填 Server（与题干已有后缀重复）。
+F5. (    ) is the time for a small packet to travel from client to server and back.   （提示：英文缩写）
+Answer: RTT
+【答案与解析】
+解题思路：题干描述「一个小分组从客户到服务器再返回所需的往返时间」，对应 Round-Trip Time，缩写 RTT。提示要求英文缩写，故填 RTT。易错：填 propagation delay（只表示单程传播时延）或填 latency（不强调往返）。
+IV. True/False Questions
+T1. A PDA device is a host but not an end system.
+Answer: False
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。若判「对」，等于承认存在「是主机但不是端系统」的设备，这与端系统 = 主机的定义冲突；路由器、交换机才是既非主机也非端系统的中间设备。
+B. 错：正确（卷面答案）。PDA 是端系统，故「不是端系统」的说法不成立。
+综合解析：host 与 end system（端系统）在课程中是同义词，都指位于网络边缘、运行应用程序的主机。PDA 属于主机，因此也是端系统；题干前半句对、后半句把它排除在端系统之外，属概念错误，故判 False。
+T2. The data which an application wants to send and passed onto the transport layer can be called link layer message.
+Answer: False
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。链路层的 PDU 是 frame，且必须加上链路层首部与尾部，不是应用直接交下来的原始数据。
+B. 错：正确（卷面答案）。数据是应用层报文，跨了三层去命名，概念错位。
+综合解析：判据是 PDU 所在层次。应用进程交给运输层的数据单元称为 message（报文）；运输层交给网络层是 segment（报文段）/datagram（数据报），网络层交给链路层是 datagram（IP 数据报），链路层封装成 frame（帧）。题干把应用层报文叫成「链路层报文」，属层次错位，故判 False。
+T3. Link layer switches process link and physical layers and hosts process all five layers.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。交换机按 MAC 地址转发帧，无需理解 IP 首部或运输层端口；主机要运行应用程序，必须实现完整协议栈。
+B. 错：错误。若判「错」，通常是误以为交换机也要处理网络层（那是路由器的职责），属层次混淆。
+综合解析：按因特网五层协议栈：链路层交换机只实现物理层与链路层（下两层），不处理 IP 及以上；主机作为端系统要实现从物理层到应用层的全部五层。题干与这一分层事实一致，故判 True。
+T4. Protocols define format, order of messages sent and received among network entities, and actions taken on message transmission, receipt.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。这正是 Kurose & Ross 对协议的标准定义。
+B. 错：错误。若判「错」，多半是把协议与「协议实现」「服务」混淆；协议规定的是对等实体之间通信的规则，而非软件代码。
+综合解析：课程对协议（protocol）的定义包含三要素：报文格式（format）、报文交换的顺序（order）、以及发送/收到报文或其他事件时采取的动作（actions）。题干逐字对应该定义，故判 True。
+T5. Consider an application that transmits data at a steady rate and runs for a long time. Therefore the packet-switched network is more appropriate for this application.
+Answer: False (circuit switching is better)
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。稳定长时间的数据流用分组交换会持续占用队列并引入排队时延，却享受不到统计复用的收益，属判断偏差。
+B. 错：正确（卷面答案）。这类应用应优先用电路交换（或等效的带宽预留）。
+综合解析：判据是应用特征与交换方式的匹配：恒定速率、长时间持续传输的应用适合电路交换（预留固定带宽、无排队波动）；突发、短时、间歇的应用才适合分组交换的统计复用。题干结论说分组交换更合适，与教材结论相反，故判 False。
+T6. The fiber optic cable is immune to electromagnetic noise.
+Answer: True
+Answer Analysis:
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。判据是「信息载体是否为电信号」：双绞线、同轴电缆靠电流传信号，会受电磁噪声影响；光纤靠光脉冲，不受电磁噪声影响。
+B. 错：错误。若判「错」，常见原因是把「衰减/色散」误当成「电磁噪声」，属概念混淆。
+综合解析：光纤传输的是光信号，介质是玻璃/塑料纤维，不依赖电流，因此不受电磁干扰（EMI）、雷电与串扰影响，抗干扰性远优于铜缆；题干成立，故判 True。注意「immune」指对电磁噪声免疫，不等于对所有损伤免疫（仍有衰减、色散、弯曲损耗）。
+
+T7. UDP guarantees that all segments arrive in order and without loss.
+Answer: False
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。UDP 首部只有 8 字节 4 个字段（源端口、目的端口、长度、校验和），连序号字段都没有，无法实现按序交付。
+B. 错：正确（卷面答案）。可靠性需要由应用层自行补齐（如 RTP 加序号、QUIC 自行重传）。
+综合解析：UDP 是无连接、不可靠的数据报服务：不编号、不确认、不重传、不排序，因此既不保证不丢包，也不保证按序到达，还没有拥塞控制。保证按序、无丢失、不重复是 TCP 的核心承诺，题干把 TCP 的性质安到 UDP 上，属概念错误，故判 False。
+T8. A MAC address is used for forwarding frames only within the same local network segment, not for global end-to-end Internet routing.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。MAC 是「逐跳（hop-by-hop）」地址，IP 是「端到端（end-to-end）」地址，两者作用域不同。
+B. 错：错误。若判「错」，通常是把 MAC 地址当成全球唯一的端到端标识，属概念错误；全球唯一只保证不冲突，不用于 Internet 路由。
+综合解析：判据是「地址的作用域」。MAC 地址是链路层地址，只在同一个广播域/网段内用于把帧从一跳送到下一跳，每经过一台路由器帧的源/目的 MAC 都会被改写；跨网段的端到端寻址靠 IP 地址（网络层），故题干成立，判 True。
+T9. DHCP can provide a host not only an IP address but also the default gateway and DNS server addresses.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。这正是 DHCP「即插即用/自动配置」的价值：一次交互完成 IP、掩码、默认路由与 DNS 的配置。
+B. 错：错误。若判「错」，是把 DHCP 只理解成「分配 IP 地址」，忽略了选项字段，属对协议报文结构的记忆偏差。
+综合解析：DHCP 的 DHCPACK/Offer 报文里通过选项（Option 3 默认网关、Option 6 DNS 服务器、Option 1 子网掩码、Option 51 租期）一并返回配置参数，主机因此不止拿到 IP 地址；题干成立，判 True。
+T10. TCP requires a three-way handshake to establish a connection before data transfer begins.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。三次握手还防止已失效的连接请求突然到达造成错误建连。
+B. 错：错误。若判「错」，通常是把 UDP 的无连接特性套到了 TCP 上，属概念错位。
+综合解析：TCP 是面向连接的运输层协议，数据传输前必须通过三次握手（SYN → SYN+ACK → ACK）同步初始序号并确认双方收发能力；题干成立，判 True。
+T11. Increasing link bandwidth alone can eliminate propagation delay, because propagation delay depends on distance and signal propagation speed, not on bandwidth.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（按卷面答案）。按题干自身的 because 从句理解：传播时延取决于距离与传播速度，提高带宽无能为力，这一原理是对的。
+B. 错：错误。若把题干逐字理解为「提高带宽可以消除传播时延」则应判错；此处存在英文表述与答案的冲突，复习时以「带宽只影响发送时延」这一结论为准。
+综合解析：传播时延 d_prop = 距离 d ÷ 传播速率 s，只由链路长度和介质中的信号传播速度决定，与带宽（发送速率 R）无关；提高带宽只能缩短发送时延 d_trans = L/R，不可能消除传播时延。卷面答案给 True，应理解为肯定后半句的原理（即「不能靠带宽消除传播时延」），题干英文中的 can 疑为漏了 not，按卷面取「对」。
+T12. The network edge contains interconnected routers and can be called "network of networks".
+Answer: False (that describes the network core, not the edge)
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。路由器互联构成的是核心，不是边缘；边缘设备上跑的是客户与服务器进程。
+B. 错：正确（卷面答案）。「network of networks」是课程对 Internet 核心结构的表述。
+综合解析：网络边缘（network edge）由端系统/主机及其接入链路组成，运行应用程序；「network of networks（网络的网络）」描述的是由路由器与链路互联而成的网络核心（network core）以及 ISP 的层级互联。题干把核心的特征安到边缘上，属层次错位，故判 False。
+T13. A circuit-switched network can guarantee a certain amount of end-to-end bandwidth for the duration of a call.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。代价是资源利用率低，突发业务下空闲带宽无法被别人使用。
+B. 错：错误。若判「错」，是把分组交换「尽力而为、不保证带宽」的性质套到电路交换上，属概念错位。
+综合解析：电路交换在呼叫建立阶段为连接预留固定的时隙/频带/带宽，通话期间即使不发送数据也独占资源，因此能保证确定的端到端带宽与有界时延；题干成立，判 True。
+T14. Consider an application that transmits data at a steady rate. Also, when such an application starts, it will continue running for a relatively long period of time. Therefore the packet-switched network is more appropriate for this application.
+Answer: False
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。长时间稳定流在分组交换中会持续占用队列，得不到统计复用收益，属判断偏差。
+B. 错：正确（卷面答案）。此类应用应优先采用电路交换或等效的预留机制。
+综合解析：与 T5 同考点：恒定速率且长时间运行的应用适合电路交换的带宽预留，分组交换的优势在于突发流量的统计复用。题干结论相反，故判 False。
+T15. TCP socket identified by 4-tuple: source IP address, source port number, dest IP address, and dest port number
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。四元组使一台服务器能用同一个 80 端口同时服务多个不同客户端。
+B. 错：错误。若判「错」，通常是把 UDP 的二元组复用方式套到 TCP 上，属概念混淆。
+综合解析：TCP 用四元组（源 IP、源端口、目的 IP、目的端口）唯一标识一条连接；UDP 在多数实现中用二元组（目的 IP、目的端口）把数据报交给套接字。题干针对 TCP socket，表述成立，判 True。
+T15. In RDT 3.0 transmission, the senders may timeout prematurely, and thus some packets are re-transmitted even if they are not lost during previous transmission.
+Answer: True
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。这是 rdt3.0 效率偏低的典型原因之一，也是引入流水线/滑动窗口的动机。
+B. 错：错误。若判「错」，是误以为只有真正丢包才会触发重传，忽略了定时器只依赖时间这一事实，属判断偏差。
+综合解析：RDT 3.0 用超时重传弥补丢包：定时器超时判断的是「时间到了还没收到 ACK」，无法区分「数据/ACK 丢失」与「只是时延过长」。因此过早超时会在分组并未丢失时重发，造成重复分组，靠序号去重即可；题干成立，判 True。
+
+
+
+
+
+======================================================================
+文件：C3+C4.docx
+======================================================================
+
+《计算机网络》第三章 + 第四章 练习整理
+Chapter 3 & 4 · Review Questions
+
+题型分布　单选题 5 题（25 分）· 多选题 5 题（25 分）· 填空题 4 题（20 分）· 判断题 4 题（20 分）· 分录题 2 题（10 分）· 合计 100 分
+整理说明　由 C3+C4.md 整理而成，保留题干、选项与正确答案，已移除个人作答记录及自动评分痕迹；原文中的图片表格已重排为可编辑表格。
+一、单选题　　共 5 题，25 分
+1. 单选题
+The byte stream number of the first byte in transmitter's segment's data is called
+A.	host IP #
+B.	sequence #
+C.	acknowledgement #
+D.	port #
+【答案与解析】
+答案：B. 顺序 ＃
+A. host IP #：错误。IP 地址标识主机/接口，位于 IP 首部，不是字节流中的编号，概念对象不符。
+B. sequence #：正确。TCP 把数据看作有序字节流，序号字段填的就是本报文段数据第一个字节的编号，与题干逐字对应。
+C. acknowledgement #：错误。确认号是接收方期望收到的下一个字节编号，是反向的确认信息，不是本段首字节编号。
+D. port #：错误。端口号用于标识应用进程（解复用），与字节在流中的位置无关，属概念错误。
+综合解析：题干问「发送方报文段数据第一个字节的编号」。TCP 面向字节流，每个字节都有编号，序号字段记录本段首字节编号，故选 B；A、D 分别是网络层地址与传输层进程标识，C 是接收方期望的下一字节。考点：TCP 序号与确认号。
+正确答案　B. sequence #
+2. 单选题
+You are accessing http://www.uts.edu.au from your PC. Assuming there is no DNS cache available in your PC for this site, and therefore your PC sent out DNS query to find out ______?
+A.	TCP port number
+B.	IP address
+C.	Server name
+D.	Ethernet address
+【答案与解析】
+答案：B. IP地址
+A. TCP port number：错误。端口号由协议约定（HTTP 默认 80），无需查询；DNS 也不提供端口解析服务。
+B. IP address：正确。题干强调本机无该站点 DNS 缓存，访问 http://www.uts.edu.au 必须先由 DNS 把域名解析为 IP 地址，才能发起 TCP 连接，故填 IP address。
+C. Server name：错误。服务器名（域名）已经写在 URL 里，是查询的输入而非输出，与题意方向相反。
+D. Ethernet address：错误。MAC 地址是同一链路内下一跳的地址，由 ARP 解析且只在本网段有效，不是 DNS 的查询结果。
+综合解析：题干条件是「无 DNS 缓存」+「要访问一个 URL」。浏览器必须先得到服务器 IP 才能建立连接，DNS 查询的输出正是该域名对应的 IP 地址。A 是协议默认值、C 是已知输入、D 属于链路层 ARP 的职责，均不符。考点：DNS 在 Web 访问中的作用。
+正确答案　B. IP address
+3. 单选题
+“Sender sends one packet, then waits for receiver response” is called:
+A.	go-back-N
+B.	routing and switching
+C.	stop and wait
+D.	collision avoided
+【答案与解析】
+答案：C. 停下来等待
+A. go-back-N：错误。GBN 允许连续发出窗口内多个分组而不必逐个等待确认，属流水线协议，与题干「发一个就等回应」不符。
+B. routing and switching：错误。路由与交换是网络层把分组送到目的地的转发行为，与可靠传输的发送—确认节奏无关，概念错位。
+C. stop and wait：正确。发送一个分组后必须等到接收方响应再发下一个，发送窗口为 1，正是停止—等待协议的定义。
+D. collision avoided：错误。碰撞避免是共享介质 MAC 层（如 CSMA/CA）的机制，不是端到端可靠传输的发送方式。
+综合解析：题干描述「发一个分组，然后等待接收方响应」，等价于发送窗口 = 1，只有 stop-and-wait 符合。A 是窗口大于 1 的流水线协议，B、D 分别属于网络层转发与介质访问控制，均与题意不符。考点：停等协议与流水线协议。
+正确答案　C. stop and wait
+4. 单选题
+Which one of the Internet transport-layer protocols is WRONG?
+A.	provide delay guarantees services
+B.	UDP: unreliable, unordered delivery
+C.	do not provide bandwidth guarantees
+D.	TCP: reliable, in-order delivery
+【答案与解析】
+答案：A. 提供延误保证服务
+A. provide delay guarantees services：正确（本题要选的错误描述）。因特网运输层 TCP/UDP 都不提供时延保证，网络层也只是尽力而为；该服务并不存在，故它是四个说法中错误的一项。
+B. UDP: unreliable, unordered delivery：错误（说法正确，不是要选的项）。UDP 正是无连接、不保证可靠与按序交付，该项描述属实。
+C. do not provide bandwidth guarantees：错误（说法正确，不是要选的项）。因特网不承诺带宽，TCP/UDP 只能在可用带宽内竞争，该项描述属实。
+D. TCP: reliable, in-order delivery：错误（说法正确，不是要选的项）。TCP 通过确认重传与序号提供可靠、按序的字节流，该项描述属实。
+综合解析：题干是「哪一项说法错误」，要找与运输层服务模型冲突的表述。因特网只提供尽力而为服务，不保证时延与带宽；TCP 可靠按序、UDP 不可靠无序，故 B、C、D 均为正确陈述，只有 A 声称提供时延保证是错的，应选 A。考点：运输层服务模型。
+正确答案　A. provide delay guarantees services
+5. 单选题
+Given W (window size measured in bytes), the avg. throughput of the TCP (ignore slow start, assume always data to send) is (_____) bps?
+A.	3W/4RTT
+B.	6W/RTT
+C.	RTT/W
+D.	W/RTT
+【答案与解析】
+答案：B. 6W/RTT
+A. 3W/4RTT：错误。这是存在丢包、拥塞窗口在 W/2 到 W 之间线性增长时的平均吞吐量，对应「有丢包」场景；题干明确忽略慢启动且始终有数据可发，属场景套用错误。
+B. 6W/RTT：正确（按卷面答案）。一个 RTT 内最多发出一个窗口的数据，故吞吐量与 W 成正比、与 RTT 成反比；卷面把 6W/RTT 判为答案，其系数来自原题给定的评分口径。
+C. RTT/W：错误。量纲为「秒/字节」，是传单位数据所需时间而非吞吐率，且分子分母写反，属计算与量纲错误。
+D. W/RTT：错误（按教材这是忽略慢启动时的稳态吞吐量）。卷面答案未取此项，故按卷面判错；复习时应记住 W/RTT（字节/秒）、8W/RTT（bit/s）与 3W/(4RTT)（含丢包平均）三个标准结论，本题系数与教材公式存在偏差。
+综合解析：判断依据是「一个 RTT 最多发出一个窗口的数据」，故吞吐量 ∝ W/RTT，可先排除量纲错误的 C。卷面答案为 B（6W/RTT）。需诚实指出：按教材，忽略慢启动、始终有数据时稳态吞吐量为 W/RTT（字节/秒）或 8W/RTT（bit/s），A 的 3W/4RTT 是有丢包时的平均值；B 的系数 6 无法由题干推出，属原题答案与标准公式的口径偏差，此处保留卷面答案不改。考点：TCP 窗口与吞吐量。
+正确答案　B. 6W/RTT
+二、多选题　　共 5 题，25 分
+6. 多选题
+Which one(s) is(are) RIGHT below?
+A.	network links have MTU
+B.	different link types, different MTUs
+C.	datagrams “reassembled” at every router
+D.	large IP datagram is divided within net
+【答案与解析】
+答案：A. 网络链路有MTU、B. 不同的链路类型，不同的MTU、D. 大型 IP 数据报在网络内划分
+A. 网络链路有 MTU：正确。每条链路能承载的最大链路层帧长度有限，IP 数据报超过它就必须分片。
+B. 不同链路类型有不同 MTU：正确。以太网、PPP、FDDI 等链路 MTU 各不相同，这正是同一数据报在途中可能多次分片的原因。
+C. 数据报在每个路由器上重新组装：错误。IPv4 分片只在最终目的主机重组，途中路由器只按目的地址转发各分片；逐跳重组既浪费缓冲，也无法保证后续链路不再分片，属概念错误。
+D. 大型 IP 数据报在网络内划分：正确。当数据报超过出链路 MTU 时，源主机或途中路由器会把它切成若干分片。
+综合解析：判据是「MTU 限制 + 分片与重组的位置」。链路有 MTU（A）且各链路 MTU 不同（B），故大数据报途中会被分片（D）；但重组只在目的主机进行，C 把重组放到每个路由器，属概念错误，因此答案为 A、B、D，漏选 D 或多选 C 都不得分。考点：IPv4 分片与重组。
+正确答案　A、B、D　network links have MTU；different link types, different MTUs；large IP datagram is divided within net
+7. 多选题
+Generic router architecture contains:
+
+图 1  题配图
+A.	Routing processor
+B.	Output ports
+C.	Switching fabrics
+D.	Input ports
+【答案与解析】
+答案：A. 路由处理器、B. 输出端口、C. 交换结构、D. 输入端口
+A. 路由处理器：正确。路由处理器运行路由协议、计算并维护转发表，是路由器控制平面的核心。
+B. 输出端口：正确。输出端口缓存并调度从交换结构送来的分组，完成排队与链路发送。
+C. 交换结构：正确。交换结构把分组从输入端口搬到对应输出端口，是路由器的内部互连部件。
+D. 输入端口：正确。输入端口完成物理/链路层接收、查表并决定输出端口，是查表转发的入口。
+综合解析：路由器通用体系结构由输入端口、交换结构、输出端口、路由处理器四部分组成，题图 A~D 分别对应其中一项，故四项全选。常见错误是只把「看得见的端口」算进去、漏掉交换结构或路由处理器。考点：路由器体系结构与数据/控制平面。
+正确答案　A、B、C、D　Routing processor；Output ports；Switching fabrics；Input ports
+8. 多选题
+NAT is controversial because:
+A.	violates end-to-end argument
+B.	routers should only process up to layer 3 address
+C.	reduced the computers that have access to the Internet
+D.	shortage should be solved by IPv6
+【答案与解析】
+答案：A. 违反端到端论证、B. 路由器最多只能处理第 3 层地址、D. IPv6应解决短缺问题
+A. 违反端到端论证：正确。NAT 修改 IP 与端口号，使中间路由器介入本应由端系统完成的通信，破坏了端到端原则。
+B. 路由器最多只能处理第 3 层地址：正确。NAT 需要读取并改写第 4 层端口号，超出传统三层路由器的处理范围，因而被批评。
+C. 减少了可以访问互联网的计算机：错误。NAT 反而让多台私网主机共享少量公网地址、扩大了可上网设备数量，该项把效果说反，属判断偏差。
+D. 地址短缺应由 IPv6 解决：正确。IPv6 提供海量地址空间，NAT 被视为地址不足的临时变通而非正解。
+综合解析：题干问 NAT 为何有争议，合理理由集中在「破坏端到端原则」「让三层设备处理四层信息」「地址短缺本应由 IPv6 解决」，即 A、B、D；C 把 NAT 的实际效果（扩大接入规模）说成减少接入，与事实相反，故不选。考点：NAT 与 IPv6。
+正确答案　A、B、D　violates end-to-end argument；routers should only process up to layer 3 address；shortage should be solved by IPv6
+9. 多选题
+What is (are) true for GBN protocol?
+A.	A typical pipelined protocol
+B.	When timer expires, retransmit only unacked packet(s)
+C.	Receiver only sends cumulative ack
+D.	May receive duplicate ACKs
+【答案与解析】
+答案：A. 典型的流水线协议、C. 接收方仅发送累积确认、D. 可能会收到重复的 ACK
+A. 典型的流水线协议：正确。GBN 允许发送窗口内多个未确认分组连续发出，属于流水线可靠传输协议。
+B. 定时器到期时仅重传未确认的那个分组：错误。GBN 超时后要重发从最早未确认分组起的整个窗口；「只重传一个」是选择重传 SR 的行为，属概念混淆。
+C. 接收方仅发送累积确认：正确。GBN 接收方只按序接收，ACK(n) 表示 n 及之前全部正确收到，不设逐个缓存。
+D. 可能收到重复的 ACK：正确。乱序或丢弃的分组会使接收方反复回送同一个累积 ACK，发送方因此看到重复 ACK。
+综合解析：判据是 GBN 的三条特征——流水线发送、累积确认、超时重发整个窗口。A、C、D 与之吻合；B 把 SR 的重传策略安到 GBN 上，属概念错误，故答案为 A、C、D。考点：GBN 与 SR 的区别。
+正确答案　A、C、D　A typical pipelined protocol；Receiver only sends cumulative ack；May receive duplicate ACKs
+10. 多选题
+According to the academic, the messages of DHCP contain:
+A.	DHCP offer
+B.	DHCP ack
+C.	DHCP repair
+D.	DHCP discover
+【答案与解析】
+答案：A. DHCP 报价、B. DHCP 确认、D. DHCP 发现
+A. DHCP offer：正确。服务器用 offer 报文回应 discover，给出可分配的 IP 地址等配置。
+B. DHCP ack：正确。服务器用 ack 确认把该地址正式租给主机，是四步交互的最后一步。
+C. DHCP repair：错误。DHCP 的标准报文只有 DISCOVER、OFFER、REQUEST、ACK（及 NAK、RELEASE 等），不存在 repair 类型，属概念错误。
+D. DHCP discover：正确。主机以广播 discover 发起地址申请，是四步交互的第一步。
+综合解析：DHCP 的四步交互为 discover → offer → request → ack，题干四项中 A、B、D 都是标准报文，C 是臆造名称，故答案为 A、B、D。注意 request 也是标准报文但不在选项中，不影响选择。考点：DHCP 报文流程。
+正确答案　A、B、D　DHCP offer；DHCP ack；DHCP discover
+· host broadcasts “DHCP discover” msg [optional]
+· DHCP server responds with “DHCP offer” msg [optional]
+· host requests IP address: “DHCP request” msg
+· DHCP server sends address: “DHCP ack” msg
+三、填空题　　共 4 题，20 分
+11. 填空题
+Rdt2.0 adopts ACK and ( ______ ) in the channel to recover from errors.
+【答案与解析】
+答案：NAK
+解题思路：Rdt2.0 针对「信道可能产生比特差错」引入自动重传请求（ARQ）：接收方收对回 ACK、检出损坏回 NAK，发送方收到 NAK 就重传该分组。题干已给出 ACK，与之配对的否定确认即 NAK。易错：填 ACK 只覆盖正确接收的情形，无法触发重传；填「重传」则是机制名称而非信道中传送的确认报文。
+正确答案　NAK
+12. 填空题
+The 1 Gbps link with 15 ms prop. delay and 9000-bit packet, and the utilization (U_sender) is: ________ %
+提示：百分比后精确到 0.01（accurate to 0.01 percent）
+正确答案　0.03
+【答案与解析】
+解题思路：停止—等待（或单分组在途）下发送方利用率 U_sender = (L/R) ÷ (RTT + L/R)。L/R = 9000 bit ÷ 1 Gbps = 9×10⁻⁶ s = 9 μs；单向传播时延 15 ms，故 RTT = 2×15 ms = 0.03 s。U = 9×10⁻⁶ ÷ (0.03 + 9×10⁻⁶) ≈ 3.0×10⁻⁴，换算成百分比为 0.03%，按提示保留到 0.01% 即填 0.03。易错：把 15 ms 当 RTT（得到约 0.06%）、把小数 0.0003 直接当百分数、或忘记 ×100 换算成百分比。
+13. 填空题
+What is the decimal equivalent of the IP address 11011111.00000001.00000011.00011011
+【答案与解析】
+答案：223.1.3.27
+解题思路：把 11011111.00000001.00000011.00011011 按 8 位一组转为十进制：11011111=128+64+16+8+4+2+1=223，00000001=1，00000011=3，00011011=16+8+2+1=27，故为 223.1.3.27。易错：把二进制当 BCD 逐位读、或漏算最高位权重导致 11111111 之外的字节算错。
+【答案与解析】
+答案：223.1.1.1
+解题思路：11011111 00000001 00000001 00000001 逐字节换算得 223、1、1、1，故点分十进制为 223.1.1.1。与上一题 223.1.3.27 的区别只在第三、四字节，务必按 8 位分组、按权展开，避免把两组 00000001 合并成 000000011。
+提示：注意格式、全/半角、中/英文标点
+正确答案　223.1.3.27
+14. 填空题
+What is the corresponded decimal IP address of 11011111 00000001 00000001 00000001
+正确答案　223.1.1.1
+【答案与解析】
+解题思路：按点分十进制把 32 位二进制每 8 位一组转成十进制：11011111 = 128+64+16+8+4+2+1 = 223；00000001 = 1；00000001 = 1；00000001 = 1，故为 223.1.1.1。易错：把 11011111 误算成 222（漏掉最低位）或按 4 位一组切分导致字节错位。
+四、判断题　　共 4 题，20 分
+15. 判断题
+In connection-oriented demux, receiver uses all four values to direct segment to appropriate socket
+A.	对
+B.	错
+【答案与解析】
+答案：A. 正确
+A. 对：正确。面向连接的解复用（TCP）使用源 IP、源端口、目的 IP、目的端口四元组把报文段定向到唯一套接字，题干表述属实。B. 错：错误，只用目的端口号无法区分同一服务下不同客户的多个连接，与 TCP 四元组解复用机制不符。
+正确答案　对（True）
+16. 判断题
+A host can get an IP address only by DHCP
+A.	对
+B.	错
+【答案与解析】
+答案：B. 错误
+A. 对：错误。DHCP 只是自动配置方式之一，主机还可静态手工配置 IP，或用其他自动配置机制；「只能」这一绝对化表述与事实不符。B. 错：正确，按卷面答案取 B。
+正确答案　错（False）
+17. 判断题
+In checksum, all one-bit errors will be detected, but two-bit errors can be undetected.
+A.	对
+B.	错
+【答案与解析】
+答案：A. 正确
+A. 对：正确。Internet 校验和按 16 位字求和取反，任何单比特翻转都会改变和值而被检出；但两个比特的差错可能相互抵消（如同一列一增一减），因此不能保证检出所有双比特错误，题干表述属实。B. 错：错误，若认为校验和能发现一切差错，就忽略了它只是弱检错码，与校验原理不符。
+正确答案　对（True）
+18. 判断题
+The IP address can be expressed in 200.23.16.0/24
+
+图 2  IP 地址的 subnet part 与 host part 划分
+A.	对
+B.	错
+【答案与解析】
+答案：B. 错误
+A. 对：错误。200.23.16.0/24 中主机位全 0，它是网络地址（地址块前缀），不能作为某台主机的 IP 地址；把它当成可分配主机地址属概念错误。B. 错：正确，按卷面答案取 B。
+正确答案　错（False）
+五、分录题　　共 2 题，10 分
+19. 分录题
+Suppose a router has the following forwarding table, and the default interface is 4.
+待判定地址：① 153.15.34.3　② 130.125.51.61　③ 89.55.34.7
+对下列目的地址逐个查表，把转发接口号填入相应空格：
+
+[表格]
+  | 目的地址范围 | 链路接口
+  | 30.155.0.0/16 | 0
+  | 130.125.0.0/16 | 1
+  | 130.125.34.0/24 | 2
+  | 153.15.0.0/16 | 3
+提示：仅填写对应接口号的阿拉伯数字（Note: Fill in the numbers only）
+正确答案
+[表格]
+  | 目的地址 | 转发接口（答案）
+  | 153.15.34.3 | 3
+  | 130.125.51.61 | 1
+  | 89.55.34.7 | 4
+【答案与解析】
+整体解题思路：转发表按最长前缀匹配（longest prefix matching）逐条比对，没有匹配项时走默认接口 4。表项为 30.155.0.0/16→0、130.125.0.0/16→1、130.125.34.0/24→2、153.15.0.0/16→3。易错：只看第一个字节就选接口，忽略 /24 比 /16 更具体；或忘记默认接口。
+第 1 问思路：153.15.34.3 的前两字节 153.15 命中 153.15.0.0/16 → 接口 3。
+第 2 问思路：130.125.51.61 命中 130.125.0.0/16；第三字节 51 ≠ 34，因此不命中 130.125.34.0/24，按 /16 → 接口 1。
+第 3 问思路：89.55.34.7 与表中任何前缀都不匹配 → 默认接口 4。
+20. 分录题
+Suppose a router has the following forwarding table.
+对下列目的地址逐个查表，把转发接口号填入相应空格：
+
+[表格]
+  | 目的地址范围 | 链路接口
+  | 100.23.24.0/24 | 0
+  | 130.125.0.0/16 | 1
+  | 130.125.34.0/24 | 2
+  | 123.125.0.0/16 | 3
+  | otherwise | 4
+提示：仅填写阿拉伯数字（Note: Fill in the numbers only）
+正确答案
+[表格]
+  | 目的地址 | 转发接口（答案）
+  | 130.125.31.115 | 1
+  | 123.115.125.2 | 4
+  | 100.23.24.29 | 0
+  | 130.125.34.125 | 2
+  | 201.23.24.1 | 4
+【答案与解析】
+整体解题思路：同样按最长前缀匹配，表项为 100.23.24.0/24→0、130.125.0.0/16→1、130.125.34.0/24→2、123.125.0.0/16→3、otherwise→4。易错：把 123.115.x.x 误当成 123.125.0.0/16（第二字节 115≠125）；把 130.125.31.115 误判到 /24（第三字节 31≠34）。
+第 1 问思路：130.125.31.115 命中 /16，第三字节 31≠34 不命中 /24 → 接口 1。
+第 2 问思路：123.115.125.2 的第二字节 115 与 123.125.0.0/16 的 125 不同 → otherwise → 接口 4。
+第 3 问思路：100.23.24.29 命中 100.23.24.0/24 → 接口 0。
+第 4 问思路：130.125.34.125 同时命中 /16 与 /24，取更长的 /24 → 接口 2。
+第 5 问思路：201.23.24.1 无匹配项 → otherwise → 接口 4。
+
+
+======================================================================
+文件：DNS练习题（含答案）.docx
+======================================================================
+
+DNS 练习题
+
+1. 判断题
+DNS translates human-friendly names into machine-friendly addresses.
+A. 对    B. 错
+答案：A（对）
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。判断依据是「friendly name → machine address」这一方向，正是 DNS 的主机名到 IP 地址解析。
+B. 错：错误。若判「错」，通常把方向记反成「IP → 域名」（那是 PTR 反向查询，也只是 DNS 的一个子功能），或把 DNS 与 ARP（IP→MAC）混淆，属概念错误。
+综合解析：DNS 的核心职责就是名字解析：把人易记的主机名（如 www.neuq.edu.cn）映射为机器使用的 IP 地址，同时支持反向解析、邮件服务器（MX）等记录。题干与定义一致，故取 A（对）。
+
+2. 判断题
+According to the class, DNS is like the phonebook of the internet.
+A. 对    B. 错
+答案：A（对）
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。比喻成立的关键是「按名字查地址」以及「分布式目录」两点。
+B. 错：错误。若判「错」，多半是把 DNS 理解成集中式单台服务器，或把电话簿的比喻套给 DHCP（分配地址）而不是 DNS（解析名字），属概念错位。
+综合解析：课程用「互联网的电话簿」比喻 DNS：人记名字，DNS 负责查出对应的号码（IP 地址），并且它本身是一个分布式、分层次的数据库（根、TLD、权威服务器）。题干是课堂原话，故取 A（对）。
+
+3. 单选题
+( ) servers are responsible for managing and providing authoritative DNS information for domains such as .com, .org, .net, .uk or .au.
+A. ULD    B. TLD    C. Root    D. SSD
+答案：B（TLD）
+【答案与解析】
+答案：B. 顶级域名
+A. ULD：错误。ULD 是航空集装设备的缩写，DNS 服务器体系中不存在这一角色，属于与题意无关的缩写字面干扰。
+B. TLD（顶级域名服务器）：正确。题干列举的 .com、.org、.net、.uk、.au 都是顶级域，管理并提供这些域的权威 DNS 信息正是 TLD 服务器的职责，故由题干可直接推出 B。
+C. Root（根服务器）：错误。根服务器只告诉查询者去哪里找顶级域服务器，并不直接管理某个顶级域的权威信息，把上一层职责下移了。
+D. SSD：错误。SSD 是固态硬盘，属于存储硬件，与 DNS 域名层次毫无关系，属概念错误。
+综合解析：题干关键条件是「顶级域 .com/.uk/.au」加「管理并提供权威 DNS 信息」。DNS 层次为根 → 顶级域(TLD) → 权威 DNS，负责某一顶级域的正是 TLD 服务器，故选 B。A、D 是缩写干扰项，C 错在层级职责。考点：应用层 DNS 的层次结构。
+
+4. 单选题
+When contacting the root DNS server for www.neuq.edu.cn, the root DNS server shall tell you where to find ( ) domains.
+A. www.neuq.edu.cn    B. neuq.edu.cn    C. .cn    D. edu.cn
+答案：C（.cn）
+【答案与解析】
+答案：C. .cn
+A. www.neuq.edu.cn：错误。这是被查询的完整主机名，是查询起点；若根服务器直接给出它，就等于跳过逐级查询，与根服务器职责不符。
+B. neuq.edu.cn：错误。它是 .cn 之下的二级权威域，需要 .cn 顶级域服务器再向下指引，根服务器不会直接返回。
+C. .cn：正确。解析 www.neuq.edu.cn 时根服务器只识别最右端顶级域，返回 .cn 的 TLD 服务器地址，让本地 DNS 继续迭代查询，故选 C。
+D. edu.cn：错误。顶级域是最右标签 cn；edu.cn 是 .cn 下的二级类别域，把它当成根服务器返回的层级属于域名层级判断错误。
+综合解析：题干限定「向根服务器查询 www.neuq.edu.cn」。根服务器不保存主机记录，只按最右侧顶级域给出对应 TLD 服务器地址；该域名最右标签是 cn，因此应答 .cn。A 是原主机名、B 是二级权威域、D 混淆了顶级域与二级域。考点：DNS 迭代查询与域名层级。
+
+5. 单选题
+"( )" Maps a hostname to an IPv4 address in DNS.
+A. AAAA Record    B. MX Record    C. CNAME Record    D. A Record
+答案：D（A Record）
+【答案与解析】
+答案：D. A 记录（A Record）
+A. AAAA 记录：错误。AAAA 把主机名映射到 128 位 IPv6 地址，题干明确要求 IPv4，地址族不符。
+B. MX 记录：错误。MX 指向该域的邮件服务器用于邮件路由，解析结果不是主机的 IPv4 地址，用途不符。
+C. CNAME 记录：错误。CNAME 是主机名到另一主机名的别名，映射结果仍是名字而不是 IPv4 地址，映射对象错误。
+D. A 记录：正确。A 记录（Address Record）的定义就是把主机名映射到 32 位 IPv4 地址，与题干 Maps a hostname to an IPv4 address 逐字对应。
+综合解析：题干两个条件是「主机名」和「IPv4 地址」。DNS 资源记录中承担该映射的是 A 记录；AAAA 对应 IPv6（地址族错），MX 对应邮件服务器（用途错），CNAME 对应别名（映射对象错）。考点：DNS 资源记录类型。
+
+6. 多选题
+According to the class, which statements are true about DNS?
+A. DNS is a globally distributed hierarchical naming system.
+B. The best infrastructure is often invisible.
+C. DNS functions like a directory service.
+D. Top-Level Domain Servers are at the top of the DNS hierarchy.
+答案：A、B、C（D 错误：DNS 层级顶端是根服务器 Root DNS servers，而非 TLD 服务器）
+【答案与解析】
+答案：A、B、C（D 错误：DNS 层次顶端是根服务器，而非 TLD 服务器）
+A. DNS 是一个全球分布的分层命名系统：正确。DNS 由根、TLD、权威服务器分层部署、由不同机构分布式维护，符合课堂定义。
+B. 最好的基础设施往往是看不见的：正确。按课堂口径，用户只感知域名可用，背后的分布式查询与服务器体系对使用者透明，故应入选。
+C. DNS 的功能类似于目录服务：正确。DNS 按名字查地址及 MX、CNAME 等属性，本质是按名检索的目录服务。
+D. 顶级域名服务器位于 DNS 层次结构的顶部：错误。DNS 层次最顶端是根（Root）服务器，TLD 服务器在其下，属层级概念错误。
+综合解析：题干问关于 DNS 哪些说法正确，卷面答案为 A、B、C。A 对应分层与全球分布，B 对应基础设施对使用者不可见，C 对应目录服务式的名字—属性查询，三项均成立；D 把 TLD 服务器说成层次顶端，根服务器才是顶端，属概念错误。原解析把 B、C 判为错误，与卷面答案矛盾，此处已更正。考点：DNS 体系结构与层次。
+（内容由AI生成，仅供参考）
+
+
+
+
+======================================================================
+文件：Data Control Plane.docx
+======================================================================
+
+一. 分录题（共4题，100分）
+1. (分录题)Suppose a router has the following forwarding table,
+
+Therefore:
+ The forwarding interface for the packet with destination address 130.125.31.115 is (    ).
+2. The forwarding interface for the packet with destination address 201.23.24.1  is (    ).
+3. The forwarding interface for the packet with destination address 100.23.24.29  is (    ).
+4. The forwarding interface for the packet with destination address 130.125.34.125 is (    ).
+正确答案：
+(1)
+1
+(2)
+4
+(3)
+0
+(4)
+2
+【答案与解析】
+整体解题思路：题干转发表以图片形式给出，未随文本导出；按卷面答案与同课程同类题（C3+C4 分录题 20）一致的转发表口径：100.23.24.0/24→0、130.125.0.0/16→1、130.125.34.0/24→2、123.125.0.0/16→3、其余→4。逐条按最长前缀匹配。易错：把 130.125.31.115 判给 /24；忽略默认路由。
+第 1 问思路：130.125.31.115 只命中 130.125.0.0/16（第三字节 31≠34）→ 接口 1。
+第 2 问思路：201.23.24.1 与所有前缀都不匹配 → 默认接口 4。
+第 3 问思路：100.23.24.29 命中 100.23.24.0/24 → 接口 0。
+第 4 问思路：130.125.34.125 同时命中 /16 与 /24，取更长的 /24 → 接口 2。
+
+2. (分录题)
+A host sends one IPv4 datagram with a 2900-Byte payload.
+The link has the following conditions:
+MTU = 820 Bytes
+IPv4 header = 20 Bytes
+No IP options
+Please write one number only in each blank.
+The maximum payload size of a non-last fragment is ( _ ) Bytes.
+The total number of fragments is ( _ ).
+The Fragment Offset of the third fragment is ( _ ).
+The MF flag of the last fragment is ( _ ).
+The payload size of the last fragment is ( _ ) Bytes.
+正确答案：
+【答案与解析】
+答案：1. 800；2. 4；3. 200；4. 0；5. 500
+整体解题思路：MTU=820B、IPv4 首部 20B，故非最后一片最大数据 = 820−20 = 800B，且必须是 8 的倍数（800/8=100，满足）。原负载 2900B = 800×3 + 500，因此共 4 片；片偏移以 8B 为单位，第 3 片偏移 = 800×2/8 = 200；最后一片 MF=0、携带剩余 500B。常见错误：直接把 820 当数据长度（漏减首部）、把偏移写成 1600（忘记除 8）、把最后一片 MF 写成 1。
+第 1 问答案：800
+第 2 问答案：4
+第 3 问答案：200
+第 4 问答案：0
+第 5 问答案：500
+(1)
+800
+(2)
+4
+(3)
+200
+(4)
+0
+(5)
+500 
+
+3. (分录题)
+A host has the following IPv4 address:
+192.168.10.70/26
+Please answer the following questions:
+The IP address belongs to Class ( _ )  for traditional IPv4 address classes.
+The subnet mask is ( _ ) in dotted decimal.
+The network address is ( _ ).
+The broadcast address is ( _ ).
+The number of usable host addresses in this subnet is ( _ ).
+正确答案：
+【答案与解析】
+答案：1. C；2. 255.255.255.192；3. 192.168.10.64；4. 192.168.10.127；5. 62
+整体解题思路：192.168.10.70/26 首字节 192 落在 192~223，传统分类为 C 类；/26 掩码即 255.255.255.192（末字节 11000000）。主机字节 70 = 01000110 与 192 按位与得 64，故网络地址 192.168.10.64；主机位 6 位，广播地址 64+63=127 即 .127，可用主机数 2⁶−2=62。易错：把网络地址写成 .0（忽略子网）、把可用主机算成 64（未扣网络地址与广播地址）。
+第 1 问答案：C
+第 2 问答案：255.255.255.192
+第 3 问答案：192.168.10.64
+第 4 问答案：192.168.10.127
+第 5 问答案：62
+(1)
+C
+(2)
+255.255.255.192 
+(3)
+192.168.10.64
+(4)
+192.168.10.127
+(5)
+62
+
+4. (分录题)
+A university router receives five packets. The routing table is:
+192.0.0.0/8 → R1
+192.168.0.0/16 → R2
+192.168.10.0/24 → R3
+192.168.10.55/32 → R4
+0.0.0.0/0 → R0
+Determine the next hop:
+① 192.50.10.5 → (   )
+② 8.8.8.8 → (   )
+③ 192.168.10.54 → (   )
+④ 192.168.10.77 → (   )
+⑤ 192.168.22.3 → (   )
+正确答案：
+(1)
+R1
+(2)
+R0
+(3)
+R3
+(4)
+R3
+(5)
+R2
+【答案与解析】
+整体解题思路：按最长前缀匹配逐个目的地址比对：192.0.0.0/8→R1、192.168.0.0/16→R2、192.168.10.0/24→R3、192.168.10.55/32→R4、0.0.0.0/0→R0。命中多个表项时选前缀最长的那条，一个都不命中才走默认路由。易错：把 /32 当成覆盖整个 192.168.10.0/24；把 8.8.8.8 按首字节 8 误判进 192.0.0.0/8。
+第 1 问思路：192.50.10.5 只匹配 192.0.0.0/8 → R1。
+第 2 问思路：8.8.8.8 首字节不是 192，无任何匹配 → 默认路由 R0。
+第 3 问思路：192.168.10.54 匹配 /16 与 /24，取 /24 → R3；/32 只覆盖 .55 这一个地址。
+第 4 问思路：192.168.10.77 同理取 /24 → R3（不要因为 .55/32 的存在而改判）。
+第 5 问思路：192.168.22.3 只匹配 192.168.0.0/16 → R2。
+
+
+3. (分录题)
+A router has the following forwarding table:
+[表格]
+  | Destination Network | Output Interface
+  | 10.0.0.0/8 | 1
+  | 10.1.0.0/16 | 2
+  | 10.1.2.0/24 | 3
+  | 192.168.0.0/16 | 4
+  | 0.0.0.0/0 (Default) | 5
+For each destination IP address, write the output interface number.
+(1) 10.1.2.4→ Interface ( _____ )
+(2) 10.1.9.2→ Interface ( _____ )
+(3)10.9.8.7→ Interface ( _____ )
+(4) 192.168.1.8→ Interface ( _____ )
+(5) 8.8.8.8→ Interface ( _____ )
+
+正确答案：
+【答案与解析】
+答案：1. 1；2. 4；3. 0；4. 2
+整体解题思路：按最长前缀匹配查该转发表（100.23.24.0/24→0，130.125.0.0/16→1，130.125.34.0/24→2，123.125.0.0/16→3，otherwise→4）。130.125.31.115 只命中 /16 → 1；201.23.24.1 无任何匹配 → 默认 4；100.23.24.29 命中 /24 → 0；130.125.34.125 同时命中 /16 与 /24，取更长的 /24 → 2。易错：按表项顺序取第一个匹配、或忽略「前缀越长越优先」。
+第 1 问答案：1
+第 2 问答案：4
+第 3 问答案：0
+第 4 问答案：2
+【答案与解析】
+答案：1. 3；2. 2；3. 1；4. 4；5. 5
+整体解题思路：按最长前缀匹配逐条比对（10.0.0.0/8→1，10.1.0.0/16→2，10.1.2.0/24→3，192.168.0.0/16→4，默认→5）。10.1.2.4 命中 /8、/16、/24，取 /24 → 3；10.1.9.2 命中 /8、/16 → 2；10.9.8.7 只命中 /8 → 1；192.168.1.8 命中 /16 → 4；8.8.8.8 无匹配 → 默认 5。常见错误是只看地址第一段就选接口，或把默认路由当成优先项。
+第 1 问答案：3
+第 2 问答案：2
+第 3 问答案：1
+第 4 问答案：4
+第 5 问答案：5
+(1)3
+(2)2
+(3)1
+(4)4
+(5)5
+6. (分录题)
+Consider the following network. With the indicated link costs, use the Dijkstra algorithm to compute the shortest path from node u to z.
+Answer the questions  1~3 with D(*)p(*) or inf only.   (e.g.  3u, 4x, 5v, or inf)
+1. What is D(t)p(t) in the Step 0?
+2. What is D(z)p(z) in the Step 0?
+3. What is D(y)p(y) in the Step 1?
+4. How many steps does it take? (One Number Only)
+5. Which node is chosen first after u in N*? (One Letter Only)
+正确答案：
+(1)2u
+(2)inf
+(3)9t
+(4)7
+(5)t
+【答案与解析】
+整体解题思路：Dijkstra 的 Step 0 只把源点 u 加入已确定集合 N*，其余节点的 D(v) 取 u 到该节点的直连边代价，不直连则为 inf，前驱 p(v) 记为 u；每轮把 D 最小的节点加入 N* 并用它松弛邻居。原题网络图为图片，未随文本导出，以下按卷面答案反推各步。易错：把 Step 0 的 D 值当成最终最短距离（那要等算法收敛）；把 D(z)=inf 误写成 0。
+第 1 问思路：D(t)p(t)=2u：t 是 u 的直连邻居，链路代价为 2，前驱为 u。
+第 2 问思路：D(z)p(z)=inf：z 与 u 之间没有直连边，初始化为无穷大（不是 0，也不是「无解」）。
+第 3 问思路：D(y)p(y)=9t：Step 1 把 t 加入 N* 后松弛其邻居，经 t 到达 y 的距离更新为 9，前驱改为 t。
+第 4 问思路：7 步：除源点 u 外还有 7 个节点需要逐轮加入 N*，故算法共进行 7 次「选最小 + 松弛」。
+第 5 问思路：t：Step 0 中 t 的 D 值最小（2），是 u 之后第一个被选入 N* 的节点。
+
+
+
+======================================================================
+文件：Layer4+5.docx
+======================================================================
+
+计算机网络 习题与正确答案汇总
+本文档整合多套测验中的题目与标准答案，已去除重复题目，按题型归类。图片类题目（如图标识别）暂不收录，可自行补充。
+一、分录题（简答与计算）
+1. 电子邮件协议（IMAP 场景）
+# For the questions below, assume both Bob's and Alice's user agents use the IMAP protocol.   Answer in one word/number only.
+
+1. At point 2 in the diagram, what protocol is being used?   
+2. At point 6 in the diagram, what protocol is being used?   
+3. SMTP is a ____  (push or pull) protocol. 
+4. What port does SMTP use?                        
+
+正确答案：(1) SMTP　(2) IMAP　(3) push　(4) 25
+【答案与解析】
+整体解题思路：题目设定 Bob 与 Alice 的用户代理都用 IMAP。邮件从发送方用户代理到发送方邮件服务器、再到接收方邮件服务器用 SMTP 推送；接收方用户代理从自己邮箱「拉」邮件时才用 IMAP（或 POP3/HTTP）。图为讲义原图，未随文本导出，编号按课程讲义的常规标注理解。易错：把「取邮件」和「发邮件」的协议混用，或把 IMAP 当成邮件服务器之间的传输协议。
+第 1 问思路：点 2 位于发送方邮件服务器 → 接收方邮件服务器这一段，服务器之间用 SMTP 把报文推到对方邮箱，故填 SMTP。
+第 2 问思路：点 6 位于接收方用户代理从其邮件服务器读取邮件这一段，题干已指定使用 IMAP，故填 IMAP。
+第 3 问思路：SMTP 由发送方主动把报文推向服务器/对方服务器，是 push（推）协议；IMAP/POP3 由接收方主动取，是 pull（拉）协议，故填 push。
+第 4 问思路：SMTP 的熟知端口号是 25（提交邮件常用 587、SMTPS 用 465，但课程与本题取 25），故填 25。
+2. HTTP GET 报文解析
+客户端发送的 HTTP GET 报文如下：
+GET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1
+Host: gaia.cs.umass.edu
+Accept: text/plain, text/html, text/xml, image/jpeg, image/gif, audio/mp4, audio/mpeg, video/mp4, video/mpeg
+Accept-Language: en-us, en-gb;q=0.7, en;q=0.4, fr, fr-ch, zh, de, fi, ar, cs
+If-Modified-Since: Fri, 20 Oct 2023 18:17:56 -0700
+User-Agent: Mozilla/5.0 (Windows) Firefox/12.0
+1. The client will accept jpeg images  (answer T/F)
+2. The client will accept the German language  (answer T/F)
+3. The client's web address is gaia.cs.umass.edu  (answer T/F)
+4. What is the operation system of the client (answer in one word)
+
+正确答案：(1) T　(2) T　(3) F　(4) Windows
+【答案与解析】
+整体解题思路：逐行读 HTTP 请求报文的首部字段：Accept 列出可接收的媒体类型，Accept-Language 列出可接受的语言及 q 权重，Host 给出被请求服务器的主机名，User-Agent 给出客户端操作系统与浏览器。易错：把 Host 当成客户端自己的地址；漏看 Accept-Language 里的 de。
+第 1 问思路：Accept 首部中明确含 image/jpeg，故客户端接受 JPEG 图像 → T。
+第 2 问思路：Accept-Language 首部中列出 de（德语），故接受德语内容 → T。注意 q 值只表示偏好权重，不表示拒绝。
+第 3 问思路：gaia.cs.umass.edu 出现在 Host 首部，是「被请求的服务器」的主机名；客户端自身的地址/IP 根本没有出现在这个请求报文里，故该说法 → F。
+第 4 问思路：User-Agent: Mozilla/5.0 (Windows) Firefox/12.0 中括号内标注操作系统，故为 Windows。
+电路交换网络（Circuit-switched network）
+Consider the circuit-switched network shown in the figure below, with circuit switches A, B, C, and D. Suppose there are 12 circuits between A and B, 17 circuits between B and C, 11 circuits between C and D, and 12 circuits between D and A.
+
+1. What is the maximum number of connections that can be ongoing in the network at any one time? (Answer a number only)
+2. Suppose that these maximum number of connections are all ongoing. What happens when another call connection request arrives to the network, will it be accepted? (Answer Y or N)
+3. Suppose that every connection requires 2 consecutive hops, and calls are connected clockwise. For example, a connection can go from A to C, from B to D, from C to A, and from D to B. With these constraints, what is the maximum number of connections that can be ongoing in the network at any one time? (Answer a number only)
+
+正确答案：(1) 52　(2) N　(3) 23
+【答案与解析】
+整体解题思路：无约束时每条电路都能承载一条连接，故总数是四条链路电路数之和；所有电路占满后再来呼叫必然被阻塞；加上「每条连接占顺时针 2 个连续跳」的约束后，需按链路容量列不等式求上界。易错：第 3 问直接用 52÷2=26，忽略 A-B 与 C-D 两条链路各自的容量上限。
+第 1 问思路：12 + 17 + 11 + 12 = 52：四条链路各自最多承载一条连接，共 52 条电路 → 最多 52 个并发连接。
+第 2 问思路：52 条电路已全部占用时，新呼叫无空闲电路可用，电路交换会直接拒绝（阻塞），故填 N。
+第 3 问思路：设四类连接数分别为 n1(A→C, 走 A-B·B-C)、n2(B→D, 走 B-C·C-D)、n3(C→A, 走 C-D·D-A)、n4(D→B, 走 D-A·A-B)。约束：n1+n4 ≤ 12(A-B)，n1+n2 ≤ 17(B-C)，n2+n3 ≤ 11(C-D)，n3+n4 ≤ 12(D-A)。把第 1、3 式相加得总数 T = n1+n2+n3+n4 ≤ 12+11 = 23，且可取 n1=12, n2=5, n3=6, n4=0 达到，故最多 23。
+4. 端到端吞吐量（共享链路瓶颈）
+Consider the scenario shown below, with four different servers connected to four different clients over four three-hop paths. 
+The four pairs share a common middle hop with a transmission capacity of R = 400 Mbps. 
+The four links from the servers to the shared link have a transmission capacity of RS = 40 Mbps. 
+Each of the four links from the shared middle link to a client has a transmission capacity of RC = 90 Mbps.
+
+1. The maximum achievable end-end throughput (in Mbps) for each of the four client-to-server pairs is ____ Mbps, assuming that the middle link is fairly shared (divides its transmission rate equally). (ONO)
+2. Assuming that the servers are sending at the maximum rate possible, what are the link utilizations for the server links (RS)? Answer as a decimal, no percentage.
+3. Assuming that the servers are sending at the maximum rate possible, what are the link utilizations for the client links (RC)? Answer as a decimal, no percentage.
+4. Assuming that the servers are sending at the maximum rate possible, what are the link utilizations for the shared link (R)? Answer as a decimal, no percentage.
+
+正确答案：(1) 40　(2) 1　(3) 0.44　(4) 0.4
+【答案与解析】
+整体解题思路：端到端吞吐量取路径上各段可用速率的最小值：min(Rs, Rc, 共享链路均分给每条连接的速率)。之后用「实际速率 ÷ 链路容量」算利用率。易错：把共享链路的 400 Mbps 直接当每条连接的带宽；把利用率算成百分比而不是小数。
+第 1 问思路：共享中间链路 400 Mbps 被 4 对均分，每对 100 Mbps；再与 Rs=40、Rc=90 取最小，得 40 Mbps。瓶颈在服务器侧链路 Rs，故填 40。
+第 2 问思路：服务器链路利用率 = 40 ÷ 40 = 1（每条服务器链路满载）。
+第 3 问思路：客户端链路利用率 = 40 ÷ 90 ≈ 0.44（按题目精度取两位小数）。易错：写成 44 或 0.444… 与卷面小数口径不符。
+第 4 问思路：共享链路被 4 条连接同时使用，总流量 4×40=160 Mbps，利用率 = 160 ÷ 400 = 0.4。
+Internet 校验和（端口 50496 + 42925）
+*COMPUTING AN INTERNET CHECKSUM
+1. What is the sum of these two ports in 16 bit numbers? Don't put any spaces in your answer
+2. What is the checksum in 16 bit? Don't put any spaces in your answer
+
+Src port: 50496 decimal 
+Dst Port: 42925 decimal
+
+正确答案：(1) 0110110011101110　(2) 1001001100010001
+【答案与解析】
+整体解题思路：Internet 校验和：把两个 16 位字按二进制相加，若最高位产生进位就把进位回卷加到最低位（end-around carry），最后对和逐位取反得到校验和。易错：忘记回卷进位，或把「和」当成「校验和」直接提交。
+第 1 问思路：50496 = 0xC540，42925 = 0xA7AD；相加 0xC540 + 0xA7AD = 0x16CED，回卷进位得 0x6CED + 1 = 0x6CEE，即 0110110011101110。
+第 2 问思路：对 0x6CEE 逐位取反得 0x9311，即 1001001100010001，这就是校验和。
+Internet 校验和（端口 55792 + 49744）
+*COMPUTING AN INTERNET CHECKSUM
+1. What is the sum of these two ports in 16 bit numbers? Don't put any spaces in your answer
+2. What is the checksum in 16 bit? Don't put any spaces in your answer
+
+Src port: 55792 decimal 
+Dst Port: 49744 decimal
+
+正确答案：(1) 1001110001000001（即 0x9C41）　(2) 0110001110111110（即 0x63BE）
+【答案与解析】
+整体解题思路：方法与上一题完全相同：先求 16 位和的回卷结果，再取反。易错：把 0x19C40 的高位进位直接丢弃而不回卷，会得到 0x9C40 而非 0x9C41。
+第 1 问思路：55792 = 0xD9F0，49744 = 0xC250；相加 = 0x19C40，回卷进位得 0x9C40 + 1 = 0x9C41 = 1001110001000001。
+第 2 问思路：对 0x9C41 逐位取反得 0x63BE = 0110001110111110，即校验和。
+二、单选题
+7. “分而治之”的优点
+在计算机网络中，“分而治之”（分层）的优点不包括：
+A. 各层之间独立　B. 减少协议数量　C. 灵活性好易于实现　D. 促进标准化
+正确答案：B（减少协议数量）
+【答案与解析】
+A. 各层之间独立：错误（这是分层的优点）。下层通过服务接口向上层提供服务，实现改变不影响上层，属该选出的优点而非「不包括」项。
+B. 减少协议数量：正确（本题要选的「不是优点」）。分层要求每层定义协议与层间接口，协议数量不会因此减少，属与事实相反的概念错误。
+C. 灵活性好易于实现：错误（这是分层的优点）。可逐层替换技术、分模块实现与调试。
+D. 促进标准化：错误（这是分层的优点）。清晰的服务接口便于各厂商按统一标准实现。
+综合解析：题干问「分层的优点不包括」。分层带来层间独立、实现灵活、易标准化，但并不会减少协议数量——恰恰因为每一层都要定义自己的协议，协议总数反而更多。故选 B。
+8. “透明”的含义
+（　）指的是用户不需要关心具体的网络传输细节等，只需要使用即可。
+A. 对用户黑盒　B. 对用户透明　C. 对用户授权　D. 对用户开放
+正确答案：B（对用户透明）
+【答案与解析】
+A. 对用户黑盒：错误。黑盒强调「看不到内部实现」，是描述性说法；课程定义该概念的术语是「透明」，A 与题意所问的名词不符。
+B. 对用户透明：正确。用户不需要关心网络传输细节，直接使用即可，与定义逐字对应。
+C. 对用户授权：错误。授权属于访问控制/安全范畴，与「屏蔽实现细节」无关，属概念错位。
+D. 对用户开放：错误。开放指接口公开、标准公开，方向与「屏蔽细节」相反，属概念对立。
+综合解析：「透明」在计算机网络中指下层细节对上层/用户不可见，用户只管使用而不必知道实现，故选 B。
+9. 一对多通信方式
+一个主机发送给指定特征的多个主机的通信方式称为：
+A. 驻播　B. 广播　C. 组播　D. 单播
+正确答案：C（组播 / Multicast）
+【答案与解析】
+A. 驻播（通常指任播 anycast）：错误。任播是「一对一组中最近的一个」，只交付一台，与「多个主机」不符。
+B. 广播：错误。广播发给同一广播域内的所有主机，不按「指定特征」筛选接收者，属范围判断偏差。
+C. 组播：正确。接收者通过加入某个组地址表现出共同特征，源只发一份，由网络在分叉处复制。
+D. 单播：错误。单播只有一个目的地址，是一对一，与「一对多」不符。
+综合解析：判据是「一个发送方 → 一组具有某特征的接收方」。这种一对多但面向特定组的通信是组播（multicast），故选 C。
+10. 网桥（Bridge）
+Which one is a Bridge in computer networks?（哪一个图标/设备是网桥）
+A.
+
+B.
+
+C.
+
+D.
+
+正确答案：A（数据链路层设备，基于 MAC 地址转发帧，用于连接同类型局域网段。）
+【答案与解析】
+答案：A. 网桥（卷面正确答案为 A，原解析块误记为 B，此处按卷面更正）
+A. 网桥图标：正确（按卷面答案）。网桥是数据链路层设备，依据 MAC 地址在同类局域网段之间转发帧，符合题干所问的设备。
+B. 错误。该项图标对应路由器等三层设备，依据 IP 地址转发分组，工作层次与「二层按 MAC 转发」的判据不符。
+C. 错误。该项图标为交换机／其他设备；虽然交换机也按 MAC 转发，但题图指定的网桥是连接两个网段的桥状图标，此项与图标语义不符。
+D. 错误。网络云／Internet 表示的是一个网络而非单台转发设备，属概念错误。
+综合解析：判据是「数据链路层、按 MAC 地址在局域网段间转发帧」。卷面正确答案为 A（网桥图标），原解析块把答案记成 B 且与卷面冲突，已按卷面更正。四个选项均为图片图标，文档中未随文本导出，无法逐图复核，复习时请对照原图确认 A 的桥形图标。考点：数据链路层设备与网桥。
+11. 运输层 PDU
+Which TPDU contains the original data from user?（哪个传输层协议数据单元包含来自用户的原始数据）
+A. Frame　B. Segment　C. Datagram　D. Packet
+正确答案：B（Segment，段；Transport 层 PDU）
+【答案与解析】
+答案：B. Segment　
+A. Frame：错误。帧是数据链路层的 PDU，含有 MAC 首部与尾部，不是运输层的 PDU，层次错位。
+B. Segment：正确。运输层把应用层交给它的原始数据加上 TCP/UDP 首部封装成报文段（segment），因此包含用户原始数据的运输层 PDU 就是 segment。
+C. Datagram：错误。数据报是网络层 PDU（或 UDP 的另一种叫法），题干按 TCP/IP 各层 PDU 命名区分，此处所指封装用户数据的运输层单元应为 segment。
+D. Packet：错误。packet 是网络层分组的通用称呼，属层次概念错误。
+综合解析：按分层封装关系，应用消息 → 运输层报文段(segment) → 网络层数据报(datagram) → 链路层帧(frame)。题干限定「运输层 PDU」且「含用户原始数据」，故选 B；A、C、D 分别是链路层、网络层与通用分组名称。考点：各层 PDU 名称。
+三、多选题
+12. 按范围分类
+In terms of the range, computer network can be classified into:
+A. WAN　B. PAN　C. MAN　D. LAN
+正确答案：ABCD（WAN、PAN、MAN、LAN）
+【答案与解析】
+答案：A、B、C、D（WAN、PAN、MAN、LAN）
+A. WAN（广域网）：正确。覆盖范围可跨城市、国家乃至全球，是按范围分类的一档。
+B. PAN（个人区域网）：正确。覆盖个人身边约十米范围（如蓝牙），同属按范围分类。
+C. MAN（城域网）：正确。覆盖一座城市，介于 LAN 与 WAN 之间，也是标准分类之一。
+D. LAN（局域网）：正确。覆盖一栋楼或一个园区，是按范围分类中最常见的一档。
+综合解析：按覆盖范围由小到大为 PAN → LAN → MAN → WAN，四项都是该分类体系中的合法类别，故全选 ABCD。原解析只判 A 正确、把 B、C、D 判错，是把多选题按单选处理导致的判断偏差。考点：计算机网络按覆盖范围的分类。
+13. 网络架构组成
+计算机网络从架构上可以分为以下几个部分的组合：
+A. 通信链路　B. 通信供应商　C. 交换节点　D. 通信软件
+正确答案：ACD（通信链路、交换节点、通信软件）
+【答案与解析】
+A. 通信链路：正确。连接节点的物理介质与链路，是网络的基本组成。
+B. 通信供应商：错误。ISP 属于网络运营与商业角色，不是从架构角度划分的网络组成部件，与题意不符。
+C. 交换节点：正确。路由器、交换机等负责把数据从一条链路转发到另一条链路。
+D. 通信软件：正确。协议及其实现（各层协议栈）决定数据如何交换，是网络不可或缺的部分。
+综合解析：计算机网络从物理组成看由通信链路、交换节点（路由器/交换机）以及运行其上的协议/通信软件构成；「通信供应商」是建设运营网络的主体（ISP），不是网络架构的组成部件，故选 A、C、D。易错：把运营主体当成网络构件，或漏选软件（以为只有硬件）。
+14. ARPANET 连接机构（1972）
+By 1972, the ARPANET has already connected institutes of:
+A. MIT　B. UCLA　C. NOAA　D. UCSB
+正确答案：ABCD（MIT、UCLA、NOAA、UCSB）
+【答案与解析】
+答案：A、B、C、D（MIT、UCLA、NOAA、UCSB）
+A. MIT：正确。按课程口径，MIT 是 1972 年 ARPANET 已连接的研究机构之一。
+B. UCLA：正确。UCLA 是 ARPANET 首个节点所在地，属于早期接入机构。
+C. NOAA：正确。按课程给出的清单，NOAA 也在 1972 年前接入 ARPANET 的机构之列。
+D. UCSB：正确。UCSB 是 ARPANET 最初四个节点之一，属于已连接机构。
+综合解析：卷面答案为四项全选，判断依据是课程给出的 1972 年 ARPANET 已连接机构清单，A、B、C、D 均在列，漏选任一项都不完整。原解析只判 A 正确，属把多选题当单选的处理错误。考点：ARPANET 与因特网发展史。
+15. Best-effort 同义表述
+Which one(s) has the same meaning in computer networks with Best-effort?
+A. Non-guaranteed　B. 尽力而为　C. Max-effort　D. QoS
+正确答案：ABC（Non-guaranteed、尽力而为、Max-effort）
+【答案与解析】
+答案：A、B、C（Non-guaranteed、尽力而为、Max-effort）
+A. Non-guaranteed：正确。尽力而为服务不承诺带宽、时延、丢包率，等价于「非保证」服务。
+B. 尽力而为：正确。这是 best-effort 的标准中文译名，含义完全一致。
+C. Max-effort：正确。按课程口径，Max-effort 与 best-effort 同义，都指尽最大努力交付而不作保证。
+D. QoS：错误。QoS 是要提供带宽、时延、抖动等可保证的服务质量，与 best-effort「不保证」正好相反，属概念对立错误。
+综合解析：判据是「是否提供任何服务保证」。A、B、C 都表达不保证、只尽力交付，故同义；D 的 QoS 恰恰要求提供保证，方向相反。原解析只取 A，与卷面答案 A、B、C 不符，此处已更正。考点：尽力而为服务与 QoS。
+16. 局域网广泛采用的标准
+Which standards are widely adopted in LANs (wired and wireless)?
+A. IEEE 802.11　B. IEEE 802.18　C. IEEE 802.3　D. ISO 9001
+正确答案：AC（IEEE 802.11 无线局域网 / WiFi；IEEE 802.3 有线以太网）
+【答案与解析】
+答案：A、C（IEEE 802.11、IEEE 802.3）
+A. IEEE 802.11：正确。这是无线局域网（Wi-Fi）的 MAC/物理层标准，广泛用于无线 LAN。
+B. IEEE 802.18：错误。802.18 是无线标准技术咨询组，并非局域网接入标准，不对应具体的 LAN 技术，属概念错误。
+C. IEEE 802.3：正确。这是有线以太网标准，是有线 LAN 的主流标准。
+D. ISO 9001：错误。这是质量管理体系标准，与局域网技术无关，属领域错误。
+综合解析：题干要求「有线与无线局域网广泛采用的标准」，分别对应 IEEE 802.3（有线以太网）和 IEEE 802.11（Wi-Fi），故选 A、C。B 是 IEEE 的咨询组编号而非接入标准，D 属质量管理标准，均与题意不符。原解析只取 A，与卷面答案矛盾，已更正。考点：局域网标准体系。
+17. “十四五”规划
+十四五规划提出，要打造数字经济发展新优势，建设：
+A. 数字中国　B. 网络强国　C. 信息中国　D. 制造强国
+正确答案：ABD（数字中国、网络强国、制造强国）
+【答案与解析】
+A. 数字中国：正确。规划中的正式表述，对应数字经济与数字化转型。
+B. 网络强国：正确。规划与课程材料中的正式表述。
+C. 信息中国：错误。不是规划中的规范提法，属凭语感造词，与题意不符。
+D. 制造强国：正确。规划中与数字经济协同部署的建设目标。
+综合解析：判据是「十四五规划纲要中的正式提法」。纲要提出加快数字化发展、建设「数字中国」「网络强国」，并在制造强国等章节部署产业升级；「信息中国」不是该规划使用的规范表述，故选 A、B、D。易错：凭字面把「信息中国」当成与「数字中国」并列的正式提法。
+四、连线题
+18. TCP/IP 协议栈层次匹配
+【答案与解析】
+匹配思路：先定位每个描述所处理的 PDU 与职责，再与 TCP/IP 栈层次一一对应。判据：处理 message（应用报文）→ 应用层；处理 segment（报文段）→ 运输层；处理 datagram（数据报）→ 网络层；处理 frame（帧）→ 链路层；处理 bit（比特）→ 物理层。易错：把 OSI 的会话层、以及 TCP/IP 中并不存在的安全层当成答案。
+1-C（Transport Layer）：'delivery of segments … may be reliable or unreliable' 明确提到 segment，且可可靠（TCP）或不可靠（UDP），正是运输层。
+2-E（Physical Layer）：'bits live on the wire' 说的是线上传输的比特，属物理层。
+3-F（Application Layer）：'messages from a variety of network applications' 指各种应用产生的报文，属应用层。
+4-D（Link Layer）：'passes frames from one node to another' 指相邻节点间传送帧，属链路层。
+5-G（Network Layer）：'moves datagrams from source to destination host' 指端到端的数据报投递，属网络层。
+A. Security Layer 与 B. Session Layer：均为干扰项——TCP/IP 栈中没有独立的安全层，会话层是 OSI 七层模型的概念，与本题的 IP stack 层次不匹配。
+Imagine that you're sending an http request to another machine somewhere on the network.
+1.What layer in the IP stack best corresponds to the phrase: 'handles the delivery of segments from the application layer, may be reliable or unreliable'
+2.What layer in the IP stack best corresponds to the phrase: 'bits live on the wire'
+3.What layer in the IP stack best corresponds to the phrase: 'handles messages from a variety of network applications'
+4.What layer in the IP stack best corresponds to the phrase: 'passes frames from one node to another across some medium'
+5.What layer in the IP stack best corresponds to the phrase: 'moves datagrams from the source host to the destination host'
+
+选项：A. Security Layer　B. Session Layer　C. Transport Layer　D. Link Layer　E. Physical Layer　F. Application Layer　G. Network Layer
+
+正确答案：1-C（Transport Layer）　2-E（Physical Layer）　3-F（Application Layer）　4-D（Link Layer）　5-G（Network Layer）
+五、填空题
+19. 服务器位置
+服务器位于计算机网络的（　）部分。
+正确答案：边缘（边缘部分 / 资源子网）
+【答案与解析】
+解题思路：按功能划分，计算机网络由边缘部分与核心部分构成：边缘是端系统（主机、服务器）及其接入链路，负责运行应用、产生和消费数据；核心由互联的路由器与链路组成，只负责转发。服务器是提供资源的端系统，位于边缘部分（也称资源子网），故填「边缘」。易错：因为服务器常在机房/数据中心就把它算进核心——划分依据是功能而非物理位置。
+20. 运输层的别称
+如课堂所述，在一些研究论文中，运输层又被称为（　）（中文词，五个字以内）
+正确答案：传输层
+【答案与解析】
+解题思路：运输层（Transport Layer）在中文文献中也译作「传输层」，两者指同一层，位于网络层之上、应用层之下，提供进程到进程的通信。题干要求五个字以内的中文词，故填「传输层」。易错：填「会话层」或「网络层」（层次错位）、填英文 Transport（不符合中文词要求）。
+21. 多路复用方式
+多路频段共享同一段传输时间的通信方式被称为（　）。
+正确答案：频分复用（FDM，频分多路复用）
+【答案与解析】
+解题思路：判据是「共享的是时间还是频段」。多个用户各占一个频段、同时共享同一段时间传输，即频分复用 FDM（Frequency Division Multiplexing）；若所有人占用全部带宽但轮流分时间片，则是时分复用 TDM。题干说多路频段共享同一段传输时间，故填频分复用（FDM）。易错：看到「同时」就误判为 TDM，把「同时」与「同频段」混淆。
+22. 让主机误以为同处一个 LAN 的技术
+As described in class, the technique of "making a host think that it is in the same LAN as another host" is (　).（英文缩写术语）
+正确答案：VLAN（虚拟局域网）
+【答案与解析】
+解题思路：VLAN（Virtual LAN，虚拟局域网）通过给交换机端口/帧打标签，把物理上分散的主机划进同一个逻辑广播域，使主机「误以为」与对方处在同一个 LAN。题干要求英文缩写术语，故填 VLAN。易错：填 VPN（那是跨公网的加密隧道，解决的是安全连通而非同一 LAN 的错觉）或填 LAN（没体现「虚拟/逻辑」这一关键）。
+23. IEEE 802.15.4
+用于短距离网络设备无线通信的 IEEE 802.15.4 协议又称为（　）（中文技术术语）
+正确答案：蓝牙（ZigBee；注：蓝牙对应 IEEE 802.15.1）
+【答案与解析】
+解题思路：按课程口径，短距离低速率无线通信的 IEEE 802.15.4 标准对应 ZigBee（常用于传感网/物联网）。卷面给的答案写作「蓝牙」，但严格来说蓝牙对应 IEEE 802.15.1，卷面答案自己也附注了这一点。复习时以卷面答案「蓝牙」为准应试，同时记住标准编号与名称的对应关系：802.15.4 → ZigBee，802.15.1 → 蓝牙，802.11 → Wi-Fi。易错：把 802.15.4 与 802.11 混淆（后者是无线局域网）。
+24. 网络核心组织
+The core organisation of the Internet is IRTF and (　).
+正确答案：IETF（Internet Engineering Task Force，互联网工程任务组）
+【答案与解析】
+解题思路：因特网的核心标准化组织是 IETF（Internet Engineering Task Force，互联网工程任务组），负责制定 RFC 与协议标准；IRTF（Internet Research Task Force）侧重长期研究。题干已给出 IRTF，要求填与之并列的组织，故填 IETF。易错：填 IEEE（负责 802 系列局域网标准）或 IANA（负责地址与域名分配），都不是题干所指的核心组织。
+25. 网络的“化”特征
+如课堂所述，计算机网络在许多方面表现出明显的（　）化特征。
+正确答案：层次（分层 / layering）
+【答案与解析】
+解题思路：计算机网络在体系结构、协议栈、地址、路由乃至 ISP 互联上都按层组织：每层只使用下层服务、向上层提供接口，复杂系统因此被拆成可独立设计与替换的模块。题干说「在许多方面表现出明显的（　）化特征」，故填「层次」（分层 / layering）。易错：填「模块」或「数字」——虽然相关，但不是课程原话所指的核心特征。
+26. 数据交换技术分类
+按照数据交换技术划分，计算机网络可以分为两类：分组交换和（　）。
+正确答案：电路交换
+【答案与解析】
+解题思路：按数据交换技术划分，网络分为电路交换（预先建立连接、独占资源、保证带宽）和分组交换（把数据拆成分组、存储转发、统计复用）两大类；报文交换是分组交换的前身，通常不与之并列。题干已给出分组交换，故填电路交换。易错：填「报文交换」（分类层级不对）或填「虚电路」（那是分组交换内部的一种服务方式）。
+六、判断题
+27. ISO/OSI
+ISO/OSI is concise and efficient, and it is a de facto standard.（ISO/OSI 简洁高效，且是事实标准）　A. 对　B. 错
+正确答案：错（事实标准是 TCP/IP；OSI 为理论参考模型，结构较复杂）
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：错误。若判「对」，既把 OSI 说成「简洁高效」，又把事实标准张冠李戴，属概念与史实双重错误。
+B. 错：正确（卷面答案）。判据就是「法定标准 vs 事实标准」以及「理论模型 vs 实际部署」。
+综合解析：OSI 七层模型层次完整、概念清晰，但结构复杂、实现效率低，且从未被大规模部署，属于 de jure（法定）参考模型；真正广泛运行、成为 de facto（事实）标准的是 TCP/IP 四层模型。题干两处说法都与事实相反，故选 B（错）。
+28. P2P 系统
+In a peer-to-peer system there are no fixed clients and servers.（P2P 系统中没有固定的客户端和服务器）　A. 对　B. 错
+正确答案：对
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。注意「没有固定角色」不等于「没有某次交互中的请求方/服务方」，只是角色不固定。
+B. 错：错误。若判「错」，是把 C/S 的假设强加给 P2P，属概念混淆。
+综合解析：P2P 中每个对等方（peer）既能请求服务也能提供服务，角色随一次交互动态变化，不存在固定不变的客户机/服务器划分；这正是 P2P 与 C/S 模型的根本区别，故选 A（对）。
+29. NSFNET 骨干网
+The early Internet used NSFNET (1985-1995) as its backbone.（早期互联网以 NSFNET 为骨干网）　A. 对　B. 错
+正确答案：对
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。判据是「早期主干网 = NSFNET」这一时间线。
+B. 错：错误。若判「错」，通常是把 ARPANET（1969 起）与 NSFNET 的时间段混淆，属记忆偏差。
+综合解析：因特网发展史上，NSFNET 在 1985—1995 年间作为主干（backbone）网承载各区域网络与高校互联，之后由商业 ISP 骨干接替；题干与课程讲授的史实一致，故选 A（对）。
+30. 二战与计算机
+At the end of World War II, computers had already demonstrated war potential.（二战结束时，计算机已展现出战争潜力）　A. 对　B. 错
+正确答案：对
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。这也是各国战后继续投入计算机与网络研究的重要背景。
+B. 错：错误。若判「错」，多半是把「计算机用于网络互联」的时间（1960 年代以后）与「计算机用于军事计算」的时间混淆，属时间线判断偏差。
+综合解析：二战期间电子计算机（如 Colossus、ENIAC）已被用于密码破译、弹道计算等军事任务，展示出明显的军事/战争潜力，题干成立，故选 A（对）。
+31. 协议的定义
+计算机网络中，协议可以被认为是“网络数据的交换规则”。　A. 对　B. 错
+正确答案：对
+【答案与解析】
+说明：以下用 A. 对 / B. 错 表示两种判断立场，便于逐项说明正确项与错误项的理由。
+A. 对：正确（卷面答案）。可对照 T4 的三要素定义：format、order、actions。
+B. 错：错误。若判「错」，是把「协议」与「服务」「接口」混淆：服务是层向上提供的能力，协议是实现该能力时对等实体遵守的规则。
+综合解析：协议规定对等实体之间交换报文的格式、顺序以及在发送/接收报文或其他事件时应采取的动作，本质就是「网络数据交换的规则」，题干是该定义的通俗表述，故选 A（对）。
+
+
+======================================================================
+文件：Link and Switch 题库（含答案）.docx
+======================================================================
+
+Link and Switch
+计算机网络题库 · 单选题（含答案）
+题量：20 题    满分：100 分    最终成绩：100 分
+
+说明：本题库共 20 道单选题，每题 5 分。每题后标注参考答案，文末附答案速查表。
+1. Which of the following does not included in UDP header.
+A. Source port number
+B. Destination port number
+C. Checksum
+D. Sequence number
+答案：D. Sequence number
+【答案与解析】
+答案：D. 序号
+A. 源端口号：错误（是 UDP 首部字段）。UDP 首部固定 4 个字段共 8 字节，源端口用于回复与解复用，故不符合「不包含」。
+B. 目的端口号：错误（是 UDP 首部字段）。它把数据报交给目的进程，同样是首部必备字段。
+C. 校验和：错误（是 UDP 首部字段）。UDP 定义了 16 位校验和用于检错，IPv4 下可选但字段存在。
+D. 序号：正确。UDP 无连接、不保证按序与可靠，不需要给字节编号；序号是 TCP 首部字段，故 UDP 首部不含它。
+综合解析：判据是 UDP 首部结构 = 源端口 + 目的端口 + 长度 + 校验和。A、B、C 都在其中，只有 D 的序号属于 TCP 的可靠传输机制，故选 D。考点：UDP 报文段格式。
+2. ____ maintains connection-state in the end systems. This connection state includes receive and send buffers, congestion-control parameters, and sequence and acknowledgment number parameters.
+A. UDP
+B. TCP
+C. HTTP
+D. DNS
+答案：B. TCP
+【答案与解析】
+答案：B. 传输控制协议
+A. UDP：错误。UDP 是无连接的，端系统不为它维护发送/接收缓冲、拥塞参数、序号与确认号等连接状态。
+B. TCP：正确。题干列举的这些状态正是 TCP 连接的两端在端系统里维护的；网络中路由器并不保存连接状态，这是 TCP 的典型特征。
+C. HTTP：错误。HTTP 是应用层协议，运行在 TCP 之上，本身不维护这些传输层状态。
+D. DNS：错误。DNS 是应用层名字服务，通常基于 UDP，无连接状态。
+综合解析：题干强调「在端系统维护连接状态」且列出缓冲、拥塞控制、序号/确认号，这是 TCP 面向连接的定义；UDP、HTTP、DNS 都不满足层次或连接特征。考点：TCP 连接状态与端到端原则。
+3. The port numbers ranging from ____ to ____ are called well-known port number and are restricted.
+A. 0, 1023
+B. 0, 65535
+C. 0, 127
+D. 0, 255
+答案：A. 0, 1023
+【答案与解析】
+答案：A. 0, 1023
+A. 0, 1023：正确。熟知端口（well-known ports）范围 0~1023，由 IANA 统一分配并受保留限制，普通进程不能随意占用。
+B. 0, 65535：错误。这是 16 位端口号的全部取值空间，其中还包含注册端口 1024~49151 与动态端口，范围过大。
+C. 0, 127：错误。截取了 7 位范围，没有协议依据，属数值偏差。
+D. 0, 255：错误。截取了一个字节的范围，与 0~1023 不符，属数值偏差。
+综合解析：端口号为 16 位，IANA 把 0~1023 划给熟知服务（HTTP 80、DNS 53、SMTP 25 等）并限制使用，故选 A；B 是整个地址空间，C、D 是把二进制位数记错。考点：端口号划分（运输层，原解析标注为第 1 章不准确）。
+4. PPP's link-control protocols (LCP) accomplish ( ).
+A. taking down the PPP link
+B. initializing the PPP link
+C. maintaining the PPP link
+D. all of the above
+答案：D. all of the above
+【答案与解析】
+答案：D. 上述所有的
+A. 断开 PPP 链路：错误（说法本身正确但不完整）。LCP 确实负责链路终止，但只选它漏掉了初始化与维护。
+B. 初始化 PPP 链路：错误（说法本身正确但不完整）。链路建立与参数协商也是 LCP 的职责。
+C. 维护 PPP 链路：错误（说法本身正确但不完整）。LCP 还负责链路质量检测与保活。
+D. 上述所有的：正确。初始化、维护、终止三项都属于 PPP 的 LCP 功能，故应选「以上全部」。
+综合解析：PPP 的 LCP 负责链路从建立、配置协商、运行维护到最终拆除的全生命周期，A、B、C 各自只覆盖了其中一段，完整答案是 D。原解析把 A、B、C 判为错误，与「all of the above」的答案自相矛盾，已更正。考点：PPP 与 LCP。
+5. There are two states in TCP congestion control, which are ____.
+A. slow start and congestion abandon
+B. safe start and congestion avoidance
+C. slow start and congestion avoidance
+D. safe start and congestion abandon
+答案：C. slow start and congestion avoidance
+【答案与解析】
+答案：C. slow start and congestion avoidance
+A. slow start and congestion abandon：错误。TCP 中不存在 congestion abandon 这一状态，属术语臆造。
+B. safe start and congestion avoidance：错误。标准术语是 slow start（慢启动），不是 safe start，属概念错误。
+C. slow start and congestion avoidance：正确。按课程口径，TCP 拥塞控制的两个基本状态是慢启动与拥塞避免（快速恢复为第三种补充状态）。
+D. safe start and congestion abandon：错误。两个术语都不存在，属概念错误。
+综合解析：判据是 TCP 拥塞控制的状态名：cwnd 从 1 MSS 指数增长的 slow start，以及达到阈值后线性增长的 congestion avoidance，故选 C；A、B、D 分别把 slow 换成 safe、把 avoidance 换成臆造的 abandon。考点：TCP 拥塞控制状态机。
+6. TCP provides flow control by having the sender maintain a variable called the ____.
+A. buffer
+B. Receive window
+C. Congestion window
+D. Sliding window
+答案：B. Receive window
+【答案与解析】
+答案：B. 接收窗口
+A. 缓冲：错误。缓冲区是存放数据的存储资源，不是发送方维护的、用于限制发送量的那个变量。
+B. 接收窗口：正确。接收方在 ACK 中通告 rwnd（剩余接收缓冲），发送方据此保证未确认数据不超过 rwnd，实现流量控制（防止淹没接收方）。
+C. 拥塞窗口：错误。cwnd 由发送方根据网络拥塞估计，用于拥塞控制，约束的是网络而非接收方，属概念混淆。
+D. 滑动窗口：错误（原解析误译为「推拉窗」）。这是机制的统称，题干要的是发送方维护的具体变量名 rwnd。
+综合解析：题干关键词是「sender maintain a variable」+「flow control」。流量控制靠接收窗口 rwnd，发送窗口取 min(rwnd, cwnd)；cwnd 属拥塞控制，缓冲是实体，滑动窗口是机制名。考点：TCP 流量控制与拥塞控制的区别。
+7. Which of the following is correct? ( )
+A. A portable computer with an Ethernet card always has the same MAC address, no matter where the computer goes.
+B. All of the above
+C. No two adapters have the same MAC address.
+D. MAC broadcast address is FF-FF-FF-FF-FF-FF.
+答案：B. All of the above
+【答案与解析】
+答案：B. 上述所有的
+A. 便携机的以太网卡 MAC 始终不变：错误（该陈述为真，是支持 B 的一项）。MAC 固化在网卡中，主机移到别的网络也不改变。
+B. All of the above：正确。A、C、D 三条陈述都成立，因此「以上全部」是唯一完整答案。
+C. 没有两块适配器有相同 MAC：错误（该陈述为真）。IEEE 通过分配 OUI 前缀保证 48 位 MAC 全球唯一。
+D. MAC 广播地址是 FF-FF-FF-FF-FF-FF：错误（该陈述为真）。全 1 的 48 位地址即链路层广播地址。
+综合解析：逐条核对三条陈述：MAC 随网卡不随位置变（A 真）、由 OUI 保证全球唯一（C 真）、全 1 为广播地址（D 真），故 B「以上全部」正确。原解析把 A、C、D 判成错误与答案矛盾，已更正。考点：MAC 地址特性。
+8. A File size of 500,000 bytes, MSS equals 1000 bytes. When we want to transmit this file with TCP, the sequence number of the first segment is 0, and the sequence number of the second segment is ____.
+A. 1000
+B. 500000
+C. 999
+D. 1001
+答案：A. 1000
+【答案与解析】
+答案：A. 1000
+A. 1000：正确。TCP 序号以字节为单位，第一段序号 0、携带 MSS=1000 字节，覆盖字节 0~999，故第二段的序号 = 0+1000 = 1000。
+B. 500000：错误。把整个文件长度当第二段序号，忽略了序号是按字节流位置逐段递增 MSS，属计算偏差。
+C. 999：错误。999 是第一段的最后一个字节编号，下一段应从它的下一个字节开始，少加了 1。
+D. 1001：错误。多加 1，把「下一个字节」误算成 1001，属边界计算错误。
+综合解析：题干给出首段序号 0、MSS=1000，因此第二段序号 = 首段序号 + 首段数据字节数 = 0+1000。文件总长 500000 字节只决定需要多少段，不决定第二段序号；C、D 是把末字节编号与下一段起始编号混淆。考点：TCP 序号按字节计数。
+9. The MSS is the maximum amount of ____ layer data in the segment, not the maximum size of the TCP segment including headers.
+A. Link
+B. Application
+C. Transport
+D. Networking
+答案：B. Application
+【答案与解析】
+答案：B. 应用
+A. Link：错误。MSS 不计链路层帧头尾，也不是链路层的概念。
+B. Application：正确。MSS 指一个 TCP 报文段最多能承载的应用层数据字节数，明确不包含 TCP/IP 首部。
+C. Transport：错误。若理解为「含 TCP 首部的段长」，就把 MSS 与报文段总长混淆了，题干特意强调 not including headers。
+D. Networking：错误。网络层对应的是 MTU，不是 MSS，层次错位。
+综合解析：题干强调「不含首部」，故问的是报文段里应用数据的上限，即 MSS，选 B；MTU 是链路层帧上限，MSS ≈ MTU − IP 首部 − TCP 首部。考点：MSS 与 MTU 的区别。
+10. The maximum amount of data that can be grabbed and placed in a segment is limited by the ____.
+A. Maximum segment size (MSS)
+B. MTU
+C. Check sum
+D. Sequence number
+答案：A. Maximum segment size (MSS)
+【答案与解析】
+答案：A. 最大段大小 (MSS)
+A. Maximum segment size (MSS)：正确。MSS 直接限制一次可从应用数据里取多少字节放入一个报文段。
+B. MTU：错误。MTU 限制的是链路层帧总长，MSS 由它减去各层首部推出，是间接约束而非题干所指的直接限制量。
+C. 校验和：错误。只用于检错，与一次可抓取的数据量无关。
+D. 序号：错误。序号标识字节在流中的位置，不构成长度上限。
+综合解析：判据是「一次放入 segment 的数据上限」。这正是 MSS 的定义；MTU 作用在链路层帧、校验和与序号都不描述长度上限。考点：MSS 的作用。
+11. How does TCP sender perceive congestion?
+A. Either [A] and [B]
+B. [A]: Through a timeout event
+C. Both [A] and [B]
+D. [B]: Through a receiving duplicate ACK-s event
+答案：A. Either [A] and [B]
+【答案与解析】
+答案：A. [A] 和 [B] 之一
+A. [A] 和 [B] 之一：正确。TCP 把超时事件或收到 3 个重复 ACK 中的任一个都视为丢包（拥塞）信号，任一发生即触发拥塞响应。
+B. 仅通过超时事件：错误。只列出一条途径，漏掉了重复 ACK，答案不完整。
+C. [A] 和 [B] 两者同时：错误。二者是「或」关系，不需要同时发生，把条件写成「与」属判断偏差。
+D. 仅通过重复 ACK：错误。只列出一条途径，漏掉了超时事件，答案不完整。
+综合解析：题干问发送方「如何感知拥塞」，判据是丢包检测机制：重传超时或 3 个重复 ACK，二者任一即可，故选 A（either）。B、D 各漏一半，C 把「或」错写成「与」。考点：TCP 拥塞感知与快速重传。
+12. The port number used by DNS is ____.
+A. 25
+B. 53
+C. 110
+D. 80
+答案：B. 53
+【答案与解析】
+答案：B. 53
+A. 25：错误。25 是 SMTP（邮件发送）的熟知端口。
+B. 53：正确。DNS 在 UDP/TCP 的 53 端口提供服务，区域传送用 TCP 53、普通查询用 UDP 53。
+C. 110：错误。110 是 POP3（邮件收取）端口。
+D. 80：错误。80 是 HTTP 端口。
+综合解析：熟知端口与协议一一对应，DNS 对应 53；25/110/80 分别属于 SMTP/POP3/HTTP，均不符。考点：应用层熟知端口号。
+13. The host that initiates the session in the Internet is labeled as ____.
+A. router
+B. server
+C. user agent
+D. client
+答案：D. client
+【答案与解析】
+答案：D. 客户
+A. router：错误。路由器是网络核心中的转发设备，不是一次会话中发起通信的主机角色。
+B. server：错误。服务器被动监听并等待请求，是会话的被叫方，与「发起」相反。
+C. user agent：错误。用户代理（如浏览器）是应用层软件实体，不是主机在 C/S 模型中的角色名，层次不符。
+D. client：正确。主动发起会话、向服务器请求服务的主机称为客户机。
+综合解析：判据是「谁发起会话」。C/S 模型中发起方是 client，等待方是 server；A 是中间设备，C 是应用进程/软件，均不是题干要的主机角色。考点：客户—服务器模型。
+14. In the following descriptions about MAC address, which one is not correct? ( )
+A. The MAC address is the address of one node's adapter.
+B. MAC address has a hierarchical structure.
+C. The MAC address doesn't change no matter where the adapter goes.
+D. No two adapters have the same MAC address.
+答案：B. MAC address has a hierarchical structure.
+【答案与解析】
+答案：B. MAC地址具有层次结构。
+A. MAC 是节点适配器的地址：错误（该陈述为真）。MAC 标识的是网卡（适配器）而非主机本身。
+B. MAC 地址具有层次结构：正确（这是本题要选的错误描述）。MAC 是扁平的 48 位地址（OUI + 序号仅用于分配管理），没有网络号/主机号那样的层次；有层次结构的是 IP 地址。
+C. 适配器移到别处 MAC 不变：错误（该陈述为真）。地址固化在网卡硬件中，与所处网络无关。
+D. 没有两块适配器有相同 MAC：错误（该陈述为真）。IEEE 统一分配 OUI 保证全球唯一。
+综合解析：题干要找「不正确」的一项。IP 地址按网络前缀分层选路，MAC 只是扁平的物理地址，故 B 的说法错误、是应选答案；A、C、D 都是 MAC 的正确性质。考点：MAC 地址与 IP 地址的结构差异。
+15. The MSS is typically set by first determining the length of the largest link-layer frame that can be sent by the local sending host (the so-called ____), and then will fit into a single link-layer frame.
+A. Check sum
+B. MTU
+C. Maximum segment size (MSS)
+D. Sequence number
+答案：B. MTU
+【答案与解析】
+答案：B. 最大传输单元
+A. 校验和：错误。只用于检错，与段长无关。
+B. MTU：正确。先确定本地能发送的最大链路层帧长度 MTU，再减去 IP 与 TCP 首部得到 MSS，使报文段能装进一个帧。
+C. Maximum segment size (MSS)：错误。用被定义的量解释自身，属循环定义，没有回答「先确定什么」。
+D. 序号：错误。序号标识字节位置，不决定段长上限。
+综合解析：题干问的是 MSS 的设定依据：先取 MTU，再扣除首部开销，故选 B；C 是待求量本身，A、D 与长度无关。考点：MSS 与 MTU 的关系。
+16. In the following four descriptions about the relationship between the transport layer and the network layer, which one is not correct?
+A. A computer network may make available multiple transport protocols
+B. The transport-layer protocol provides logical communication between hosts
+C. The services that a transport-layer protocol can provide are often constrained by the service model of the network-layer protocol
+D. The transport-layer protocol provides logical communication between processes
+答案：B. The transport-layer protocol provides logical communication between hosts
+【答案与解析】
+答案：B. 传输层协议提供主机之间的逻辑通信
+A. 计算机网络可提供多种传输协议：错误（该陈述为真）。因特网同时提供 TCP 与 UDP。
+B. 运输层协议提供主机之间的逻辑通信：正确（这是本题要选的错误描述）。主机到主机的逻辑通信由网络层提供；运输层把这层服务扩展到应用进程之间，即进程到进程的逻辑通信。
+C. 运输层能提供的服务受网络层服务模型限制：错误（该陈述为真）。若 IP 不保证时延/带宽，运输层也无法凭空保证。
+D. 运输层协议提供进程之间的逻辑通信：错误（该陈述为真）。这正是运输层的标准定义。
+综合解析：题干要找「不正确」的描述。网络层负责主机间逻辑通信，运输层负责进程间逻辑通信并在其上叠加服务；B 把两者的边界弄反，故应选 B。A、C、D 均为正确陈述。考点：运输层与网络层的服务边界。
+17. MAC address is in ( ) of the computer.
+A. cache
+B. hard disk
+C. RAM
+D. NIC
+答案：D. NIC
+【答案与解析】
+答案：D. 网卡
+A. cache：错误。高速缓存暂存数据副本，不是 MAC 地址的物理存放处。
+B. hard disk：错误。硬盘存放持久数据，不决定链路层地址。
+C. RAM：错误。内存中至多是运行时副本，地址仍固化在网卡里。
+D. NIC：正确。MAC 地址在网卡出厂时写入其 ROM/寄存器，随网卡而非随主机。
+综合解析：判据是「MAC 是适配器的硬件地址」。它属于 NIC，故选 D；A、B、C 都是主机其他存储部件，与链路层地址无关。考点：MAC 地址与网卡。
+18. Because there are both network-layer addresses (for example, Internet IP addresses) and link-layer addresses (that is, LAN addresses), there is a need to translate between them. For the Internet, this is the job of ( ).
+A. RIP
+B. IP
+C. OSPF
+D. ARP
+答案：D. ARP
+【答案与解析】
+答案：D. ARP
+A. RIP：错误（原解析误译为「安息吧」）。RIP 是距离矢量路由协议，只决定下一跳路由器，不解析 MAC。
+B. IP：错误（原解析误译为「知识产权」）。IP 协议只用 IP 地址选路，不负责把它映射为链路层地址。
+C. OSPF：错误。OSPF 是链路状态路由协议，计算路由表而非地址映射。
+D. ARP：正确。ARP 在局域网内广播询问目标 IP 对应的 MAC，完成网络层地址到链路层地址的翻译。
+综合解析：题干要求「在网络层地址与链路层地址之间做转换」，这正是 ARP 的职责，故选 D；A、C 是路由协议，B 是被映射的协议本身。考点：ARP 的作用。
+19. To implement the multicast services the Internet employs the ____ protocol.
+A. TCP
+B. UDP
+C. IGMP
+D. FTP
+答案：C. IGMP
+【答案与解析】
+答案：C. 组播组管理协议
+A. TCP：错误。TCP 是面向连接的单播可靠传输协议，不管理组播成员关系。
+B. UDP：错误。UDP 常作为组播数据的承载协议，但组成员管理不由它完成，属层次职责混淆。
+C. IGMP：正确。IGMP 让主机向本地组播路由器报告加入/离开某个组播组，是因特网实现组播服务的关键协议。
+D. FTP：错误。FTP 是文件传输应用协议，与组播无关。
+综合解析：判据是「实现组播服务所需的协议」。组播需要维护组成员关系，承担这一任务的是 IGMP（配合组播路由协议），故选 C；TCP 不支持一对多，UDP 只是承载，FTP 是应用层文件传输。考点：IGMP 与组播（属网络层，原解析标注为传输层不准确）。
+20. The receive side of transport layer reassembles segments into messages, passes to ____ layer.
+A. Application
+B. Networking
+C. Physical
+D. MAC
+答案：A. Application
+【答案与解析】
+答案：A. 应用
+A. Application：正确。接收方运输层把报文段按序号还原成应用消息，去掉首部后向上交付给应用层。
+B. Networking：错误。网络层在运输层之下，数据不会在接收端再往下交，方向反了。
+C. Physical：错误（原解析误译为「身体的」）。物理层是最底层，负责比特传输，层次错位。
+D. MAC：错误（原解析误译为「苹果」）。MAC 是链路层子层，同样在运输层之下。
+综合解析：接收方向的数据流是逐层向上：链路层帧 → 网络层数据报 → 运输层报文段 → 应用层消息。运输层重组后交给上一层即应用层，故选 A；B、C、D 都是下层，方向错误。考点：分层封装与解复用（原解析标注为数据链路层不准确）。
+答案速查表
+[表格]
+  | 题号 | 答案 | 题号 | 答案 | 题号 | 答案 | 题号 | 答案
+  | 1 | D | 2 | B | 3 | A | 4 | D
+  | 5 | C | 6 | B | 7 | B | 8 | A
+  | 9 | B | 10 | A | 11 | A | 12 | B
+  | 13 | D | 14 | B | 15 | B | 16 | B
+  | 17 | D | 18 | D | 19 | C | 20 | A
+合计：20 题，每题 5 分，满分 100 分。
+
+
+======================================================================
+文件：NETFUN Revision V2（含答案）.docx
+======================================================================
+
+NETFUN Revision V2
+计算机网络期末复习题 · 试题与参考答案
+共 11 题    满分 100 分
+[表格]
+  | 题型 | 题号 | 题量 | 分值
+  | 分录题 | 1–3 | 3 | 27.2
+  | 连线题 | 4 | 1 | 9.1
+  | 单选题 | 5 | 1 | 9.1
+  | 多选题 | 6–7 | 2 | 18.2
+  | 填空题 | 8–9 | 2 | 18.2
+  | 判断题 | 10–11 | 2 | 18.2
+说明：原题中的答案均已核对；解析补充了关键判断依据。
+  一、分录题（3 题，共 27.2 分）
+1. Consider the figure below. The IP and MAC addresses are shown for nodes A, B, C, and D, as well as for the router's interfaces. And consider an IP datagram being sent from node D to node B.
+【答案与解析】
+答案：1. F1-57-95-F3-FF-1D；2. 128.119.219.129；3. E6-EB-38-EA-E6-8C；4. 58-46-E0-B6-C2-34
+整体解题思路：IP 数据报从 D 到 B 端到端传输时，源/目的 IP 始终不变，但每跨一个网段，帧的源/目的 MAC 都要改写为该网段两端接口的 MAC。点 5 位于 D 所在网段，源 MAC 是 D 的网卡 F1-57-95-F3-FF-1D，源 IP 是 D 的 128.119.219.129；点 3 位于路由器通往 B 的网段，源 MAC 改为路由器该侧接口 E6-EB-38-EA-E6-8C，目的 MAC 改为 B 的网卡 58-46-E0-B6-C2-34。易错：把源 IP 也换成路由器接口地址（混淆 IP 端到端与 MAC 逐跳）。
+第 1 问答案：F1-57-95-F3-FF-1D
+第 2 问答案：128.119.219.129
+第 3 问答案：E6-EB-38-EA-E6-8C
+第 4 问答案：58-46-E0-B6-C2-34
+
+1. What is the source MAC address at point 5?
+2. What is the source IP address at point 5?
+3. What is the source MAC address at point 3?
+4. What is the destination MAC address at point 3?
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | F1-57-95-F3-FF-1D | 第 2 空 | 128.119.219.129
+  | 第 3 空 | E6-EB-38-EA-E6-8C | 第 4 空 | 58-46-E0-B6-C2-34
+
+答案：1—F1-57-95-F3-FF-1D；2—128.119.219.129；3—E6-EB-38-EA-E6-8C；4—58-46-E0-B6-C2-34
+解析：D 发给 B 的 IP 数据报在端到端过程中源/目的 IP 不变，但每经过一个网段，源/目的 MAC 会改写为该网段接口的 MAC。点 5 在 D 的本地网段上，源 MAC 为 D 的网卡 F1-57-95-F3-FF-1D，源 IP 为 D 的 128.119.219.129。点 3 在路由器通往 B 所在网段的链路上，路由器把源 MAC 改为其上方接口 E6-EB-38-EA-E6-8C，目的 MAC 改为 B 的网卡 58-46-E0-B6-C2-34。
+2. 已知子网中某个主机的 IP 地址为：137.191.25.7，子网掩码为：255.255.240.0。试回答在该网络中（请注意大小写、中英文标点信息）：网络地址类别为（  ）类；网络地址为（  ）；该主机的主机号为（  ）；子网内第一个可用 IP 地址为（  ）；最后一个可用 IP 地址为（  ）。
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | B | 第 2 空 | 137.191.16.0
+  | 第 3 空 | 0.0.9.7 | 第 4 空 | 137.191.16.1
+  | 第 5 空 | 137.191.31.254 | — | —
+
+答案：1—B；2—137.191.16.0；3—0.0.9.7；4—137.191.16.1；5—137.191.31.254
+解析：137 属于 128～191，故为 B 类地址。掩码 255.255.240.0 即 /20，第三字节的块大小为 16；25 & 240 = 16，所以网络地址为 137.191.16.0。主机号 = 137.191.25.7 − 137.191.16.0 = 0.0.9.7。该子网范围为 137.191.16.0～137.191.31.255，去掉网络地址和广播地址后，首个可用地址为 137.191.16.1，最后一个可用地址为 137.191.31.254。
+3. Host A and Server B are communicating over a TCP connection for an HTTP service (e.g. B is the server for www.neuq.edu.cn), and Server B has already received from A all bytes up through byte 126. Suppose Host A then sends two segments to Host B back-to-back. The first and second segments contain 80 and 40 bytes of data, respectively. In the first segment, the sequence number is 127, the source port number is 302. Host B sends an acknowledgment whenever it receives a segment from Host A. Then, in the SECOND segment sent from Host A to B:
+【答案与解析】
+答案：1. 207；2. 302；3. 80；4. 207
+整体解题思路：B 已按序收到直到第 126 字节，故下一个期望字节是 127，第一个报文段序号 127、携带 80 字节，覆盖 127~206。第二个报文段的序号 = 127+80 = 207；同一 TCP 连接的端口不变，源端口仍为 302，服务器提供 HTTP 服务故目的端口 80；第一个段按序到达后，B 的确认号是期望的下一个字节 207。易错：把序号写成 206（末字节编号）、把确认号写成 126（已收到字节）、或把目的端口写成 302。
+第 1 问答案：207
+第 2 问答案：302
+第 3 问答案：80
+第 4 问答案：207
+1. what is the sequence number?
+2. what is the source port number?
+3. what is the destination port number?
+4. And, in the acknowledgment from B of the FIRST arriving segment, the acknowledgment number is (    )
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | 207 | 第 2 空 | 302
+  | 第 3 空 | 80 | 第 4 空 | 207
+
+答案：1—207；2—302；3—80；4—207
+解析：第一个报文段序号 127，携带 80 字节，覆盖 127～206，因此第二个报文段的序号为 207。TCP 连接的两端端口号在整个连接期间不变：源端口仍是 302；服务器提供 HTTP 服务，目的端口为 80。确认号是“期望收到的下一个字节序号”，第一个报文段按序到达后，B 的确认号为 207。
+  二、连线题（1 题，共 9.1 分）
+4. Match the names of the principal router components (A, B, C, D below) with their function and whether they are in the network-layer data plane or control plane.
+
+[表格]
+  | 图中标注 | 选项 | 对应组件及所在平面
+  | C | C | output ports, operating primarily in the data plane
+  | D | D | the routing processor, operating primarily in the control plane
+  | A | H | input ports, operating primarily in the data plane
+  | B | G | the switching fabric, operating primarily in the data plane
+
+答案：1—C；2—D；3—H；4—G
+解析：图中 A 为输入端口，B 为交换结构，C 为输出端口，D 为路由处理器。输入端口、交换结构、输出端口负责逐包转发，属于数据平面；路由处理器运行路由协议、维护转发表，属于控制平面。
+  三、单选题（1 题，共 9.1 分）
+5. Which one is a Bridge in computer networks?
+[表格]
+  |  |  |  | 
+  | A | B | C | D
+
+答案：D
+解析：D 的图标是网桥（连接两个网段的桥状设备）。A 是网络云，B 是路由器，C 是交换机。
+  四、多选题（2 题，共 18.2 分）
+6. According to the class, which institutes contribute to the foundation of the Internet?
+A. IEEE
+B. Sun microsystems
+C. Intel
+D. DARPA
+答案：A、B、C、D（IEEE；Sun microsystems；Intel；DARPA）
+【答案与解析】
+答案：A、B、C、D（IEEE；Sun microsystems；Intel；DARPA）
+A. IEEE：正确。IEEE 制定了 802 系列局域网等大量网络标准，按课程口径属于互联网奠基贡献者。
+B. Sun microsystems：正确。Sun 在 UNIX 工作站、网络计算与 Java 等方面的推动被课程列为奠基贡献之一。
+C. Intel：正确。Intel 的处理器与网络芯片为网络设备的普及提供了硬件基础，按课程口径入选。
+D. DARPA：正确。DARPA 资助 ARPANET 及 TCP/IP 研究，是互联网最直接的源头。
+综合解析：卷面答案为四项全选，判据是课程列举的互联网奠基机构：DARPA 出资金与原型网络、IEEE 出标准、Sun 与 Intel 分别在系统软件和硬件上推动，故 A、B、C、D 均入选。原解析只判 A 正确、把其余三项判错，与卷面答案矛盾，此处已更正。考点：互联网发展史。
+解析：按课程口径，四者都对互联网的奠基有贡献：DARPA 资助了 ARPANET；IEEE 制定了大量网络标准；Sun、Intel 在硬件、软件和网络技术方面有重要推动。
+7. In terms of the range, computer network can be classified into:
+A. LAN
+B. PAN
+C. WAN
+D. MAN
+答案：A、B、C、D（LAN；PAN；WAN；MAN）
+【答案与解析】
+答案：A、B、C、D（LAN；PAN；WAN；MAN）
+A. LAN（局域网）：正确。覆盖一栋楼或园区，是按覆盖范围分类的基本类别。
+B. PAN（个人区域网，原解析误译为「平底锅」）：正确。覆盖个人周边约十米，如蓝牙，属按范围分类。
+C. WAN（广域网）：正确。跨城市、跨国家的更大范围，是标准分类之一。
+D. MAN（城域网，原解析误译为「男人」）：正确。覆盖一座城市，位于 LAN 与 WAN 之间。
+综合解析：按覆盖范围由小到大为 PAN → LAN → MAN → WAN，四项都是合法类别，卷面答案全选。原解析把 B、C、D 判错，属错译加把多选题当单选的双重错误，此处已更正。考点：计算机网络按范围分类。
+解析：按覆盖范围由小到大可分为 PAN（个人区域网）、LAN（局域网）、MAN（城域网）、WAN（广域网）。
+  五、填空题（2 题，共 18.2 分）
+8. The two main missions of the network layer are (    ) and forwarding. （提示：英文术语）
+答案：routing
+解析：网络层的两大任务是路由（routing，确定分组从源到目的的路径）和转发（forwarding，把分组从输入端口送到合适的输出端口）。
+9. The first (    ) bytes in the MAC address identify the manufacturer. （提示：阿拉伯数字）
+答案：3
+解析：MAC 地址共 6 字节，前 3 字节（24 位）为 OUI，由 IEEE 分配给网卡厂商，用于标识制造商。
+  六、判断题（2 题，共 18.2 分）
+10. ISO/OSI is concise and efficient, and it is a de facto standard.
+A. 对
+B. 错
+答案：错（B）
+A. 对：错误。OSI 七层模型层次完整但实现复杂、效率不高，且只是 de jure（法定）参考模型，从未成为事实标准；被广泛部署的事实标准是 TCP/IP，与题干说法相反。B. 错：正确，按卷面答案取 B。
+11. In a peer-to-peer system there are no fixed clients and servers.
+A. 对
+B. 错
+答案：对（A）
+A. 对：正确。P2P 中每个对等方既可请求服务也可提供服务，角色随一次交互动态变化，不存在固定的客户机/服务器划分。B. 错：错误，若认为必须有固定服务器，就把 C/S 模型的假设套到了 P2P 上，属概念混淆。
+— 试卷结束 —
+
+
+======================================================================
+文件：NETFUN Revision.docx
+======================================================================
+
+NETFUN Revision
+计算机网络复习题库（含答案与解析）
+共 20 题　·　总分 100 分　·　六个题型板块　·　每题附答案解析
+使用说明：原始题面为英文，题目、术语和答案均保持原意。建议先独立作答，再对照每题下方的正确答案与中文解析，重点核对关键计算、字段对应和判断依据。
+表 1　题型与分值分布
+[表格]
+  | 题型 | 题量 | 分值
+  | 一、分录题 | 3 | 15
+  | 二、填空题 | 3 | 15
+  | 三、判断题 | 5 | 25
+  | 四、单选题 | 5 | 25
+  | 五、连线题 | 1 | 5
+  | 六、多选题 | 3 | 15
+  | 合计 | 20 | 100
+
+一、分录题（共 3 题，15 分）
+1.　分录题
+Given the datagram below, please fill each blank corresponding to the related numbers of the image.
+
+图 1-1　数据报字段与分片
+
+图 1-2　MTU 取值
+[表格]
+  | 答案与解析 | （1）1500　　（2）1　　（3）185　　（4）1040　　（5）1500 / 答案解析：IP 首部 20 字节、MTU=1500 字节 ⇒ 每片最多携带 1500−20=1480 字节数据；原报文总长 4000 字节，数据部分 4000−20=3980 字节，故切成 1480+1480+1020 三片。片偏移以 8 字节为单位：0、1480/8=185、2960/8=370；最后一片总长 1020+20=1040 字节；三片沿用同一标识，MF 依次为 1、1、0。常见错误：忘记减 20 字节首部、把偏移写成字节数 1480、或把最后一片 MF 写成 1。
+
+2.　分录题
+Suppose a router has the following forwarding table.
+
+图 2-1　路由器转发表
+For the following destination addresses in the left column, identify the forwarding interface in the right column.
+
+图 2-2　目的地址与转发接口
+（提示：仅填写阿拉伯数字　Note: Fill in the numbers only）
+[表格]
+  | 答案与解析 | （1）1　　（2）4　　（3）0　　（4）2　　（5）4 / 答案解析：按最长前缀匹配查表（100.23.24.0/24→0，130.125.0.0/16→1，130.125.34.0/24→2，123.125.0.0/16→3，otherwise→4）：130.125.31.115 只命中 /16 → 1；123.115.125.2 与表中各前缀均不匹配 → 默认 4；100.23.24.29 命中 /24 → 0；130.125.34.125 同时命中 /16 与 /24，取更长的 /24 → 2；201.23.24.1 无匹配 → 默认 4。易错：只按第一条匹配项选路、或忽略默认路由。
+
+3.　分录题
+Suppose the client-to-server HTTP GET message is the following:
+[表格]
+  | GET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1 / Host: gaia.cs.umass.edu / Accept: text/plain, text/html, text/xml, image/jpeg, image/gif, audio/mp4, audio/mpeg, video/mp4, video/mpeg, / Accept-Language: en-us, en-gb;q=0.7, en;q=0.4, fr, de, fi, ar, cs / If-Modified-Since: Fri, 20 Oct 2023 18:17:56 -0700 / User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:12.0) Gecko/20100101 Firefox/12.0
+1. What is the name of the file that is being retrieved in this GET message?
+2. What version of HTTP is the client running?
+3. The client will accept html files（answer T or F）.
+4. The client's preferred version of language is Chinese（answer T or F）.
+[表格]
+  | 答案与解析 | （1）quotation8.htm　　（2）HTTP/1.1　　（3）T　　（4）F / 答案解析：GET 请求行 GET /kurose_ross_sandbox/interactive/quotation8.htm HTTP/1.1 中，路径最后一段即请求文件名 quotation8.htm，协议版本为 HTTP/1.1；Accept 首部列有 text/html，故第 3 问为 T；Accept-Language 只列出 en-us、en-gb、en、fr、de、fi、ar、cs，没有中文，故「首选中文」为 F。易错：把 Host 当成被请求文件名、把 q 值最大的 en-us 误当成中文。
+
+二、填空题（共 3 题，15 分）
+4.　填空题
+On the Internet, each object is addressable by a/an（　　　），e.g., https://www.neuq.edu.cn/someDept/pic.gif（提示：英文缩写）
+[表格]
+  | 答案与解析 | URL / 答案解析：URL（Uniform Resource Locator，统一资源定位符）用于在因特网上唯一标识并定位一个对象，题干 https://www.neuq.edu.cn/someDept/pic.gif 正是这种地址。易错：填 URI（范围更大，不强调定位）或填域名（只到主机，不含路径与对象名）。
+
+5.　填空题
+Possible structure of applications includes（　　　）-Server and Peer-to-Peer.（提示：英文单词，注意大小写）
+[表格]
+  | 答案与解析 | Client / 答案解析：应用体系结构的两种基本形态是 Client-Server（客户—服务器）与 Peer-to-Peer，题干给出「(　)-Server 与 P2P 并列」，缺的正是 Client。易错：填 Server（重复）、填 Browser（B/S 只是 C/S 的特例，不是与 P2P 并列的那一类）。
+
+6.　填空题
+Routing among different ASes is called（　　　）routing.（One Word Only）
+[表格]
+  | 答案与解析 | interdomain / 答案解析：同一自治系统（AS）内部的路由称 intradomain routing；不同 AS 之间的路由称 interdomain routing，典型协议是 BGP。题干限定 among different ASes，故填 interdomain。易错：填 intradomain（方向相反）、填 BGP（那是具体协议，题目要的是路由类型的术语）。
+
+三、判断题（共 5 题，25 分）
+7.　判断题
+
+图 7-1　IP 地址的子网部分与主机部分
+The IP address can be expressed in 200.23.16.0/24.
+A.	对
+B.	错
+[表格]
+  | 答案与解析 | 错 / 答案解析：200.23.16.0/24 前 24 位是网络前缀、后 8 位是主机号，其中 .0 这一地址主机位全 0，是网络地址（地址块本身），不能分配给某台主机；把它当作主机 IP 属概念错误，故判错。B 选项「错」正确，A 选项「对」错误。
+
+8.　判断题
+Buffering is required when datagrams arrive from fabric slower than the transmission rate.
+A.	对
+B.	错
+[表格]
+  | 答案与解析 | 错 / 答案解析：只有当分组从交换结构到达输出端口的速率高于输出链路的发送速率时，队列才会增长、需要缓存。题干把条件说成「慢于发送速率」，因果方向反了，故判错；B「错」正确，A「对」错误。易错：把「速率不匹配」与「谁快谁慢」混为一谈。 /  / 图 8-1　缓冲条件辨析
+
+9.　判断题
+IP address must be unique among all hosts in a subnet.
+A.	对
+B.	错
+[表格]
+  | 答案与解析 | 对 / 答案解析：同一子网内每个主机接口必须使用唯一 IP，重复配置会造成 ARP 解析冲突、分组投递错乱，故 A「对」正确，B「错」错误。注意唯一性是「同一子网内」的要求，不同子网中私有地址可以重复，这一点常被误用来否定该判断。
+
+10.　判断题
+Packet switching is commonly used in traditional telephone networks.
+A.	对
+B.	错
+[表格]
+  | 答案与解析 | 错 / 答案解析：传统电话网用电路交换——通话前建立独占的端到端电路，通话期间持续占用资源；分组交换按需共享链路、逐跳存储转发，是数据网络的做法。题干把分组交换安到传统电话网上，属概念错误，故 B「错」正确、A「对」错误。
+
+11.　判断题
+In the Internet, the large IP datagram shall be divided within net, and reassembled at every router it was sent to.
+A.	对
+B.	错
+[表格]
+  | 答案与解析 | 错 / 答案解析：IPv4 分片可在源主机或途中路由器产生，但重组只在最终目的主机进行；途中路由器只按目的地址转发各分片，既不等待也不重组。题干说「每个路由器都重组」，属概念错误，故 B「错」正确、A「对」错误。
+
+四、单选题（共 5 题，25 分）
+12.　单选题
+Considering the answers to the question: “Why layering in the Internet?”, which one is WRONG?
+A.	being able to joint more countries/regions in the implementation of the Internet
+B.	change of implementation of layer's service is transparent to the rest of the Internet
+C.	modularization eases maintenance
+D.	explicit structure allows identification, relationship of complex system's pieces
+[表格]
+  | 答案与解析 | A：being able to joint more countries/regions in the implementation of the Internet / 答案解析：分层把复杂系统拆成相对独立的模块：结构清晰便于定位关系、便于维护、某层实现变化对上层透明、利于标准化。卷面答案 A 所指「连接更多国家/地区」不是分层的技术目标，属与题意不符；B（实现变化透明）、C（模块化易维护）、D（显式结构）都是分层的真实收益，故 A 为要选的错误项。
+
+13.　单选题
+Given R: link bandwidth (bps), L: packet length (bits), a: average packet arrival rate, which one is RIGHT?
+A.	La/R ≈ 1: avg. queueing delay small
+B.	La/R ≈ 0: avg. queueing delay large
+C.	La/R = 1: more “work” arriving than can be serviced, average delay infinite
+D.	traffic intensity = La/R
+[表格]
+  | 答案与解析 | D：traffic intensity = La/R / 答案解析：流量强度定义为 La/R：L 为分组长度(bit)，a 为平均到达率(分组/秒)，R 为链路带宽(bit/s)。La/R≈0 时几乎无排队，接近 1 时排队时延急剧增大，大于 1 时队列无限增长。卷面答案 D（La/R）正确；C 把 La/R=1 说成「到达多于服务」不对（等于 1 是临界，>1 才是到达超过服务）；其余选项把 L、a、R 的组合关系写错，属公式/量纲错误。
+
+14.　单选题
+In the（　　　）scheduling algorithm, a packet is processed according to the queue manner.
+A.	Random
+B.	FCFS
+C.	FCLS
+D.	AIMD
+[表格]
+  | 答案与解析 | B：FCFS / 答案解析：FCFS（First Come First Served）按分组到达队列的先后次序发送，是最基本的排队调度规则，故 B 正确。随机选择不是确定的调度规则；AIMD 是 TCP 拥塞控制的窗口调整算法，不属于队列调度；FCLS 并非标准调度方式。三者都把别处的概念安到排队规则上，属概念错误。
+
+15.　单选题
+In the Internet, generally, an ISP shall get blocks of public IPv4 addresses from（　　　）.
+A.	ICANN
+B.	CERNET
+C.	IEEE
+D.	ISO
+[表格]
+  | 答案与解析 | A：ICANN / 答案解析：ICANN 负责协调全球域名与 IP 地址资源的顶层分配，ISP 通过其授权的区域互联网注册机构（RIR）取得公网 IPv4 地址块，故 A 正确。IEEE 主要制定局域网等电气标准、ISO 的 OSI 是参考模型、CERNET 是我国教育科研网络，都不承担公网地址块分配，属职责概念错误。
+
+16.　单选题
+Consider two hosts, A and B, connected by a single link with data rate R and propagation delay d_prop. Host A is to send a packet of size L to Host B. The packet transmission delay is d_trans. Suppose Host A begins to transmit the packet at time t=0. Given d_trans = L/R, at time t = d_trans, where is the last bit of the packet?
+A.	Unknown
+B.	in the link, hasn't reached host B
+C.	Just arriving host B
+D.	Just leaving host A
+[表格]
+  | 答案与解析 | D：Just leaving host A / 答案解析：发送时延 d_trans=L/R 是把整个分组的所有比特推上链路所需时间。到 t=L/R 时最后一个比特刚刚离开主机 A；它还要再经过传播时延 d_prop=m/s 才能到达 B，故此刻尚未到达 B，D 正确。A「刚到达 B」漏算传播时延、B/C 混淆了发送完成与传播到达，均属时延概念偏差。
+
+五、连线题（共 1 题，5 分）
+17.　连线题
+Match the names of the principal router components (A, B, C, D below) with their function and whether they are in the network-layer data plane or control plane.
+
+图 17-1　路由器主要组件
+第 1 组
+1.	what is D
+2.	what is B
+3.	what is C
+4.	what is A
+第 2 组
+A.	the routing processor, operating primarily in the data plane.
+B.	the routing processor, operating primarily in the control plane.
+C.	input ports, operating primarily in the control plane.
+D.	output ports, operating primarily in the control plane.
+E.	the switching fabric, operating primarily in the control plane.
+F.	output ports, operating primarily in the data plane.
+G.	input ports, operating primarily in the data plane.
+H.	the switching fabric, operating primarily in the data plane.
+[表格]
+  | 答案与解析 | 1—B　　2—H　　3—F　　4—G / 答案解析：图中 A 为输入端口、B 为交换结构、C 为输出端口、D 为路由处理器。前三者按转发表完成逐包转发，属数据平面；路由处理器运行路由协议、维护转发表，属控制平面。据此 1→B（交换结构，数据平面）、2→H、3→F、4→G。易错：把路由处理器也归入数据平面，或忽略「同一部件的功能描述与平面归属要同时匹配」。
+
+六、多选题（共 3 题，15 分）
+18.　多选题
+What should you consider when selecting data communication media for a network?
+A.	Data rate
+B.	Mobility
+C.	Distance
+D.	Cost
+[表格]
+  | 答案与解析 | A、B、C、D：Data rate；Mobility；Distance；Cost / 答案解析：选择传输介质要综合权衡四项：数据率决定单位时间可传量、移动性决定能否用无线、距离决定衰减与布线方式、成本决定可部署范围，故 A、B、C、D 全选。易错：只考虑带宽而漏掉移动性与成本，属判断维度不全。
+
+19.　多选题
+Which of these protocols are collision-free?
+A.	Token-passing
+B.	TDMA
+C.	FDMA
+D.	ALOHA
+[表格]
+  | 答案与解析 | A、B、C：Token-passing；TDMA；FDMA / 答案解析：Token-passing 用令牌控制发送权、TDMA 给各站分配独立时隙、FDMA 给各站分配独立频带，三者都从机制上避免多站同时发送，故 A、B、C 正确。D 的 ALOHA 属随机接入，站点想发就发，仍会碰撞，与「避免冲突」的判据相反，属概念错误，故不选。
+
+20.　多选题
+What are the principal components of the IPv4 protocol?
+A.	IPv4 datagram format
+B.	IPv4 addressing conventions
+C.	Packet handling conventions at routers
+D.	Routing algorithms and protocols like OSPF and BGP
+[表格]
+  | 答案与解析 | A、B、C：IPv4 datagram format；IPv4 addressing conventions；Packet handling conventions at routers / 答案解析：IPv4 协议本身由三部分约定构成：数据报格式（A）、地址编址约定（B）、路由器对分组的处理约定（C），故 A、B、C 正确。D 的路由算法/路由协议属于网络层的路由体系（如 RIP、OSPF），是「如何算路」而非 IPv4 协议格式的组成，属层次划分错误，故不选。
+
+
+
+======================================================================
+文件：QZ1测验整理.docx
+======================================================================
+
+QZ1 测验
+题量：10    满分：100
+作答时间：09-11 13:58 至 09-11 14:06
+智能分析得分：90 分
+
+填空题（共10题，100分）
+[表格]
+  | 题号 | 题目 | 我的答案 | 得分 | 正确答案 | 结果
+  | 1 | An ______ provides Internet access services to individual users and companies. | ISP | 10分 | ISP | 答对
+  | 2 | The protocol data unit at the Data Link layer is called a ______. | frame | 10分 | frame | 答对
+  | 3 | The ______ Layer provides services directly to network applications such as web browsers and email programs. | Application | 10分 | Application | 答对
+  | 4 | Different ISPs may connect their routers at an ______ to exchange data more efficiently. | NAP | 0分 | IXP | 答错
+  | 5 | At the Physical layer, data is transmitted as a ______ stream. | bit | 10分 | bit | 答对
+  | 6 | The ______ Layer is responsible for transmitting raw bits over a physical medium. | Physical | 10分 | Physical | 答对
+  | 7 | A company/institute that operates websites and provides online information to Internet users is called an ______. | ICP | 10分 | ICP | 答对
+  | 8 | TCP and UDP are protocols that operate at the ______ Layer. | Transport | 10分 | Transport | 答对
+  | 9 | IP is the main protocol of the ______ Layer. | Network | 10分 | Network;Internet | 答对
+  | 10 | A ______ is a network device that forwards packets between different IP networks. | router | 10分 | router | 答对
+【答案与解析】
+解题思路（第 1 题）：题干问「为个人用户和公司提供因特网接入服务的组织」，对应 ISP（Internet Service Provider）。判据是「提供接入服务」而非「提供内容」；易错填 ICP。
+解题思路（第 2 题）：数据链路层的 PDU 叫 frame（帧），它把网络层数据报加上首部与尾部封装后在相邻节点间传送。易错填 packet（网络层）或 bit（物理层），属层次错位。
+解题思路（第 3 题）：直接为 Web 浏览器、邮件程序等网络应用提供服务的是应用层（Application Layer）；它下面才是运输层提供的进程到进程通信。易错填 Transport。
+解题思路（第 4 题）：不同 ISP 把路由器接到同一个交换点互连以高效交换流量，课程术语为 IXP（Internet eXchange Point）。卷面我的答案 NAP 判错：NAP 是早期 NSFNET 体系里美国用的接入点说法，不是本题要求的现代通用术语，属概念/术语偏差。
+解题思路（第 5 题）：物理层传送的是比特流（bit stream），不识别帧、分组等结构，故填 bit。易错填 byte 或 frame。
+解题思路（第 6 题）：负责在物理介质上传输原始比特的是物理层（Physical Layer）。它与第 5 题互为印证：处理对象都是 bit。
+解题思路（第 7 题）：运营网站、向因特网用户提供在线信息的机构是 ICP（Internet Content Provider）。与第 1 题的 ISP 区分：ISP 卖「接入」，ICP 提供「内容」。
+解题思路（第 8 题）：TCP 与 UDP 都是运输层（Transport Layer）协议，分别提供可靠字节流与不可靠数据报服务。易错填 Network（IP 才是网络层主协议）。
+解题思路（第 9 题）：IP 是网络层（Network Layer，在 TCP/IP 体系中也称网际层/Internet Layer）的主协议，负责编址与端到端分组投递；卷面同时接受 Network 与 Internet 两种写法。
+解题思路（第 10 题）：在不同 IP 网络之间按目的地址转发分组的设备是 router（路由器）。易错填 switch——交换机按 MAC 地址在同一链路层网络内转发帧，不跨 IP 网络。
+
+注：第4题答错，我的答案为 NAP，正确答案为 IXP，该题得 0 分；其余 9 题均答对，各得 10 分。
+（内容由AI生成，仅供参考）
+
+======================================================================
+文件：QZ2测验整理.docx
+======================================================================
+
+QZ2
+题量：6    满分：100    作答时间：09-15 10:54 至 09-15 11:01    智能分析得分：83.3 分
+
+I. Fill-in-the-blank Questions
+
+F1. （     ）is a technique where several users use the medium simultaneously without interference or with minimum interference. （OWO）
+My Answer: Multiplexing（16.6分）
+Answer: Multiplexing
+【答案与解析】
+解题思路：题干定义「让多个用户同时使用同一介质而互不干扰或干扰最小」的技术，即多路复用（Multiplexing）：把共享介质按频率（FDM）、时间（TDM）、码字（CDM）或波长（WDM）划分成互不重叠的子信道。提示 OWO 要求一个英文单词，故填 Multiplexing。易错：填 Multiplexer（那是实现复用的设备）、填 Duplexing（双工，指收发方向而非多用户共享）。
+
+F2. （    ）年4月20日，一条64K的国际专线从中国科学院计算机网络信息中心接入互联网，中国成为国际互联网的第七十七个成员。（ONO）
+My Answer: 1994（16.6分）
+Answer: 1994
+【答案与解析】
+答案：1994
+解题思路：题干给出 4 月 20 日、64K 国际专线、中国科学院计算机网络信息中心、成为第 77 个成员四个线索，对应中国 1994 年实现全功能接入 Internet 这一史实，故填 1994。填 1995 或 2000 是把接入时间与后续商用、普及年份混淆。
+
+F3. 5 connections (fairly) share backbone bottleneck link R bits/sec, and the per-connection end-end throughput shall be: min(Rs, Rc,  (?) ).
+My Answer: R/5（16.7分）
+Answer: R/5
+【答案与解析】
+答案：R/5
+解题思路：端到端吞吐量取 min(Rs, Rc, 共享瓶颈带宽)。题干给出 5 条连接公平共享速率为 R 的瓶颈链路，每条分到 R/5，故第三项填 R/5。写成 R 是忽略共享，写成 5R 是把倍数方向弄反，只写 min(Rs, Rc) 则漏掉瓶颈链路这一项。
+
+F4. 在中国，行使国家互联网络信息中心职能机构是（    ）。（OWO）
+My Answer: CNNIC（16.7分）
+Answer: CNNIC
+【答案与解析】
+答案：CNNIC
+解题思路：题干问我国行使国家互联网络信息中心职能的机构，对应 China Internet Network Information Center，缩写 CNNIC。填 ICANN 是把它与全球域名／IP 地址分配机构混淆，填 CERNET 是与中国教育科研网混淆。
+
+II. True/False Questions
+
+T5. The web page consists of the base HTML file which includes several referenced objects.
+A. 对
+B. 错
+My Answer: 对（16.7分）
+Answer: 对
+【答案与解析】
+答案：A. 正确
+A. 对：正确。Web 页面由基本 HTML 文件及其中引用的图片、脚本、样式等对象组成，题干正是这一标准描述。B. 错：错误，若认为网页只有单个 HTML 文件，就忽略了 HTTP 还需为每个引用对象单独发请求，与 Web 对象模型不符。
+
+T6. In non-persistent HTTP, the response time shall be RTT+Tx(html file)+  RTT+Tx(object1)+  RTT+Tx(object2)+  RTT+Tx(object3)+...
+A. 对
+B. 错
+My Answer: 对（0分）
+Answer: 错
+【答案与解析】
+答案：B. 错误
+A. 对：错误。非持久 HTTP 每个对象都要新建 TCP 连接，单对象耗时约 2·RTT + 传输时间；题干公式每个对象只算 1 个 RTT，少算了建立连接那一次握手往返。B. 错：正确，按卷面答案取 B；每多一个对象就额外增加一个 RTT，串行总时间随对象数线性增长，这正是题干公式的错误所在。
+Wrong! The correct answer is 错.
+（内容由AI生成，仅供参考）
+
+
+
+
+======================================================================
+文件：Router and IP.docx
+======================================================================
+
+一. 单选题（共20题，100分）
+(单选题)ICMP 协议不具备的功能是（ ）。
+A. 获取主机 IP 地址
+B. 向源主机发送网络不可达报文
+C. 进行时间戳请求
+D. 向路由器发送回送请求报文
+正确答案:A:获取主机 IP 地址;
+【答案与解析】
+答案：A. 获取主机 IP 地址
+A. 获取主机 IP 地址：正确（本题要选的「ICMP 不具备的功能」）。ICMP 只负责差错报告与网络查询，为主机分配或解析 IP 是 DHCP、DNS、ARP 的职责。
+B. 向源主机发送网络不可达报文：错误（该功能是 ICMP 具备的）。目的不可达正是 ICMP 差错报告报文的典型类型，不符合题干「不具备」。
+C. 进行时间戳请求：错误（该功能是 ICMP 具备的）。时间戳请求/回答属于 ICMP 查询报文，用于时钟同步测量。
+D. 向路由器发送回送请求报文：错误（该功能是 ICMP 具备的）。回送请求/回答即 ping 所使用的 ICMP 报文。
+综合解析：题干问 ICMP 不具备哪项功能，判据是 ICMP 的报文类型：差错报告（目的不可达、超时等）与查询（回送请求/回答、时间戳）。B、C、D 都在此列，只有 A「获取主机 IP 地址」属于地址配置/解析，故 A 为答案。考点：ICMP 报文类型。
+(单选题)What is the baud rate of classic 10-Mbps Ethernet?____
+A. 50 megabaud
+B. 20 megabaud
+C. 10 megabaud
+D. 40 megabaud
+正确答案:B:20 megabaud;
+【答案与解析】
+答案：B. 20兆波特
+A. 50 兆波特：错误。按 5 倍估算码元速率没有编码依据，属计算偏差。
+B. 20 兆波特：正确。经典 10 Mbps 以太网用曼彻斯特编码，每个比特含 2 个码元（中间必有一次跳变），波特率 = 2×10 Mbit/s = 20 Mbaud。
+C. 10 兆波特：错误。把比特率直接当作波特率，忽略了曼彻斯特编码一比特需两个码元，属概念错误。
+D. 40 兆波特：错误。按 4 倍误算码元数，与 2 倍关系不符，属计算偏差。
+综合解析：波特率 = 单位时间码元数，经典以太网采用曼彻斯特编码，每比特 2 个码元，故 10 Mbps → 20 Mbaud。A、D 是倍数误算，C 混淆了比特率与波特率。考点：数字基带编码与波特率（链路层物理编码，原解析标注为网络层不准确）。
+(单选题)在 Internet 上，计算机通信的基础构筑块是（ ）。
+A. 套接口
+B. 服务器
+C. 端口
+D. 分组
+正确答案:A:套接口;
+【答案与解析】
+答案：A. 套接口
+A. 套接口：正确。进程通过套接字（IP+端口的通信端点）接入 Internet，是应用进程之间通信的基本构件，符合题干「基础构筑块」。
+B. 服务器：错误。服务器只是 C/S 模式中一类端系统角色，并非所有 Internet 通信都依赖它（如 P2P），与题意不符。
+C. 端口：错误。端口号只是套接字标识的一部分，缺少 IP 地址无法构成端到端通信端点，概念不完整。
+D. 分组：错误。分组是网络层传输的数据单元，是传输内容而非通信接口/构筑块，层次错位。
+综合解析：题干问 Internet 通信的基础构筑块，指向应用进程接入网络的接口 socket。B 是角色、C 只是标识的一半、D 是网络层数据单元，都不是端点抽象。考点：套接字与进程间通信（运输层/应用层，原解析标注为传输层可再斟酌）。
+(单选题)对地址转换协议(ARP)描述正确的是（ ）。
+A. ARP 是采用广播方式发送的
+B. ARP 是用于 IP 地址到域名的转换
+C. ARP 封装在 IP 数据报的数据部分
+D. 发送ARP 包需要知道对方的 MAC 地址
+正确答案:A:ARP 是采用广播方式发送的;
+【答案与解析】
+答案：A. ARP 是采用广播方式发送的
+A. ARP 采用广播方式发送：正确。ARP 请求以广播帧（目的 MAC 全 1）发给本网段所有主机，只有 IP 匹配者单播回应，这正是题干要求的正确描述。
+B. ARP 用于 IP 地址到域名的转换：错误。域名与 IP 之间的转换是 DNS（反向解析用 PTR 记录）的职责，ARP 做的是 IP→MAC，属概念错误。
+C. ARP 封装在 IP 数据报的数据部分：错误。ARP 报文直接封装在以太网帧的数据字段（有自己的以太类型 0x0806），并不装在 IP 数据报里，属封装层次错误。
+D. 发送 ARP 包需要知道对方的 MAC 地址：错误。发起 ARP 恰恰是因为不知道对方 MAC，目的地址填广播；若已知就无需 ARP，逻辑倒置。
+综合解析：判据是 ARP 的用途与封装：在局域网内由 IP 查 MAC，请求广播、应答单播，报文直接装在链路层帧中。A 符合；B 错在功能（DNS），C 错在封装层次，D 错在因果倒置。考点：ARP 工作机制（网络层/链路层接口，原解析标注为应用层 DNS 不准确）。
+(单选题)在 TCP 协议中，建立连接时被置为 1 的标志位和所处的字段是（ ）。
+A. 保留，SYN
+B. 偏移，ACK
+C. 控制，SYN
+D. 保留，ACK
+正确答案:C:控制，SYN;
+【答案与解析】
+答案：C. 控制，SYN
+A. 保留，SYN：错误。SYN 位于 TCP 首部 6 位控制（标志）字段，不在保留字段，字段归属错误。
+B. 偏移，ACK：错误。数据偏移字段记录首部长度；ACK 在三次握手第 2、3 个报文才置 1，不是发起连接时置 1 的那个标志。
+C. 控制，SYN：正确。建立连接时由控制字段的 SYN 置 1 发起同步（配合序号），符合题意。
+D. 保留，ACK：错误。字段（保留）与标志（ACK，且是响应而非发起）两处都不对。
+综合解析：题干两个条件是「建立连接时被置 1」和「所处字段」。三次握手第一个报文是 SYN=1 的同步请求，SYN 属于 6 位控制字段，故选 C；A、D 把字段写成保留位，B、D 把标志写成 ACK。考点：TCP 首部标志位与三次握手。
+(单选题)TCP 协议和 IP 协议所提供的网络服务层次分别为（ ）。
+A. 应用层和传输层
+B. 链路层和物理层
+C. 传输层和网络层
+D. 网络层和链路层
+正确答案:C:传输层和网络层;
+【答案与解析】
+答案：C. 传输层和网络层
+A. 应用层和传输层：错误。把 TCP 抬高一层到应用层、IP 抬高一层到传输层，层次全错。
+B. 链路层和物理层：错误。两个协议都不在这两层，属层次概念错误。
+C. 传输层和网络层：正确。TCP 是运输层协议，提供进程间可靠字节流；IP 是网络层协议，提供主机间尽力而为的数据报服务。
+D. 网络层和链路层：错误。把 TCP 降为网络层、IP 降为链路层，各低一层。
+综合解析：按 TCP/IP 四层模型，TCP 属运输层、IP 属网络层，一一对应得 C；其余选项都把两个协议整体错位一层或两层。考点：TCP/IP 体系结构与协议归属。
+(单选题)基于TCP／IP 的互联网服务中，IP 协议提供主机之间的（ ）分组传输服务。
+A. 不可靠的无连接的
+B. 可靠的无连接的
+C. 可靠的面向连接的
+D. 不可靠的面向连接的
+正确答案:A:不可靠的无连接的;
+【答案与解析】
+答案：A. 不可靠的无连接的
+A. 不可靠的无连接的：正确。IP 是尽力而为服务：发送前不建立连接，也不保证交付、不重传、不保证按序，故为无连接不可靠。
+B. 可靠的无连接的：错误。IP 没有确认与重传机制，不保证可靠；可靠性由 TCP 或应用层补上。
+C. 可靠的面向连接的：错误。两项都不成立，把 TCP 的特性整套安到 IP 上，属概念错误。
+D. 不可靠的面向连接的：错误。前半对，但 IP 不需要握手建连，「面向连接」不成立。
+综合解析：题干问 IP 提供的主机到主机服务模型。IP 逐包独立选路、不建连、不确认，属无连接 + 尽力而为（不可靠），故选 A；B、C 错在可靠，D 错在面向连接。考点：IP 服务模型（网络层，原解析标注为传输层不准确）。
+(单选题)（ ）不是静态路由算法。
+A. 基于流量的路由选择
+B. 扩散法
+C. 链路状态路由选择
+D. 最短路径路由选择
+正确答案:C:链路状态路由选择;
+【答案与解析】
+答案：C. 链路状态路由选择
+A. 基于流量的路由选择：错误（属静态）。它依赖预先给定的拓扑与平均流量离线算表，不随网络实时状态变化，故不是要选的答案。
+B. 扩散法：错误（属静态/简单）。向所有邻站洪泛，不需要测量链路状态，不随网络变化自适应。
+C. 链路状态路由选择：正确。各路由器需动态测量邻居链路状态并洪泛、用 Dijkstra 重算路由，属动态路由算法，故「不是静态算法」。
+D. 最短路径路由选择：错误（属静态）。按固定的拓扑与代价求最短路径，不随流量和拓扑变化自适应。
+综合解析：区分静态与动态的判据是「路由表是否依据网络当前测量动态更新」。链路状态算法需实时收集链路状态并重算，属动态；A、B、D 都基于预先确定的信息或固定规则，故选 C。考点：静态路由与动态路由算法。
+(单选题)What is IETF____
+A. Internet Router Table Forum
+B. Internet Emergency Task Force
+C. Internet Research Task Force
+D. Internet Engineering Task Force
+正确答案:D:Internet Engineering Task Force;
+【答案与解析】
+答案：D. 互联网工程任务组
+A. Internet Router Table Forum：错误。凭字面拼凑出的名称，不存在这一组织，属概念错误。
+B. Internet Emergency Task Force：错误。把 E 解成 Emergency；IETF 中的 E 是 Engineering，缩写展开错误。
+C. Internet Research Task Force：错误。这是 IRTF 的全称，确实存在但缩写不同，且侧重长期研究课题，不是 IETF。
+D. Internet Engineering Task Force：正确。IETF 是制定与维护互联网标准（RFC）的互联网工程任务组。
+综合解析：题干要的是 IETF 的全称。逐词对照 Internet Engineering Task Force 得 D；A 是臆造，B 把 Engineering 误作 Emergency，C 是同体系但缩写为 IRTF 的另一个组织。考点：互联网标准化组织（与章节无关，原解析标注为网络层不准确）。
+(单选题)____ joins multiple IP prefixes into a single larger prefix to reduce routing table size
+A. Aggregation
+B. Tunneling
+C. Packet Fragmentation
+D. Subnetting
+正确答案:A:Aggregation;
+【答案与解析】
+答案：A. 聚合
+A. Aggregation：正确。路由聚合（CIDR 汇聚）把多个连续前缀合并为一个更短前缀，从而减少路由表条目，与题干逐字对应。
+B. Tunneling：错误。隧道是把一种协议的报文封装在另一种协议中传输，不合并前缀、不减少表项。
+C. Packet Fragmentation：错误。分片是把超过 MTU 的数据报切开，作用于单个数据报，与路由表规模无关。
+D. Subnetting：错误。子网划分是把一个大网络拆成多个小网络，方向与聚合相反，反而增加条目。
+综合解析：题干关键词是「多个 IP 前缀合成一个更大前缀」「减小路由表」，正是路由聚合；D 是反向操作，B、C 是不同机制。考点：CIDR 与路由聚合。
+(单选题)计算机网络最本质的活动是分布在不同地理位置的主机之问的（ ）。
+A. 网络服务
+B. 数据交换
+C. 网络连接
+D. 进程通信
+正确答案:D:进程通信;
+【答案与解析】
+答案：D. 进程通信
+A. 网络服务：错误。服务是网络对外呈现的能力集合，不是网络内部最本质的活动本身。
+B. 数据交换：错误。交换（电路/分组）只是实现通信的技术手段，属于底层机制而非目的。
+C. 网络连接：错误。连通性是前提条件，不是网络上发生的活动。
+D. 进程通信：正确。网络最终要服务的是分布在不同地理位置主机上的应用进程之间的数据交互，这是计算机网络最本质的活动。
+综合解析：从「谁在通信」入手，主机只是载体，真正交换数据的是主机上运行的进程，故最本质的活动是进程间通信（端到端）。A、B、C 分别是能力、手段、前提，都不回答「本质活动」。考点：网络体系结构与端到端通信。
+(单选题)如果用户应用程序使用 UDP 协议进行数据传输，那么（ ）的协议必须承担保证可靠性方面的全部工作。
+A. 传输层
+B. 数据链路层
+C. 互联网络层
+D. 应用层
+正确答案:D:应用层;
+【答案与解析】
+答案：D. 应用层
+A. 传输层：错误。题干已限定使用 UDP，即传输层不提供可靠性；再由它承担保证可靠性自相矛盾。
+B. 数据链路层：错误。链路层只负责相邻节点间一帧的传输，不管端到端的丢失、重复与乱序。
+C. 互联网络层：错误。IP 是尽力而为服务，同样不提供可靠交付。
+D. 应用层：正确。UDP 只做最简单交付，若应用要求可靠，必须由应用自行实现确认、重传、排序（或在应用层协议中约定）。
+综合解析：判据是「下层都不保证，只能由使用者自己补」。UDP、IP、链路层都不提供端到端可靠性，故责任落在应用层；A 与题干前提冲突，B、C 层次职责不符。考点：UDP 服务模型与可靠性分层
+(单选题)____ can connect devices over the range of a person
+A. WiMax
+B. GPS
+C. Bluetooth
+D. FDDI
+正确答案:C:Bluetooth;
+【答案与解析】
+答案：C. 蓝牙
+A. WiMax：错误。802.16 是城域级宽带无线接入，覆盖可达数公里，远超个人范围。
+B. GPS：错误。全球定位系统是卫星授时定位服务，不是用于设备互连的网络技术。
+C. Bluetooth：正确。蓝牙是典型的 PAN（个人区域网）技术，覆盖约十米，用于连接耳机、键鼠等个人周边设备。
+D. FDDI：错误。光纤分布式数据接口是园区/骨干级令牌环局域网标准，有线且覆盖范围大。
+综合解析：题干限定 over the range of a person（个人范围），对应 PAN。四项中只有蓝牙属 PAN；A 是城域无线、B 不是网络技术、D 是园区有线网，覆盖范围与用途都不符。考点：按覆盖范围的网络分类与无线接入技术。
+(单选题)MAC addresses are typically stored on your computer's ____
+A. NIC
+B. HDD
+C. CPU
+D. RAM
+正确答案:A:NIC;
+【答案与解析】
+答案：A. 网卡
+A. NIC：正确。MAC 地址固化在网卡（网络接口控制器）的 ROM/寄存器中，随网卡走而不随主机位置变。
+B. HDD：错误。硬盘保存系统与用户数据，不决定链路层地址。
+C. CPU：错误。处理器不存储该硬件地址。
+D. RAM：错误。内存中最多只是运行时副本，地址的归属仍是网卡，属概念偏差。
+综合解析：判据是「MAC 是适配器的物理地址」。它出厂时写入 NIC，主机换网络也不变，故选 A；B、C、D 都是主机内的其他部件，与链路层地址无关。考点：MAC 地址与网卡（属数据链路层）。
+(单选题)IP 协议正在由IPv4 向 IPv6 转变，下列不是IPv6 带来的主要优点是（ ）。
+A. 允许对网络资源进行预分配
+B. 强大的流量控制功能
+C. 灵活的首部格式
+D. 简化了协议
+正确答案:B:强大的流量控制功能;
+【答案与解析】
+答案：B. 强大的流量控制功能
+A. 允许对网络资源进行预分配：错误（这是 IPv6 的优点）。流标号与扩展首部支持对特定流做资源预留与区分处理，故不符合「不是优点」。
+B. 强大的流量控制功能：正确（本题要选的「不是优点」项）。流量/拥塞控制主要由 TCP 与链路层实现，IPv6 的主要改进是地址空间、首部简化、扩展首部与安全支持，并不以流量控制见长。
+C. 灵活的首部格式：错误（这是 IPv6 的优点）。固定 40 字节基本首部加按需扩展首部，比 IPv4 更灵活高效。
+D. 简化了协议：错误（这是 IPv6 的优点）。取消首部校验和、分片只在源主机进行等，减轻了路由器负担。
+综合解析：题干要找「不属于 IPv6 主要优点」的一项。A、C、D 分别对应资源预留、扩展首部、处理简化，都是 IPv6 的改进；流量控制属于运输层职责，故 B 是答案。考点：IPv6 的主要改进。
+(单选题)使用距离矢量路由选择协议。路由器将通过（ ）获得最佳路径。
+A. 测试每条路径
+B. 通过向相邻路由器发送一次广播以询问最佳路径
+C. 运行最短路径优先（SPF）算法
+D. 将接收的路径度量增加 1
+正确答案:D:将接收的路径度量增加 1;
+【答案与解析】
+答案：D. 将接收的路径度量增加 1
+A. 测试每条路径：错误。距离矢量算法不主动探测全网路径，只与邻居交换距离矢量。
+B. 向相邻路由器发送一次广播以询问最佳路径：错误。它周期性互换整张距离矢量表，不是一次性询问式广播，机制描述错误。
+C. 运行最短路径优先（SPF）算法：错误。SPF/Dijkstra 是链路状态算法（OSPF）的做法，距离矢量用分布式 Bellman-Ford。
+D. 将接收的路径度量增加 1：正确。收到邻居通告的距离后加上本跳代价，再取最小值更新自己的路由表，正是距离矢量求最佳路径的方式。
+综合解析：距离矢量的核心是 Bellman-Ford：D_x(y) = min_v{c(x,v)+D_v(y)}，即对邻居通告的度量加一跳后取最小，故选 D；A、B 误解了信息获取方式，C 把链路状态算法的 SPF 混进来。考点：距离矢量路由算法。
+(单选题)____ lets nodes find target Ethernet addresses from their IP addresses
+A. NAT
+B. RIP
+C. ARP
+D. RARP
+正确答案:C:ARP;
+【答案与解析】
+答案：C. ARP
+A. NAT：错误。NAT 做私有/公网 IP 与端口的转换，不负责由 IP 查 MAC。
+B. RIP：错误。RIP 是距离矢量路由协议，只给出下一跳路由器，不给链路层地址。
+C. ARP：正确。ARP 在局域网内广播询问「谁是这个 IP」，由持有者回答自己的以太网 MAC，正是题干的转换。
+D. RARP：错误。方向相反（由 MAC 求 IP），且已基本被 DHCP 取代，与题意方向不符。
+综合解析：题干要求「由 IP 地址查目标以太网地址」。在网络层地址与链路层地址之间做映射的是 ARP，故选 C；A 是地址转换、B/C 中的 RIP 是路由协议、D 是反向映射。考点：ARP 与地址解析。
+(单选题)TCP 协议规定HTTP 端口号为 80 的进程是（ ）。
+A. 分布
+B. 客户
+C. 服务器
+D. 主机
+正确答案:C:服务器;
+【答案与解析】
+答案：C. 服务器
+A. 分布：错误。不是进程角色，属与题意无关的干扰项。
+B. 客户：错误。客户进程使用操作系统分配的临时端口发起请求，不占用熟知端口 80。
+C. 服务器：正确。熟知端口由服务器端被动监听，HTTP 的默认端口 80 属于服务器端进程。
+D. 主机：错误。主机是设备概念，题干问的是进程角色，层次不符。
+综合解析：熟知端口（0~1023）与服务器端的监听套接字绑定，HTTP 默认 80 由 Web 服务器占用；客户端只用临时端口，故选 C。A、D 不是进程角色，B 与端口分配规则相反。考点：熟知端口与 C/S 模型。
+(单选题)在 TCP 协议中，当主动方发出 SYN 连接请求后，等待对方回答的是（ ）
+A. RST，ACK
+B. PSH，ACK
+C. FIN，ACK
+D. SYN，ACK
+正确答案:D:SYN，ACK;
+【答案与解析】
+答案：D. SYN，ACK
+A. RST，ACK：错误。RST 用于复位/拒绝连接，不是对 SYN 的正常响应。
+B. PSH，ACK：错误。PSH 是数据传输阶段要求尽快交付的标志，与建立连接无关。
+C. FIN，ACK：错误。FIN 用于连接释放（四次挥手），出现在通信结束时。
+D. SYN，ACK：正确。三次握手第二次：服务器同意建立连接，回送 SYN=1 且 ACK=1 的报文。
+综合解析：主动方发出 SYN 后处于 SYN-SENT，等待的是对方「同步 + 确认」的 SYN+ACK 报文，之后才回 ACK 完成握手。A、B、C 分别属于复位、数据推送、释放连接阶段，均不符。考点：TCP 三次握手。
+(单选题)一条TCP 连接的建立过程和释放过程，分别包括（ ）个步骤。
+A. 3，3
+B. 2，3
+C. 4，3
+D. 3，4
+正确答案:D:3，4;
+【答案与解析】
+答案：D. 3，4
+A. 3，3：错误。释放少算一步；TCP 全双工需两个方向分别 FIN/ACK，共四个报文。
+B. 2，3：错误。建立少算一步（缺客户端最后一次 ACK），释放也少算一步。
+C. 4，3：错误。把建立与释放的报文数写反。
+D. 3，4：正确。三次握手建连（SYN、SYN+ACK、ACK），四次挥手释放（FIN、ACK、FIN、ACK）。
+综合解析：建连需要双方各自确认对方的初始序号，最少 3 个报文；释放因 TCP 可半关闭，两个方向要分别关闭，形成 4 个报文，故选 D。A、B 漏算，C 数量对调。考点：TCP 连接建立与释放。
+
+
+
+
+
+======================================================================
+文件：Wk2测验整理.docx
+======================================================================
+
+[Wk2] Ref Model
+题量：20    满分：100    作答时间：09-11 16:00 至 09-18 14:00    最终成绩：100 分
+
+I. Single-Choice Questions
+
+Q1. Access networks can be loosely classified into three categories: residential access, company access and ( ) access.
+A. wireless
+B. city area
+C. cabled
+D. campus
+My Answer: A. wireless（5分）
+Answer: A. wireless
+【答案与解析】
+答案：A. wireless
+A. wireless：正确。按课程对接入网的划分，三类是住宅接入、公司（机构）接入和无线接入，题干已给出前两类，缺的正是无线接入。
+B. city area：错误。城域网是按覆盖范围划分的网络类型，不是接入网的三类之一，属分类维度混淆。
+C. cabled：错误。有线/无线是传输介质的分类；住宅与公司接入本身多为有线，与三分法重复，属概念错位。
+D. campus：错误。园区网是按场景/范围的说法，不属于课程给出的接入网三类，与题意不符。
+综合解析：题干给出 residential access 与 company access，问第三类。课程把接入网按使用场景分为住宅、公司、无线三类，故选 A。B、D 是按范围/场景的网络类型，C 是介质分类，均不接入这一划分。考点：接入网分类与网络边缘。
+
+Q2. In the following options, which belongs to the network core? ( )
+A. routers
+B. servers
+C. end systems
+D. clients
+My Answer: A. routers（5分）
+Answer: A. routers
+【答案与解析】
+答案：A. routers
+A. routers：正确。网络核心由互联的分组交换机与通信链路组成，路由器是其代表性设备，负责按目的地址转发分组。
+B. servers：错误。服务器是运行在端系统上的应用进程载体，属于网络边缘。
+C. end systems：错误。端系统（主机）正是网络边缘的定义，与核心相对。
+D. clients：错误。客户机同样是端系统，属边缘而非核心。
+综合解析：判据是「网络核心 = 分组交换机 + 链路，网络边缘 = 端系统」。四项中只有路由器属于核心设备，服务器、端系统、客户机都是边缘概念，故选 A。考点：网络边缘与网络核心。
+【答案与解析】
+答案：A. satellite
+A. satellite：正确（本题要选的「非导引型介质」）。卫星信道靠自由空间中的电磁波传播，没有实体波导约束信号，属 unguided media。
+B. coaxial cable：错误（该介质是导引型）。同轴电缆用铜导体把信号约束在缆内传播。
+C. twisted-pair wire：错误（该介质是导引型）。双绞线沿铜线传导信号。
+D. fiber optics：错误（该介质是导引型）。光在纤芯内靠全反射被约束传播，仍属导引型。
+综合解析：题干问「哪一个不是导引型介质」，判据是信号是否被实体介质引导。卫星信道经自由空间传播，故选 A；同轴、双绞、光纤都有物理波导。考点：导引型与非导引型传输介质。
+【答案与解析】
+答案：C. the transmission signals are digital signals or analog signals
+A. 报文交换的格式：错误（这是协议定义的要素）。协议要规定报文的语法/格式。
+B. 报文交换的顺序：错误（这是协议定义的要素）。协议要规定报文收发的时序。
+C. 传输信号是数字还是模拟：正确（这是协议不定义的内容）。信号形式由物理层与传输介质决定，不属于协议三要素（格式、顺序、动作）。
+D. 收到报文或发生事件时采取的动作：错误（这是协议定义的要素）。协议要规定语义与动作。
+综合解析：协议定义的是对等实体之间「报文格式、交换顺序、以及收发/事件时采取的动作」。C 描述的是物理层信号形态，属于实现与介质范畴，故是题干要的「not define in protocol」。考点：协议的定义与三要素。
+【答案与解析】
+答案：A. routers
+A. routers：正确（本题要选的「不属于网络边缘」）。路由器是网络核心的分组交换设备，负责把分组在核心中转发。
+B. clients：错误（属于边缘）。客户机是端系统。
+C. end systems：错误（属于边缘）。网络边缘本身就是所有端系统的集合。
+D. servers：错误（属于边缘）。服务器也是端系统。
+综合解析：题干问「不属于网络边缘」的一项，判据仍是边缘 = 端系统、核心 = 路由器/交换机 + 链路，故 A 是答案；B、C、D 都是端系统或其角色。考点：网络边缘与核心。
+
+Q3. In the Internet, end systems are connected together by ( ).
+A. fiber optics
+B. copper wire
+C. communication links
+D. coaxial cable
+My Answer: C. communication links（5分）
+Answer: C. communication links
+【答案与解析】
+答案：C. communication links
+A. fiber optics：错误。光纤只是通信链路可选的一种物理介质，以偏概全。
+B. copper wire：错误。铜线同样只是一种介质，不能概括全部链路。
+C. communication links：正确。端系统之间通过通信链路（以及分组交换机）互联，链路是抽象统称，涵盖光纤、铜线、同轴、无线等各类介质。
+D. coaxial cable：错误。同 A、B，只是具体介质之一。
+综合解析：题干问端系统「靠什么连接」，需要的是抽象概念 communication links。A、B、D 都只是它的具体物理实现，选任一项都不完整，故选 C。考点：网络边缘与通信链路。
+
+Q4. There are two classes of packet-switched networks: ( ) networks and virtual-circuit networks.
+A. television
+B. circuit-switched
+C. telephone
+D. datagram
+My Answer: D. datagram（5分）
+Answer: D. datagram
+【答案与解析】
+答案：D. datagram
+A. television：错误。电视网不是分组交换网络的分类，属无关项。
+B. circuit-switched：错误。电路交换是与分组交换并列的另一大类交换方式，不是分组交换内部的两类之一，属层级概念错误。
+C. telephone：错误。电话网是电路交换的典型应用，不是分组交换的类别。
+D. datagram：正确。分组交换网络按是否建立虚电路分为数据报网络与虚电路网络两类，题干已给出后者，缺的是 datagram。
+综合解析：题干给出 virtual-circuit networks，问与之并列的另一类。分组交换的两大类是数据报网络（每个分组独立选路）与虚电路网络（先建连接再沿固定路径转发），故选 D；B、C 属于电路交换这一更高层级的分类。考点：分组交换的两种网络类型。
+
+Q5. In the following options, which one is not a guided media? ( )
+A. satellite
+B. coaxial cable
+C. twisted-pair wire
+D. fiber optics
+My Answer: A. satellite（5分）
+Answer: A. satellite
+【答案与解析】
+A. satellite：正确（本题要选的「非导向介质」）。信号在大气与自由空间传播，没有固体波导约束方向，与题意「not a guided media」对应。
+B. coaxial cable：错误。同轴电缆是典型导向介质，铜芯与屏蔽层引导电信号。
+C. twisted-pair wire：错误。双绞线是最常见的导向介质（以太网、电话线）。
+D. fiber optics：错误。光纤用纤芯引导光脉冲，虽传的是光但仍属导向介质。易错：因为「光」而误判为无线。
+综合解析：guided media（导向传输介质）指电磁波沿固体介质被引导传播：双绞线、同轴电缆、光纤都是；卫星通信靠自由空间中的无线电波传播，属 unguided / 无线介质，故选 A。
+
+Q6. In the following four descriptions, which one is correct? ( )
+A. The traffic intensity must be greater than 1.
+B. If the traffic intensity is close to one, the average queuing delay will be close to one.
+C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.
+D. The fraction of lost packets increases as the traffic intensity decreases.
+My Answer: C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.（5分）
+Answer: C
+【答案与解析】
+答案：C. If the traffic intensity is close to zero, the average queuing delay will be close to zero.
+A. 流量强度必须大于 1：错误。La/R > 1 意味着到达速率长期超过服务速率，队列无限增长、系统不稳定；设计上恰恰要求不大于 1。
+B. 流量强度接近 1 时平均排队时延接近 1：错误。I→1 时排队时延趋于无穷，且「接近 1」没有单位，属结论与量纲双重错误。
+C. 流量强度接近 0 时平均排队时延接近 0：正确。到达极少、几乎无需排队，故队列时延趋近于 0。
+D. 丢包比例随流量强度减小而增大：错误。方向反了：强度越大队列越满、越容易溢出丢包。
+综合解析：由排队论结论 I=La/R 判断：I→0 时排队时延≈0（C 对）；I→1 时时延急剧增大而非趋近 1（B 错）；I>1 队列无界，不能作为「必须」条件（A 错）；丢包随 I 增大而增加（D 错）。故选 C。考点：流量强度与排队时延、丢包的关系。
+
+Q7. The Internet's network layer is responsible for moving network-layer packets known as ( ) from one host to another.
+A. segment
+B. frame
+C. message
+D. datagram
+My Answer: D. datagram（5分）
+Answer: D. datagram
+【答案与解析】
+答案：D. datagram
+A. segment：错误。segment 是运输层（TCP/UDP）的 PDU。
+B. frame：错误。frame 是数据链路层的 PDU。
+C. message：错误。message 是应用层交给运输层的数据单元。
+D. datagram：正确。网络层的分组称为数据报，负责从一台主机送到另一台主机。
+综合解析：按封装层次，应用消息 → 运输层报文段 → 网络层数据报 → 链路层帧。题干限定 network-layer packets，故选 D；A、B、C 分别属于运输层、链路层、应用层。考点：各层 PDU 名称。
+
+Q8. The units of data exchanged by a link-layer protocol are called ( )
+A. Datagrams
+B. Segments
+C. Frames
+D. bit streams
+My Answer: C. Frames（5分）
+Answer: C. Frames
+【答案与解析】
+答案：C. Frames
+A. Datagrams：错误。数据报是网络层 PDU。
+B. Segments：错误。报文段是运输层 PDU。
+C. Frames：正确。链路层协议在相邻节点之间交换的数据单元是帧（含首部、数据与尾部）。
+D. bit streams：错误。比特流是物理层在介质上传输的形式，不是链路层 PDU。
+综合解析：题干限定 link-layer protocol 交换的数据单元，答案即帧。A、B 属于上层，D 属于下层的物理信号形式，均不符。考点：各层 PDU 名称。
+
+Q9. The ( ) is a worldwide computer network, that is, a network that interconnects millions of computing devices throughout the world.
+A. television net
+B. Internet
+C. switch net
+D. Intranet
+My Answer: B. Internet（5分）
+Answer: B. Internet
+【答案与解析】
+答案：B. Internet
+A. television net：错误。电视网不 interconnect 全球数以亿计的计算设备，与题意不符。
+B. Internet：正确。因特网是世界范围的计算机网络，把全球海量计算设备互联起来，与题干逐字对应。
+C. switch net：错误。不是标准的网络概念，属臆造干扰项。
+D. Intranet：错误。企业内部网范围受限、通常与外部隔离，不满足 worldwide。
+综合解析：题干两个条件是 worldwide 与 interconnects millions of computing devices。只有 Internet 满足；Intranet 范围受限、电视网不属于计算机网络、switch net 无此概念。考点：因特网的定义。
+
+Q10. Which kind of media is not a guided media? ( )
+A. a coaxial cable
+B. digital satellite channel
+C. twisted-pair copper wire
+D. fiber optics
+My Answer: B. digital satellite channel（5分）
+Answer: B. digital satellite channel
+【答案与解析】
+答案：B. digital satellite channel
+A. a coaxial cable：错误（是导引型）。同轴电缆用实体导体引导信号。
+B. digital satellite channel：正确（本题要选的非导引型）。卫星信道经自由空间传播电磁波，没有实体波导。
+C. twisted-pair copper wire：错误（是导引型）。信号沿铜双绞线传导。
+D. fiber optics：错误（是导引型）。光被纤芯约束传播。
+综合解析：判据是信号是否被实体介质引导。A、C、D 都有固体波导，只有卫星信道在自由空间传播，故 B 是「not a guided media」的答案。考点：导引型与非导引型介质。
+
+Q11. Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, La/R should no greater than ( ).
+A. 0
+B. 1
+C. 2
+D. -1
+My Answer: B. 1（5分）
+Answer: B. 1
+【答案与解析】
+答案：B. 1
+A. 0：错误。流量强度可以为 0（无流量），题干问的是「不应大于」的上界，0 不是上界。
+B. 1：正确。I=La/R ≤ 1 是队列稳定的条件；大于 1 时到达比特率持续超过链路发送能力，队列会无限增长。
+C. 2：错误。允许 I 达到 2 就等于允许队列发散，与稳定性要求相反。
+D. -1：错误。L、a、R 均为正，I 不可能为负，属概念错误。
+综合解析：由 I=La/R 的物理含义（单位时间到达比特数 / 单位时间可发送比特数）可知，队列不发散要求 I ≤ 1，故上界是 1。A 把下界当上界，C 破坏稳定性，D 违反非负性。考点：流量强度与队列稳定性。
+【答案与解析】
+答案：C. La/R
+A. L/a：错误。量纲为 bit·s，既非无量纲也不是流量强度，公式错误。
+B. LR/a：错误。把 a 放在分母、R 放在分子，与到达/服务之比的定义不符。
+C. La/R：正确。a（分组/秒）× L（bit/分组）= 每秒到达的比特数，除以链路速率 R（bit/s）得无量纲流量强度。
+D. Ra/L：错误。分子分母写反，量纲为 1/s，属公式错误。
+综合解析：流量强度 = 到达速率 ÷ 服务速率。到达比特率 = La，服务速率 = R，故 I=La/R，选 C；A、B、D 均为 L、a、R 的错误组合，可由量纲分析直接排除。考点：流量强度定义。
+
+Q12. There are many private networks, such as many corporate and government networks, whose hosts cannot exchange messages with hosts outside of the private network. These private networks are often referred to as ( ).
+A. intranets
+B. internets
+C. LAN
+D. WAN
+My Answer: A. intranets（5分）
+Answer: A. intranets
+【答案与解析】
+答案：A. intranets
+A. intranets：正确。内部网（企业网）使用 TCP/IP 但限制与外部主机自由交换报文，与题干「不能与外网主机通信」吻合。
+B. internets：错误。小写 internet 泛指网络互联这一通用概念，不限定私有或隔离。
+C. LAN：错误。局域网是按覆盖范围分类，LAN 完全可以接入因特网，与「私有隔离」不是同一维度。
+D. WAN：错误。广域网同样按范围分类，且常指跨地域的公共网络，与题意不符。
+综合解析：题干的判据是「主机不能与外网交换报文」这一访问隔离性，而不是覆盖范围。符合的是 intranet；LAN/WAN 是范围分类、internet 是互联通称。考点：intranet 与 internet 的区别。
+
+Q13. Which kind of media is a guided media? ( )
+A. geostationary satellite
+B. low-altitude satellite
+C. fiber optics
+D. wireless LAN
+My Answer: C. fiber optics（5分）
+Answer: C. fiber optics
+【答案与解析】
+答案：C. fiber optics
+A. geostationary satellite：错误（非导引型）。同步卫星信道经自由空间传播。
+B. low-altitude satellite：错误（非导引型）。低轨卫星同样靠自由空间电磁波传播。
+C. fiber optics：正确。光信号被约束在光纤纤芯内靠全反射传播，是典型的导引型介质。
+D. wireless LAN：错误（非导引型）。Wi-Fi 用无线电波在自由空间传播。
+综合解析：题干问「哪一种是导引型介质」。A、B、D 都通过自由空间传播电磁波，只有光纤有实体波导约束光信号，故选 C。考点：导引型与非导引型介质。
+
+Q14. In the following options, which does not define in protocol? ( )
+A. the format of messages exchanged between two or more communicating entities
+B. the order of messages exchanged between two or more communicating entities
+C. the transmission signals are digital signals or analog signals
+D. the actions taken on the transmission of a message or other event
+My Answer: C. the transmission signals are digital signals or analog signals（5分）
+Answer: C
+【答案与解析】
+A. format of messages：错误（这是协议要定义的）。属于三要素之一，不能选。
+B. order of messages：错误（这是协议要定义的）。规定谁先发、怎么应答，属三要素之一。
+C. digital or analog signals：正确（本题要选的「不定义」项）。它描述的是物理层如何把比特变成信号，与通信双方交换报文的规则无关，属层次错位。
+D. actions taken on transmission or other event：错误（这是协议要定义的）。三要素中的 actions。
+综合解析：协议定义三要素：报文格式（format）、报文交换顺序（order）、以及收发报文或其他事件时采取的动作（actions）。信号采用数字还是模拟属于物理层的具体编码/实现选择，不是协议要规定的对等实体交互规则，故选 C。
+
+Q15. In the Internet, the equivalent concept to end systems is ( ).
+A. hosts
+B. routers
+C. clients
+D. servers
+My Answer: A. hosts（5分）
+Answer: A. hosts
+【答案与解析】
+答案：A. hosts
+A. hosts：正确。端系统（end system）也称主机（host），指连接在因特网边缘、运行应用程序的各类设备。
+B. routers：错误。路由器是网络核心中的分组交换机，不属于端系统。
+C. clients：错误。客户只是端系统在 C/S 模型中扮演的一种角色，不能与端系统这一整体概念等价。
+D. servers：错误。服务器同样是端系统的一种角色，以偏概全。
+综合解析：题干要的是与 end systems 等价的概念。教材明确 end systems = hosts；clients/servers 是角色细分，routers 属核心设备，故选 A。考点：端系统与主机。
+
+Q16. ( ) means that the switch must receive the entire packet before it can begin to transmit the first bit of the packet onto the outbound link.
+A. End-to-end connection
+B. Store-and-forward transmission
+C. TDM
+D. FDM
+My Answer: B. Store-and-forward transmission（5分）
+Answer: B. Store-and-forward transmission
+【答案与解析】
+答案：B. Store-and-forward transmission
+A. End-to-end connection：错误。端到端连接是电路交换/面向连接服务的特征，不是「必须收完整个分组」这一行为。
+B. Store-and-forward transmission：正确。交换机只有在收到分组的全部比特后才能开始向输出链路发送第一位，正是存储转发的定义。
+C. TDM：错误。时分复用把链路时间划成固定时隙分配给各连接，属信道复用方式。
+D. FDM：错误。频分复用按频带划分信道，同样属复用方式。
+综合解析：题干描述的行为是「收完整个分组才转发」，即存储转发，故选 B；C、D 是把链路带宽/时间切成片的复用技术，A 是连接模型，都不描述接收与发送的先后约束。考点：存储转发时延。
+
+Q17. In the following options, which does not belong to the network edge? ( )
+A. routers
+B. clients
+C. end systems
+D. servers
+My Answer: A. routers（5分）
+Answer: A. routers
+【答案与解析】
+A. routers：正确（本题要选的「不属于边缘」）。路由器互联构成网络核心，是转发设备而非端系统。
+B. clients：错误。客户机是运行应用的端系统，位于边缘。
+C. end systems：错误。这正是边缘的定义本身。
+D. servers：错误。服务器也是端系统（只是通常提供服务），属于边缘。易错：因服务器在机房就误判为核心，划分依据是功能而非位置。
+综合解析：network edge（网络边缘）由端系统/主机组成，包括客户机、服务器以及统称的 end systems；路由器属于 network core（网络核心），负责分组转发，不在边缘，故选 A。
+
+Q18. Suppose, a is the average rate at which packets arrive at the queue, R is the transmission rate, and all packets consist of L bits, then the traffic intensity is ( )
+A. L/a
+B. LR/a
+C. La/R
+D. Ra/L
+My Answer: C. La/R（5分）
+Answer: C. La/R
+【答案与解析】
+A. L/a：错误。L 是 bit/分组、a 是 分组/秒，L/a 的量纲是 bit·秒/分组²，连比特率都不是，属量纲错误。
+B. LR/a：错误。把 L 与 R 相乘再除以 a，量纲为 bit²/s²·…，与无量纲强度不符，属公式拼凑。
+C. La/R：正确。分子 La 是每秒到达比特数，分母 R 是每秒可发送比特数，比值无量纲，且 La/R < 1 时排队稳定，与教材公式一致。
+D. Ra/L：错误。这是把到达率与服务率写成别的组合，量纲为 1/s²·…，同样不对；若写成 R/(La) 才是强度的倒数。
+综合解析：流量强度（traffic intensity）= 到达的比特率 ÷ 链路发送速率。每秒平均到达 a 个分组、每分组 L 比特，故到达比特率为 La bit/s；链路服务率为 R bit/s，于是强度 = La/R。该值必须小于 1，否则队列无限增长，故选 C。
+
+Q19. The protocols of various layers are called ( ).
+A. TCP/IP
+B. ISP
+C. network protocol
+D. the protocol stack
+My Answer: D. the protocol stack（5分）
+Answer: D. the protocol stack
+【答案与解析】
+答案：D. the protocol stack
+A. TCP/IP：错误。TCP/IP 是具体协议族/参考模型的名称，不是「各层协议的合称」这一抽象概念。
+B. ISP：错误。因特网服务提供商是运营机构，与协议层次无关，属概念领域错误。
+C. network protocol：错误。单数泛指某一个协议，题干问的是各层协议构成的整体。
+D. the protocol stack：正确。各层协议按层次自下而上组织起来的整体称为协议栈。
+综合解析：题干关键词是 protocols of various layers（多个层的协议集合）。只有 protocol stack 表示按层次堆叠的全体协议；A 是具体模型名、B 是机构、C 是单个协议。考点：分层体系结构与协议栈。
+
+Q20. ( ) makes sure that neither side of a connection overwhelms the other side by sending too many packets too fast.
+A. Handshaking procedure
+B. Congestion control
+C. Flow control
+D. Reliable data transfer
+My Answer: C. Flow control（5分）
+Answer: C. Flow control
+【答案与解析】
+答案：C. Flow control
+A. Handshaking procedure：错误。握手用于建立连接并同步初始状态，不负责持续限制发送速率。
+B. Congestion control：错误。拥塞控制约束的是网络整体的负载，题干强调「不让连接的另一方被淹没」，着眼点是接收端而非网络。
+C. Flow control：正确。流量控制由接收方通告接收窗口，使发送方速率与接收方处理能力匹配，防止对方被过快过多的数据淹没。
+D. Reliable data transfer：错误。可靠传输解决丢失、损坏、乱序（确认与重传），并不限定发送速率。
+综合解析：判据是「速度匹配、防止淹没接收方」，这正是流量控制；拥塞控制针对网络中间设备，可靠数据传输针对差错，握手针对连接建立。考点：流量控制与拥塞控制的区分。
+（内容由AI生成，仅供参考）
+
+
+
+======================================================================
+文件：计算机网络期末考模拟题（含答案）.docx
+======================================================================
+
+计算机网络期末考模拟题
+试题与参考答案
+共 44 题    满分 100 分    建议用时 120 分钟
+[表格]
+  | 题型 | 题号 | 题量 | 分值
+  | 单选题 | 1–15 | 15 | 15
+  | 多选题 | 16–25 | 10 | 20
+  | 填空题 | 26–35 | 10 | 20
+  | 连线题 | 36 | 1 | 5
+  | 分录题 | 37–44 | 8 | 40
+说明：答案与解析附在每题之后；计算题给出关键步骤，便于自查。
+  一、单选题（15 题，共 15 分）
+1. Which one below is the network equipment operating at the physical layer?
+A. Gateway
+B. Amplifier
+C. Switch
+D. Router
+答案：B（Amplifier）
+【答案与解析】
+答案：B. 扩音器
+A. Gateway：错误。网关用于不同协议体系之间的转换，通常涉及高层甚至应用层，不是物理层设备。
+B. Amplifier：正确（原解析误译为「扩音器」）。放大器/中继器只对衰减的电信号放大整形，不识别帧或分组，处理对象就是比特，属物理层。
+C. Switch：错误（原解析误译为「转变」）。交换机按 MAC 地址转发帧，工作在数据链路层。
+D. Router：错误。路由器按 IP 地址转发分组，工作在网络层。
+综合解析：判据是「处理的数据单元与是否理解首部」。放大器只处理比特信号，不理解任何首部，属物理层；网关、交换机、路由器分别工作在高层/应用层、链路层、网络层，故选 B。考点：各层典型设备。
+解析：放大器（或中继器）工作在物理层，只负责比特信号的放大与转发。网关通常涉及应用层，交换机工作在数据链路层，路由器工作在网络层。
+2. If packet length L = 7.5 Mbits and transmission rate R = 1.5 Mbps, which one below is right?
+
+A. one-hop transmission delay = 10 sec
+B. takes R/L seconds to transmit (push out) L-bit packet into link at R bps
+C. end-end delay = L/R
+D. Entire packet must arrive at router before it can be transmitted on next link
+答案：D（Entire packet must arrive at router before it can be transmitted on next link）
+【答案与解析】
+答案：D. 整个数据包必须到达路由器才能在下一个链路上传输
+A. 一跳发送时延 = 10 秒：错误。d_trans = L/R = 7.5 Mbit ÷ 1.5 Mbps = 5 s，写成 10 s 属计算偏差。
+B. 把 L 比特分组推入 R bps 链路需要 R/L 秒：错误。应为 L/R 秒，分子分母写反且量纲不对，属公式错误。
+C. 端到端时延 = L/R：错误。L/R 只是一跳的发送时延；多跳要按存储转发累加，还要加传播、排队、处理时延。
+D. 整个分组必须先到达路由器才能在下一链路发送：正确。这是存储转发的定义，与 L、R 的具体数值无关。
+综合解析：由题干 L=7.5 Mbit、R=1.5 Mbps 得 L/R=5 s，故 A 的 10 s 与 B 的 R/L 都不成立；C 忽略了多跳累加和其他时延分量。只有 D 正确描述存储转发，故选 D。考点：发送时延与存储转发。
+解析：发送时延 = L/R = 7.5 Mbits ÷ 1.5 Mbps = 5 s，故 A、B 均错；端到端时延还包括传播时延、排队时延等，不只是 L/R，C 错；D 描述的是存储转发机制，正确。
+3. Approach to structuring network applications are C/S and (    ).
+A. PPP
+B. B/S
+C. A/S
+D. P2P
+答案：D（P2P）
+【答案与解析】
+答案：D. 对等
+A. PPP：错误（原解析误译为「购买力平价」）。PPP 是数据链路层的点对点协议，不是网络应用体系结构，层次错位。
+B. B/S：错误。浏览器/服务器只是 C/S 的一种实现特例，不是与 C/S 并列的一大类，属概念层级错误。
+C. A/S：错误（原解析误译为「作为」）。不是标准的网络应用体系结构，属臆造干扰项。
+D. P2P：正确。网络应用的两大基本组织结构是客户/服务器（C/S）与对等（P2P），题干已给出前者。
+综合解析：题干给出 C/S，问与之并列的另一类应用体系结构，答案是对等结构 P2P（无固定的客户/服务器角色）。A 是链路层协议、B 是 C/S 的特例、C 不存在，故选 D。考点：网络应用体系结构。
+解析：网络应用体系结构主要有客户/服务器（C/S）和对等（P2P）两种。B/S 是 C/S 的一种特殊形式，PPP 是链路层协议。
+4. Which one is a Bridge in computer networks?
+[表格]
+  |  |  |  | 
+  | A | B | C | D
+
+答案：B
+解析：B 的图标为网桥（连接两个网段的桥状设备）；A 是路由器，C 是交换机，D 是网络云。
+5. The device shown in the picture is most likely to be?
+
+A. A router
+B. A server
+C. A switch
+D. A client host
+答案：B（A server）
+【答案与解析】
+答案：B. 一台服务器
+A. 路由器：错误。路由器图标通常为带箭头/交叉箭头的圆柱形设备，与题图的机架式外观不符。
+B. 服务器：正确。按卷面答案，题图为带硬盘位、风扇与主板的机架式服务器，属端系统中的服务器设备。
+C. 交换机：错误（原解析误译为「一个开关」）。交换机图标是多端口扁平盒，且不会有机架式硬盘位，与题图不符。
+D. 客户端主机：错误。客户端主机通常是台式机/笔记本外形，不是机架式设备。
+综合解析：判据是设备外观与形态：机架式、多硬盘位、风扇与主板 → 服务器，故选 B。题目依赖图片，文档中图片未随文本导出，无法逐图复核，复习时请对照原图；A、C、D 分别是路由器、交换机、客户主机的典型外形。考点：网络边缘设备识别。
+解析：图中为机架式服务器（可见硬盘位、风扇和主板），因此选 server。
+6. In a 2025 smart-city deployment, an IoT team is given the network 10.20.0.0/16. They need at least 120 subnets, each supporting 200 hosts. Which subnet mask can they use?
+A. /20
+B. /21
+C. /25
+D. /23
+答案：D（/23）
+【答案与解析】
+答案：D. /23
+A. /20：错误。相对 /16 只借 4 位，可划分 2⁴=16 个子网，远少于要求的 120 个。
+B. /21：错误。借 5 位得 2⁵=32 个子网，仍不足 120 个。
+C. /25：错误。主机位只剩 7 位，2⁷−2=126 个可用地址，达不到每子网 200 台主机。
+D. /23：正确。借 7 位得 2⁷=128 ≥ 120 个子网，主机位 32−23=9 位，2⁹−2=510 ≥ 200 台主机，两项约束同时满足。
+综合解析：题干两个硬约束是「≥120 个子网」和「每子网 ≥200 台主机」。设从 /16 借 n 位：子网数 2ⁿ≥120 ⇒ n≥7；主机位 16−n，可用主机 2^(16−n)−2≥200 ⇒ n≤7。故 n=7，即 /23，选 D；A、B 子网数不够，C 主机数不够。考点：子网划分与前缀计算。
+解析：/23 借 7 位作子网号，可划分 2⁷ = 128 个子网（≥120）；主机位 9 位，可容纳 2⁹ − 2 = 510 台主机（≥200）。/25 只有 7 位主机位，仅 126 台主机，不满足要求。
+7. Which of the following is a function of the Physical Layer in the OSI model?
+A. Transmitting bits
+B. Routing packets
+C. Error correction
+D. Process management
+答案：A（Transmitting bits）
+【答案与解析】
+答案：A. 传输位
+A. Transmitting bits：正确。物理层在传输介质上透明地传送比特流，规定电平、接口、速率等机械与电气特性。
+B. Routing packets：错误。按目的 IP 选路并把分组从源送到目的是网络层功能。
+C. Error correction：错误。检错/纠错主要由数据链路层（FCS、ARQ）承担，物理层不解释帧结构。
+D. Process management：错误（原解析译作「流程管理」）。属于操作系统/应用进程管理范畴，与物理层无关。
+综合解析：题干问 OSI 物理层的功能。逐项归层：A 是物理层，B 是网络层，C 是链路层，D 属主机系统软件，故选 A。考点：OSI 各层职责。
+解析：物理层负责在传输介质上透明地传输比特流。路由属于网络层，差错控制主要属于数据链路层，进程管理属于应用/主机层面。
+8. At the current state of technological development, the most suitable communication medium for computer networks is (    ).
+A. fibre
+B. twisted pair
+C. bluetooth
+D. coax cable
+答案：A（fibre）
+【答案与解析】
+答案：A. fibre
+A. fibre：正确。光纤带宽大、衰减低、抗电磁干扰、传输距离远，是当前骨干与高速网络最适宜的介质。
+B. twisted pair：错误。双绞线带宽与距离受限、易受电磁干扰，多用于接入侧。
+C. bluetooth：错误。蓝牙是短距离低速率的无线个域网技术，不适合作为通用计算机网络的主要介质。
+D. coax cable：错误。同轴电缆带宽与抗干扰能力不及光纤，多用于早期局域网与 HFC 接入。
+综合解析：判据是带宽、抗干扰、衰减与可传输距离的综合表现。四项中光纤全面占优，故选 A；B、C、D 分别在带宽、距离或抗干扰上存在明显短板。考点：传输介质特性。
+解析：光纤带宽大、抗电磁干扰、传输距离远，是当前计算机网络（尤其骨干网）最适宜的传输介质。
+9. What does TCP stand for in computer networking?
+A. Transfer Control Protocol
+B. Transmission Connection Protocol
+C. Transport Connection Protocol
+D. Transmission Control Protocol
+答案：D（Transmission Control Protocol）
+【答案与解析】
+答案：D. 传输控制协议
+A. Transfer Control Protocol：错误。第一个词应为 Transmission（传输），不是 Transfer（转移）；原解析把 A 与 D 都译成「传输控制协议」，掩盖了这一差别。
+B. Transmission Connection Protocol：错误。第二个词应为 Control（控制），不是 Connection（连接）。
+C. Transport Connection Protocol：错误。两个词都不对，属缩写展开错误。
+D. Transmission Control Protocol：正确。TCP 的全称即传输控制协议，Transmission + Control。
+综合解析：题干问 TCP 的全称，逐词核对 Transmission Control Protocol 得 D；A、B、C 分别把 Transmission 换成 Transfer、把 Control 换成 Connection、或两处都错。考点：TCP 术语全称。
+解析：TCP 的全称是 Transmission Control Protocol（传输控制协议）。
+10. Which quality of service does the Network Layer guarantee?
+A. Minimum Loss of Packet
+B. Bandwidth
+C. Timing and Order
+D. Best effort
+答案：D（Best effort）
+【答案与解析】
+答案：D. 尽最大努力
+A. Minimum Loss of Packet：错误。IP 不承诺丢包率上限，拥塞时队列溢出即丢包。
+B. Bandwidth：错误。IP 不预留也不保证带宽，多条连接共享链路。
+C. Timing and Order：错误。IP 不保证时延上限，也不保证按序交付（各分组独立选路）。
+D. Best effort：正确。网络层（IP）只提供尽力而为服务：尽力交付，不保证带宽、时延、顺序与零丢包。
+综合解析：题干问网络层能保证哪项服务质量。IP 的服务模型是 best-effort，四项可能的服务保证（低丢包、带宽、时延与顺序）它都不提供，故选 D；A、B、C 都是把 QoS 保证安到 IP 上的概念错误。考点：IP 尽力而为服务模型。
+解析：IP 网络层提供“尽最大努力”（best-effort）服务，不保证带宽、时延、顺序或零丢包。
+11. In the internet, generally, an ISP shall get blocks of public IPv4 addresses from (    ).
+A. ICANN
+B. IEEE
+C. ISO
+D. CERNET
+答案：A（ICANN）
+【答案与解析】
+答案：A. 互联网名称与数字地址分配机构
+A. ICANN：正确。ICANN 统筹全球域名与 IP 地址资源，ISP 通过其授权的区域互联网注册机构（RIR）取得公网 IPv4 地址块。
+B. IEEE：错误。IEEE 制定 802 系列等电气与局域网标准，不分配 IP 地址块。
+C. ISO：错误。ISO 制定 OSI 参考模型等通用标准，不承担地址分配。
+D. CERNET：错误。中国教育和科研计算机网是一个具体运营的网络，不是全球地址分配机构。
+综合解析：判据是「谁负责公网 IPv4 地址块的顶层分配」。答案是 ICANN/RIR 体系；IEEE、ISO 是标准组织，CERNET 是具体网络，故选 A。考点：互联网地址分配与治理组织。
+解析：ICANN 负责全球 IP 地址和域名的顶层分配，ISP 通过区域互联网注册机构（RIR）从 ICANN 体系获得公网 IPv4 地址块。
+12. Which one below belongs to a wireless network technology?
+A. 802.11 b/g/n
+B. DSLAM
+C. Fiber
+D. HFC
+答案：A（802.11 b/g/n）
+【答案与解析】
+答案：A. 802.11b/g/n
+A. 802.11 b/g/n：正确。IEEE 802.11 系列是无线局域网（Wi-Fi）标准，属无线网络技术。
+B. DSLAM：错误。DSL 接入复用器是局端有线宽带设备，基于电话铜线，不是无线技术。
+C. Fiber：错误（原解析误译为「纤维」）。光纤是导引型有线传输介质。
+D. HFC：错误（原解析误译为「氢氟碳化合物」）。混合光纤同轴是有线接入网技术。
+综合解析：判据是「是否通过自由空间电磁波传送」。802.11 b/g/n 属 Wi-Fi 无线标准；DSLAM、光纤、HFC 都依赖实体线缆，故选 A。考点：无线与有线接入技术。
+解析：802.11 b/g/n 是 IEEE 无线局域网（Wi-Fi）标准。DSLAM、光纤、HFC 都属于有线接入技术。
+13. CNNIC is for
+A. China Internet Network Information City
+B. Center of the Internet Network Information in China
+C. China Internet Network Information Center
+D. China Internet Network IP Center
+答案：C（China Internet Network Information Center）
+【答案与解析】
+答案：C. 中国互联网络信息中心
+A. China Internet Network Information City：错误。末词应为 Center（中心），写成 City（城市）与 CNNIC 的 C 不对应。
+B. Center of the Internet Network Information in China：错误。虽可意译成「中国互联网络信息中心」，但词序与官方英文名称不符，CNNIC 的首字母序列对不上，属全称记忆偏差。
+C. China Internet Network Information Center：正确。这是 CNNIC 的官方英文全称，五个首字母恰好对应 C-N-N-I-C。
+D. China Internet Network IP Center：错误。把 Information 换成 IP，缩写与官方名称都不符。
+综合解析：判据是「全称逐词 + 首字母与 CNNIC 对齐」。只有 China Internet Network Information Center 同时满足，故选 C；A、D 用词错误，B 词序错误。考点：互联网治理机构与全称。
+解析：CNNIC 的全称是 China Internet Network Information Center（中国互联网络信息中心）。
+14. If Rs < Rc, what is average end-end throughput?
+
+A. 0
+B. Rs+Rc
+C. Rc
+D. Rs
+答案：D（Rs）
+【答案与解析】
+答案：D. Rs
+A. 0：错误。两段链路都可用，吞吐量不为零；0 只在链路完全失效时成立。
+B. Rs+Rc：错误。串联链路的吞吐量由最慢一段决定，不能把两段速率相加。
+C. Rc：错误。题干给出 Rs < Rc，取较大的 Rc 忽略了瓶颈约束。
+D. Rs：正确。端到端吞吐量 = min(Rs, Rc)，由 Rs < Rc 得 Rs。
+综合解析：一条数据流要依次经过速率 Rs 与 Rc 的两段链路，持续吞吐量受限于较小的那段，即 min(Rs,Rc)=Rs，故选 D；A 无依据、B 把串联当并联、C 取了非瓶颈值。考点：瓶颈链路与吞吐量。
+解析：端到端吞吐量由瓶颈链路决定，即 min(Rs, Rc)。因为 Rs < Rc，所以平均吞吐量约为 Rs。
+15. Hosts A and B are directly connected with a 100 Mbps link. There is one TCP connection between the two hosts, and Host A is sending Host B an enormous file over this connection. Host A can send its application data into its TCP socket at a rate as high as 120 Mbps but Host B can read out of its TCP receive buffer at a maximum rate of 50 Mbps. On average, the long-term rate at which Host A sends data to Host B as part of this connection is about (    ).
+A. 100Mbps
+B. 25Mbps
+C. 120Mbps
+D. 50Mbps
+答案：D（50Mbps）
+【答案与解析】
+答案：D. 50Mbps
+A. 100 Mbps：错误。这是链路容量，只是上限；接收方读取速率更低，才是真正的瓶颈。
+B. 25 Mbps：错误。没有任何条件要求再除以 2，属凭空折半的计算偏差。
+C. 120 Mbps：错误。应用注入速率超过 100 Mbps 链路容量，且接收方只能读 50 Mbps，物理上不可能达到。
+D. 50 Mbps：正确。TCP 流量控制使长期发送速率受限，取 min(应用 120, 链路 100, 接收方 50) = 50 Mbps。
+综合解析：题干给出三个速率，长期速率由三者中最小的「接收方应用层读取速率」决定（接收缓冲区满后接收窗口收敛），故为 50 Mbps。A 只看链路、C 只看发送端、B 无依据，故选 D。考点：TCP 流量控制与瓶颈分析。
+解析：TCP 流量控制受接收窗口限制。接收端应用最多以 50 Mbps 读取数据，长期来看发送速率被限制在约 50 Mbps；链路 100 Mbps 和应用产生速率 120 Mbps 都不是瓶颈。
+  二、多选题（10 题，共 20 分）
+16. In terms of the range, computer network can be classified into:
+A. PAN
+B. MAN
+C. WAN
+D. LAN
+答案：A、B、C、D（PAN；MAN；WAN；LAN）
+解析：按覆盖范围由小到大可分为个人区域网（PAN）、局域网（LAN）、城域网（MAN）和广域网（WAN）。
+17. The architecture of the device marked “Cisco RV016 10/100 VPN Router” contains:
+A. Switching fabrics
+B. Output ports
+C. Routing processor
+D. Input ports
+答案：A、B、C、D（Switching fabrics；Output ports；Routing processor；Input ports）
+【答案与解析】
+答案：A、B、C、D（交换结构；输出端口；路由处理器；输入端口）
+A. Switching fabrics：正确。交换结构把分组从输入端口搬到对应输出端口，是路由器内部的核心互连部件。
+B. Output ports：正确。输出端口负责缓存、调度并把分组发送到出链路。
+C. Routing processor：正确。路由处理器运行路由协议、维护转发表，属控制平面。
+D. Input ports：正确。输入端口完成接收、查表并决定输出端口，是转发的入口。
+综合解析：路由器通用体系结构由输入端口、交换结构、输出端口、路由处理器四部分构成，题给四项全部属于其中，故答案为 ABCD。原解析只判 A 正确，与卷面答案矛盾，已更正；常见漏选是只算端口而忽略交换结构或路由处理器。考点：路由器体系结构。
+解析：路由器体系结构包括输入端口、交换结构（switching fabric）、输出端口和路由处理器，四者均属于其组成部分。
+18. Which of the following are characteristics of the TCP protocol?
+A. Congestion control
+B. Connection-oriented
+C. Traffic control
+D. Unreliable
+答案：A、B、C（Congestion control；Connection-oriented；Traffic control）
+【答案与解析】
+答案：A、B、C（拥塞控制；面向连接；流量控制）
+A. Congestion control：正确。TCP 通过 cwnd 与慢启动、拥塞避免等机制根据网络拥塞调节发送速率。
+B. Connection-oriented：正确。TCP 数据传输前需三次握手建立连接，维护连接状态。
+C. Traffic/Flow control：正确（原解析误译为「交通管制」）。TCP 用接收窗口做流量控制，防止发送方淹没接收方。
+D. Unreliable：错误。TCP 通过序号、确认与重传提供可靠按序交付；「不可靠」是 UDP 的特征，属概念混淆。
+综合解析：判据是 TCP 的核心机制：面向连接、可靠、按序，并具备流量控制与拥塞控制。A、B、C 都符合；D 把 UDP 的性质安到 TCP 上，故不选。原解析只判 A 正确，与卷面答案 A、B、C 不符，已更正。考点：TCP 特性。
+解析：TCP 是面向连接的可靠传输协议，具有流量控制、拥塞控制、确认重传等机制；“不可靠”是 UDP 的特征。
+19. The Network Layer in TCP/IP stack is formed with (    ).
+A. Data Plane
+B. Payload Plane
+C. Header Plane
+D. Control Plane
+答案：A、D（Data Plane；Control Plane）
+【答案与解析】
+答案：A、D（数据平面；控制平面）
+A. Data Plane：正确。数据平面负责每个到达分组的查表与转发（逐包处理），是网络层的主要功能之一。
+B. Payload Plane：错误（原解析误译为「有效载荷飞机」）。网络层没有这一平面的划分，属臆造概念。
+C. Header Plane：错误（原解析误译为「标题平面」）。同样不是网络层的标准划分，属臆造概念。
+D. Control Plane：正确。控制平面运行路由协议、计算并维护转发表，决定分组该走哪条路。
+综合解析：网络层按功能划分为数据平面（转发）与控制平面（路由），故 A、D 正确；B、C 是按首部/载荷字面拼出的名称，不是标准平面。原解析只取 A，与卷面答案矛盾，已更正。考点：网络层数据平面与控制平面。
+解析：网络层可划分为数据平面（负责逐包转发）和控制平面（负责路由选择），二者共同构成网络层功能。
+20. How does a host get IP address?
+A. hard-coded
+B. through DHCP
+C. through FTTH
+D. through CSMA/CA
+答案：A、B（hard-coded；through DHCP）
+【答案与解析】
+答案：A、B（hard-coded；through DHCP）
+A. hard-coded：正确。管理员可在主机上静态手工配置 IP 地址、掩码与网关。
+B. through DHCP：正确。DHCP 通过四步交互自动下发 IP 等配置，是最常见的动态方式。
+C. through FTTH：错误。FTTH 是光纤到户的物理接入方式，只提供链路，不分配 IP，属层次混淆。
+D. through CSMA/CA：错误。CSMA/CA 是无线局域网的介质访问控制协议，与地址配置无关。
+综合解析：判据是「该机制是否给主机配置 IP」。静态配置与 DHCP 满足；FTTH 属接入介质、CSMA/CA 属 MAC 层，都不产生 IP 配置，故选 A、B。原解析只判 A 正确，与卷面答案矛盾，已更正。考点：主机地址配置方式。
+解析：主机 IP 可静态手工配置（hard-coded），也可通过 DHCP 动态获取。FTTH 是光纤接入方式，CSMA/CA 是无线 MAC 协议，均不负责分配 IP。
+21. Which of the fields below are in a UDP segment header?
+A. Length
+B. Source port number
+C. Payload
+D. Checksum
+答案：A、B、D（Length；Source port number；Checksum）
+【答案与解析】
+答案：A、B、D（Length；Source port number；Checksum）
+A. Length：正确。UDP 长度字段给出首部加数据的总字节数。
+B. Source port number：正确。源端口号用于接收方回复与解复用。
+C. Payload：错误。有效载荷是首部之后承载的应用数据，不属于首部字段，题干限定 in a UDP segment header，属概念错位。
+D. Checksum：正确。16 位校验和用于检测 UDP 报文段在传输中是否出错。
+综合解析：UDP 首部固定 4 个字段共 8 字节：源端口、目的端口、长度、校验和。A、B、D 都在其中；C 是首部之后的数据部分，故选 A、B、D。原解析只判 A 正确，与卷面答案矛盾，已更正。考点：UDP 首部结构。
+解析：UDP 首部只有 4 个字段：源端口、目的端口、长度、校验和，共 8 字节。Payload 是首部之后的数据，不属于首部字段。
+22. Which protocols below handle the process-process data transfer?
+A. SMTP
+B. TCP
+C. PPPoE
+D. UDP
+答案：B、D（TCP；UDP）
+【答案与解析】
+答案：B、D（TCP；UDP）
+A. SMTP：错误。SMTP 是应用层邮件协议，运行在 TCP 之上，本身不负责进程到进程的数据交付。
+B. TCP：正确。TCP 把应用消息封装成报文段，提供进程到进程的可靠字节流。
+C. PPPoE：错误。PPPoE 是链路层（以太网上承载 PPP）的封装协议，工作在相邻节点之间。
+D. UDP：正确。UDP 把应用消息封装成数据报，提供进程到进程的无连接交付。
+综合解析：判据是「运输层协议 + 提供进程到进程的数据交付」。TCP、UDP 都满足；SMTP 属应用层、PPPoE 属链路层，故选 B、D。原解析只判 B 正确，与卷面答案矛盾，已更正。考点：运输层服务与协议归属。
+解析：传输层的 TCP 和 UDP 提供进程到进程（process-to-process）的数据传输。SMTP 是应用层协议，PPPoE 工作在链路层。
+23. Which one(s) has the same meaning in computer networks with Best-effort?
+A. Non-guaranteed
+B. QoS
+C. Max-effort
+D. 尽力而为
+答案：A、D（Non-guaranteed；尽力而为）
+【答案与解析】
+答案：A、D（Non-guaranteed；尽力而为）
+A. Non-guaranteed：正确。best-effort 不承诺带宽、时延、丢包率，等价于「非保证」服务。
+B. QoS：错误。QoS 恰恰要求提供带宽、时延、抖动等保证，与 best-effort「不保证」方向相反，属概念对立错误。
+C. Max-effort：错误（按本卷答案）。它是照 best-effort 字面仿造的词，本卷不列为同义项；注意另一份题库把 Max-effort 计入同义项，两处口径不同，答题以本卷答案 A、D 为准。
+D. 尽力而为：正确。这是 best-effort 的标准中文译名。
+综合解析：判据是「是否表达不提供保证、只尽力交付」。A 的 Non-guaranteed 与 D 的中文译名都符合；B 的 QoS 方向相反，C 在本卷口径下不是标准同义表述，故选 A、D。原解析只判 A 正确，与卷面答案矛盾，已更正。考点：尽力而为服务模型。
+解析：Best-effort 即“尽最大努力”，等价于非保证（non-guaranteed）服务，不提供带宽、时延、丢包等 QoS 保证；“尽力而为”是其中文表述。
+24. Which application(s) is(are) sensitive to packet loss?
+A. web
+B. email
+C. Zoom online lecture
+D. Wechat Voice Call
+答案：C、D（Zoom online lecture；Wechat Voice Call）
+【答案与解析】
+答案：C、D（Zoom online lecture；Wechat Voice Call）
+A. web：错误。Web 属弹性应用，靠 TCP 重传补齐丢失数据，丢包只增加时延、不破坏内容完整性，按本卷口径不算丢包敏感。
+B. email：错误。电子邮件要求完整无误但可容忍时延，同样由 TCP 重传兜底，不属实时丢包敏感业务。
+C. Zoom online lecture：正确。实时音视频解码依赖连续到达，丢包直接造成花屏、卡顿，重传往往来不及，属丢包敏感。
+D. Wechat Voice Call：正确。语音通话同样无法等待重传，丢包会直接造成声音断续，属丢包敏感。
+综合解析：判据是「丢失的分组能否靠重传补回而不影响体验」。实时音视频（C、D）不能，故敏感；Web/Email 是弹性业务，TCP 重传可保证完整性，只牺牲时延，故选 C、D。原解析只判 C 正确，与卷面答案矛盾，已更正。考点：应用对丢包/时延的敏感性。
+解析：Zoom 在线课堂、微信语音等实时音视频业务对丢包敏感，丢包会直接造成卡顿、花屏或声音断续。Web、Email 属于弹性应用，依靠 TCP 重传保证完整性，对少量丢包不敏感。
+25. Which one(s) about MAC address is correct?
+A. MAC address allocation is administered by ICANN
+B. Generally in hexadecimal (base 16) notation
+C. It is a six-byte address
+D. NIC manufacturer buys portion of MAC address space
+答案：B、C、D（Generally in hexadecimal (base 16) notation；It is a six-byte address；NIC manufacturer buys portion of MAC address space）
+【答案与解析】
+答案：B、C、D（十六进制表示；6 字节地址；厂商购买地址空间）
+A. MAC 地址分配由 ICANN 管理：错误。MAC 地址前 24 位 OUI 由 IEEE 分配给网卡厂商；ICANN 管的是域名与 IP 地址资源，属职责概念错误。
+B. 一般用十六进制表示：正确。48 位地址通常写成 12 个十六进制数字（如 00-1A-2B-3C-4D-5E）。
+C. 是 6 字节地址：正确。48 bit = 6 byte（3 字节 OUI + 3 字节厂商序列号）。
+D. NIC 厂商购买部分 MAC 地址空间：正确。厂商向 IEEE 申请 OUI 前缀，再自行分配后 24 位。
+综合解析：判据是 MAC 地址的三个标准事实——48 位/6 字节、十六进制书写、OUI 由 IEEE 分配给厂商，故 B、C、D 正确；A 把 IP/域名的管理机构 ICANN 错安到 MAC 上。原解析只判 B 正确，与卷面答案矛盾，已更正。考点：MAC 地址结构与分配。
+解析：MAC 地址为 48 位（6 字节），通常用十六进制表示；其前 24 位 OUI 由 IEEE 分配给网卡厂商，厂商购买地址空间。ICANN 主要负责 IP 地址和域名，不直接管理 MAC 地址。
+  三、填空题（10 题，共 20 分）
+26. Consider the three subnets in the diagram below. What is the maximum # of IP in the 223.1.3/29 network? (ONO)
+
+答案：8
+【答案与解析】
+答案：8
+解题思路：/29 表示前 29 位为网络前缀，主机位 = 32−29 = 3 位，地址总数 2³ = 8 个（含网络地址与广播地址）。题干问 maximum # of IP，即地址块总量，取 8；若问可用主机数才是 8−2 = 6。易错：填 6 是混淆地址总数与可用主机数，填 3 是把主机位数当成地址数。
+解析：/29 的主机位为 32 − 29 = 3 位，地址总数为 2³ = 8 个（其中网络地址和广播地址各 1 个，可用主机地址 6 个）。题目问“maximum # of IP”，取 8。
+27. Two key network core functions are routing and (    ). (OWO)
+答案：forwarding
+解析：网络核心的两大功能是路由（routing，确定路径）和转发（forwarding，把分组从输入端口送到合适的输出端口）。
+28. The MAC address is a (    )-bit address. (ONO)
+答案：48
+解析：MAC 地址长度为 48 位，即 6 个字节，通常写成 12 个十六进制数字。
+29. As was discussed, the Internet identifier that can be used as an analogy to a home address is the (    ) address. （提示：英文术语缩写）
+答案：IP
+解析：IP 地址类似于家庭住址，用于在网络中标识主机/接口的位置；MAC 地址则更像身份证号。
+30. Please use dotted decimal notation to write this IP address.
+11011111 00000001 00001010 00000101
+答案：223.1.10.5
+解析：逐字节换算：11011111 = 223，00000001 = 1，00001010 = 10，00000101 = 5，故为 223.1.10.5。
+31. Suppose users share a 2 Mbps link. Also suppose each user transmits continuously at 500 kbps when transmitting, but each user transmits only 20 percent of the time. Suppose there are 6 users, the fraction of time during which the queue grows is: (    )（提示：仅填写数值，非百分比）
+答案：0.0016
+解析：每个用户 0.5 Mbps，链路 2 Mbps，只有 5 个或 6 个用户同时活跃时队列才会增长。P = C(6,5)(0.2)⁵(0.8) + (0.2)⁶ = 0.001536 + 0.000064 = 0.0016（即 0.16%）。
+32. 192.168.1.1/26 indicates that the subnet mask is (    ). (dotted-decimal)
+答案：255.255.255.192
+解析：/26 表示前 26 位为网络位，掩码为 11111111.11111111.11111111.11000000，即 255.255.255.192。
+33. Under a circuit-switching scenario, each user requires 20 Mbps. What is the maximum number of users that can be supported on a 150 Mbps link? (ONO)
+答案：7
+解析：电路交换需要独占带宽，150 ÷ 20 = 7.5，向下取整，最多支持 7 个用户。
+34. Consider sending a 2200-byte IP datagram into a link that has an MTU of 700 bytes. How many fragments are generated?
+答案：4
+解析：IP 首部 20 字节，每片最大数据 = 700 − 20 = 680 字节（680 是 8 的倍数）。2200 − 20 = 2180 字节数据，2180 = 680×3 + 140，故生成 4 片。
+35. How many bytes are there in a typical IP header? （提示：填写阿拉伯数字）
+答案：20
+解析：IPv4 首部固定部分为 20 字节；若包含选项字段，首部长度可变，但“typical”通常指无选项的 20 字节。
+  四、连线题（1 题，共 5 分）
+36. Match each concept below with the TCP/IP Layer that it primarily operates at or related to.
+第 1 组：1. Router    2. DNS    3. TCP    4. Fiber    5. Switch
+第 2 组：A. Application Layer    B. Physical Layer    C. Data Link Layer    D. Transport Layer    E. Network Layer
+[表格]
+  | 概念 | 所属 TCP/IP 层次
+  | Router | E. Network Layer
+  | DNS | A. Application Layer
+  | TCP | D. Transport Layer
+  | Fiber | B. Physical Layer
+  | Switch | C. Data Link Layer
+答案：1—E；2—A；3—D；4—B；5—C
+【答案与解析】
+答案：1—E；2—A；3—D；4—B；5—C
+匹配思路：先给每个概念定位所属层次，再与第二组选项一一对应。Router 按 IP 地址转发分组 → 网络层 E；DNS 是为应用提供名字解析的服务 → 应用层 A；TCP 是运输层协议 → D；Fiber 是承载比特的物理介质 → 物理层 B；Switch 按 MAC 地址转发帧 → 数据链路层 C。易错：把 Router 归到链路层（混淆转发依据）、把 DNS 归到网络层（混淆名字服务与选址）。
+解析：Router 工作在网络层，DNS 是应用层服务，TCP 是传输层协议，Fiber 是物理层传输介质，Switch 是数据链路层设备。
+  五、分录题（8 题，共 40 分）
+37. You are going to visit the NEUQ homepage website with the Firefox browser via a Fiber, and please answer the following questions.
+【答案与解析】
+答案：1. T；2. 80；3. F；4. F；5. F
+整体解题思路：逐问定位知识点。① www.neuq.edu.cn 是站点域名 → T；② HTTP 默认熟知端口为 80（HTTPS 才是 443）；③ 源 IP 地址写在 IP 首部，TCP 首部只有端口号 → F；④ FCS 是帧尾（trailer）的校验字段，不在帧首部 → F；⑤ HTTP 基于 TCP 可靠传输，不用 UDP → F。易错：把 80 记成 443、把 FCS 当成首部字段、或误以为 IP 地址封装在 TCP 首部里。
+第 1 问答案：T
+第 2 问答案：80
+第 3 问答案：F
+第 4 问答案：F
+第 5 问答案：F
+1. The website is www.neuq.edu.cn  (    )  (T/F)
+2. The destination port number is  (    )  (ONO)
+3. The Source IP Address is encapsulated in the TCP header  (    )  (T/F)
+4. The Frame Check Sequence is encapsulated in the Frame Header  (    )  (T/F)
+5. HTTP and UDP will be used to get the base file from the server  (    )  (T/F)
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | T | 第 2 空 | 80
+  | 第 3 空 | F | 第 4 空 | F
+  | 第 5 空 | F | — | —
+
+答案：1—T；2—80；3—F；4—F；5—F
+解析：www.neuq.edu.cn 是网站域名；HTTP 默认目的端口为 80（HTTPS 才是 443）；源 IP 地址封装在 IP 首部，不在 TCP 首部；FCS 位于帧尾（trailer）而不是帧首部；HTTP 使用 TCP，不使用 UDP。
+38. A packet of 10,000 bits is sent from Host A to Server B through one router.
+【答案与解析】
+答案：1. 2000；2. 250；3. 1；4. 3.5；5. T
+整体解题思路：统一单位后按四步计算。Link1 发送时延 = 10⁴ bit ÷ 5×10⁶ bps = 2 ms = 2000 μs；每段传播时延 = 5×10⁴ m ÷ 2×10⁸ m/s = 250 μs；Link2 发送时延 = 10⁴ ÷ 10⁷ = 1 ms；存储转发下总时延 = 2 + 0.25 + 1 + 0.25 = 3.5 ms；两段中 Link1 速率更低，是瓶颈 → T。易错：漏掉任一传播时延、把 2000 μs 当成 2000 ms、或认为速率更高的 Link2 才是瓶颈。
+第 1 问答案：2000
+第 2 问答案：250
+第 3 问答案：1
+第 4 问答案：3.5
+第 5 问答案：T
+• Link 1 (A → Router)：rate 5 Mbps，distance 50 km
+• Link 2 (Router → B)：rate 10 Mbps，distance 50 km
+• 传播速度：2 × 10⁸ m/s
+• 路由器采用存储转发（store-and-forward）
+• 忽略处理时延与分片
+1. The transmission delay on Link 1 is: (    ) μs
+2. The propagation delay on Link 2 is: (    ) μs
+3. The transmission delay on Link 2 is: (    ) ms
+4. The total end-to-end delay is: (    ) ms
+5. Link 1 is the bottleneck link for this situation  (    ) (T/F)
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | 2000 | 第 2 空 | 250
+  | 第 3 空 | 1 | 第 4 空 | 3.5
+  | 第 5 空 | T | — | —
+
+答案：1—2000；2—250；3—1；4—3.5；5—T
+解析：发送时延 = 10⁴ bit ÷ 5×10⁶ bps = 2×10⁻³ s = 2000 μs；传播时延 = 5×10⁴ m ÷ 2×10⁸ m/s = 2.5×10⁻⁴ s = 250 μs；Link 2 发送时延 = 10⁴ ÷ 10⁷ = 1 ms；总时延 = 2 + 0.25 + 1 + 0.25 = 3.5 ms。Link 1 速率更低，是瓶颈链路。
+39. A university router receives five packets. The routing table is:
+[表格]
+  | 目的网络 | 下一跳
+  | 192.0.0.0/8 | R1
+  | 192.168.0.0/16 | R2
+  | 192.168.10.0/24 | R3
+  | 192.168.10.55/32 | R4
+  | 0.0.0.0/0 | R0
+【答案与解析】
+答案：1. R1；2. R0；3. R3；4. R3；5. R2
+整体解题思路：按最长前缀匹配逐条比对（192.0.0.0/8→R1，192.168.0.0/16→R2，192.168.10.0/24→R3，192.168.10.55/32→R4，默认→R0）。192.50.10.5 只命中 /8 → R1；8.8.8.8 无匹配 → R0；192.168.10.54 与 .77 都命中 /16 与 /24，取更长的 /24 → R3（/32 只覆盖 .55 这一个地址）；192.168.22.3 只命中 /16 → R2。易错：把 .54/.77 误送到 /32 的 R4，或忽略默认路由。
+第 1 问答案：R1
+第 2 问答案：R0
+第 3 问答案：R3
+第 4 问答案：R3
+第 5 问答案：R2
+
+1. 192.50.10.5 → (    )
+2. 8.8.8.8 → (    )
+3. 192.168.10.54 → (    )
+4. 192.168.10.77 → (    )
+5. 192.168.22.3 → (    )
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | R1 | 第 2 空 | R0
+  | 第 3 空 | R3 | 第 4 空 | R3
+  | 第 5 空 | R2 | — | —
+
+答案：1—R1；2—R0；3—R3；4—R3；5—R2
+解析：按最长前缀匹配：192.50.10.5 只匹配 192.0.0.0/8 → R1；8.8.8.8 无匹配 → 默认路由 R0；192.168.10.54 与 .77 均匹配 /16 和 /24，最长前缀 /24 → R3（/32 只覆盖 .55）；192.168.22.3 只匹配 /16 → R2。
+40. Website screenshot and CMD output are shown below. A host is visiting the NEU server. Given the experiment result, please answer the questions below:
+【答案与解析】
+答案：1. 25；2. NAT；3. F；4. F；5. 22.34.56.88
+整体解题思路：从 ipconfig 与 ping 输出逐项取数。掩码 255.255.255.128 = /25 → 25；私网 10.15.44.229 与公网 121.22.88.8 之间做转换的是 NAT；服务器发回的分组源地址是服务器 22.34.56.88，121.22.88.8 是目的地址，故第 3 问 F；完整 MAC 是 6 字节 70-B5-E8-2E-D8-08，2E-D8-08 只是后 3 字节，第 4 问 F；主机发往服务器的目的地址为 22.34.56.88。易错：把源/目的写反、把 MAC 后三字节当成完整地址。
+第 1 问答案：25
+第 2 问答案：NAT
+第 3 问答案：F
+第 4 问答案：F
+第 5 问答案：22.34.56.88
+
+C:\Users\SSTC>ipconfig -all
+   IPv4 Address . . . . . . . . . . . . : 10.15.44.229
+   Subnet Mask  . . . . . . . . . . . . : 255.255.255.128
+   Physical Address . . . . . . . . . : 70-B5-E8-2E-D8-08
+
+C:\Users\SSTC>ping www.neu.edu.cn
+正在 Ping www.neu.edu.cn [22.34.56.88] 具有 32 字节的数据
+1. The host IP address can be expressed as 10.15.44.229/(    )  （ONO，阿拉伯数字）
+2. The (    ) protocol is used to transform the IP addresses (translate private/public IP address) in this transmission  （OWO，协议缩写）
+3. The Source address of the packet FROM the server is 121.22.88.8  （T/F）
+4. The MAC Address is 2E-D8-08  （T/F）
+5. The Destination address of the packet FROM the host is (    )  （点分十进制，不含前缀）
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | 25 | 第 2 空 | NAT
+  | 第 3 空 | F | 第 4 空 | F
+  | 第 5 空 | 22.34.56.88 | — | —
+
+答案：1—25；2—NAT；3—F；4—F；5—22.34.56.88
+解析：子网掩码 255.255.255.128 对应 /25；NAT 完成私有地址 10.15.44.229 与公网地址 121.22.88.8 的转换；服务器发往主机的分组源地址是服务器地址 22.34.56.88，121.22.88.8 是目的地址；完整 MAC 为 70-B5-E8-2E-D8-08，2E-D8-08 只是后 3 字节；主机发往服务器的分组目的地址为 22.34.56.88。
+41. In a university network, a host sends a single IPv4 datagram with a payload of 2600 bytes. The path MTU is 620 bytes, and the IPv4 header is 20 bytes. The datagram must be fragmented. Please fill in the following fields for the fragments with one number only:
+1. The More Fragments (MF) flag of the 2nd fragment is: (    )
+2. The Fragment Offset of the second fragment is: (    )
+3. The payload size carried by the 3rd fragment is: (    ) bytes
+4. The starting byte position (relative to original payload) of the 1st fragment is: (    )
+5. The payload size of the last fragment generated from this datagram is: (    ) bytes
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | 1 | 第 2 空 | 75
+  | 第 3 空 | 600 | 第 4 空 | 0
+  | 第 5 空 | 200 | — | —
+
+答案：1—1；2—75；3—600；4—0；5—200
+解析：每片最大数据 = 620 − 20 = 600 字节（600 是 8 的倍数）。2600 = 600×4 + 200，共 5 片。第 2 片之后仍有分片，MF = 1；片偏移以 8 字节为单位，600/8 = 75；第 3 片携带 600 字节；第 1 片从原负载第 0 字节开始；最后一片为 200 字节。
+整体解题思路：先按 MTU 求每片最大数据 = 620 − 20 = 600 字节，且 600 能被 8 整除，可直接作为片数据的上限。原负载 2600 = 600×4 + 200，故共分 5 片，前 4 片各带 600 字节、最后一片带 200 字节。片偏移以 8 字节为单位：第 1 片 0、第 2 片 600/8 = 75、第 3 片 1200/8 = 150……除最后一片外 MF 都要置 1。易错：忘记减去 20 字节 IP 首部（会算成 620 字节/片）、把片偏移直接写成字节数 600、或误以为第 2 片之后没有分片而把 MF 写成 0。
+42. The figure shows a pair of RDT sender and receiver. Answer the following questions about the events labelled ①–⑤ in the figure. Each answer is a number, a packet name OR T/F. （请勿在 pkt/ack 与数字之间填写空格）
+【答案与解析】
+答案：1. F；2. F；3. pkt4；4. F；5. T
+整体解题思路：先由图示判定协议类型再逐问作答。窗口标号 0~3 共 4 个，N=4，故①「N=3」为 F；②是 ack0，⑤是超时重发的 pkt2，二者不同 → F；③在收到 ack1、窗口前移后发送新数据 pkt4；④是重复 ack1，GBN 不做快速重传，需等 pkt2 超时 → F；接收方丢弃乱序 pkt3 并重发 ack1，是 GBN 的累积确认行为 → T。易错：把 TCP 的快速重传机制安到 GBN 上。
+第 1 问答案：F
+第 2 问答案：F
+第 3 问答案：pkt4
+第 4 问答案：F
+第 5 问答案：T
+
+1. The sender window size N (shown as ①) is 3  (    )  (T/F)
+2. The packet of ② and ⑤ are the same  (    )  (T/F)
+3. Which data packet will be sent at event ③? (    )。（请输入 ack0～ackN 或 pkt0～pktN）
+4. At event ④, the sender will fast-retransmit pkt1 immediately  (    )  (T/F)
+5. The figure shows a Go-Back-N process.  (    )  (T/F)
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | F | 第 2 空 | F
+  | 第 3 空 | pkt4 | 第 4 空 | F
+  | 第 5 空 | T | — | —
+
+答案：1—F；2—F；3—pkt4；4—F；5—T
+解析：窗口中标出的编号为 0～3，共 4 个，故 N = 4；②是 ack0，⑤是超时后重发的 pkt2，二者不同；③是在收到 ack1、窗口前移后发送的新数据 pkt4；④是重复 ack1，GBN 不据此快速重传 pkt1，而是等待 pkt2 超时；接收端丢弃乱序到达的 pkt3 并重发 ack1，说明是 Go-Back-N。
+43. Consider the network shown in the figure below, where edge weights are link costs. Router u runs Dijkstra’s link-state routing algorithm to compute the least-cost paths to all other routers. Fill in the blanks with a number, a single router name, or T/F.
+【答案与解析】
+答案：1. 2；2. 1；3. x；4. y；5. T
+整体解题思路：以 u 为源运行 Dijkstra，每轮把当前距离最小的节点加入已确定集合并松弛其邻居，依次得到 x(1)、v(2)、y(2)、w(3)、z(4)。因此 u→v = 2、u→x = 1；u→y 的最短路为 u-x-y（代价 2），u 之后的下一跳是 x；u→z 经 u-x-y-z（代价 4），z 的前一跳是 y；u→y 确为 2 → T。易错：只按直连边选路、或把「u 之后的下一跳」与「z 之前的一跳」写反。
+第 1 问答案：2
+第 2 问答案：1
+第 3 问答案：x
+第 4 问答案：y
+第 5 问答案：T
+
+1. The least-cost distance from u to v after the algorithm is: (    )  (One Number Only)
+2. The least-cost distance from u to x after the algorithm is: (    )  (One Number Only)
+3. On the shortest path from u to y, the router on the path right after u is: (    )  (One Letter Only)
+4. On the shortest path from u to z, the router just before z is: (    )  (One Letter Only)
+5. The least-cost distance from u to y after the algorithm is 2: (    )  (T/F)
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | 2 | 第 2 空 | 1
+  | 第 3 空 | x | 第 4 空 | y
+  | 第 5 空 | T | — | —
+
+答案：1—2；2—1；3—x；4—y；5—T
+解析：以 u 为源运行 Dijkstra：依次确定 x(1)、v(2)、y(2)、w(3)、z(4)。u→v 最短路为直达，代价 2；u→x 直达，代价 1；u→y 经 u-x-y，代价 2，故 u 之后的下一跳是 x；u→z 经 u-x-y-z，代价 4，z 之前是 y；u→y 的最短距离确为 2。
+44. In a smart-campus core router, packets are scheduled using a strict priority scheduling algorithm. Packets marked with H belong to the high-priority queue, while packets marked with L belong to the low-priority queue. All packets require approximately the same transmission time. Based on the scheduling example shown in the figure, fill in the blanks with a packet name (chosen from {H1, L2, H3, H4, L5}) or T/F.
+【答案与解析】
+答案：1. H1；2. H3；3. H4；4. L5；5. F
+整体解题思路：严格优先级调度下，只要高优先级队列非空就先服务高优先级分组。H1 到达即服务；服务期间 L2、H3 到达，优先服务 H3；H4 在 H3 服务期间到达，接着服务 H4；至此 C 是第 3 个离开的分组；之后才轮到 L2，链路空闲后 L5 到达并被服务。故顺序 H1 → H3 → H4 → L2 → L5，C 时刻 L2 仍在系统中，「无其他分组」为 F。易错：按到达顺序先服务 L2，或误以为会抢占正在发送的分组。
+第 1 问答案：H1
+第 2 问答案：H3
+第 3 问答案：H4
+第 4 问答案：L5
+第 5 问答案：F
+
+1. The 1st packet that departs is: (    )
+2. The 2nd packet that departs is: (    )
+3. The packet that departs at C is: (    )
+4. The last packet that departs is: (    )
+5. T/F: At departure time C, there are no other packets left in the system. (    )
+[表格]
+  | 空 | 答案 | 空 | 答案
+  | 第 1 空 | H1 | 第 2 空 | H3
+  | 第 3 空 | H4 | 第 4 空 | L5
+  | 第 5 空 | F | — | —
+
+答案：1—H1；2—H3；3—H4；4—L5；5—F
+解析：严格优先级下，H1 到达后立即服务；L2、H3 在 H1 服务期间到达，H1 结束后优先服务高优先级的 H3；H4 在 H3 服务期间到达，H3 结束后服务 H4；随后才服务低优先级的 L2；链路空闲后 L5 到达并被服务。因此顺序为 H1 → H3 → H4 → L2 → L5，C 为第 3 个离开的 H4；C 时刻 L2 仍在系统中，故“没有其他分组”为假。
+— 试卷结束 —
+
+
